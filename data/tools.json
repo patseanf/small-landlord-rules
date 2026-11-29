@@ -607,6 +607,41 @@
       ],
       "bestFor": "Small landlords who want free rent collection for up to 3 units plus expense tracking and tax reports",
       "checkedAt": "2026-11-27"
+    },
+    {
+      "slug": "rentspree",
+      "name": "RentSpree",
+      "category": "Tenant screening and rent collection software",
+      "website": "https://www.rentspree.com/",
+      "pricingUrl": "https://rentspree.com/pricing",
+      "plans": [
+        {
+          "name": "Basic",
+          "price": "$0/month",
+          "note": "Listing syndication, rental applications, e-signatures, online rent collection; applicant pays per screening report"
+        },
+        {
+          "name": "Landlord PRO",
+          "price": "$6.99/month",
+          "note": "Billed annually, or $8.99 per month; 30-day free trial (card required); waives the $3 recurring rent payment fee"
+        }
+      ],
+      "screening": "Standard report $39.99; comprehensive report (bank-verified income, reference checks) $49.99; applicant or landlord can pay",
+      "ach": "Landlord pays $3 per recurring rent payment (waived on Landlord PRO); tenant pays $0",
+      "card": "Tenant pays 3%",
+      "notes": [
+        "The $3 fee does not apply to one-time payments like security deposits.",
+        "Provider states refunds are not issued for partial billing periods and submitted screening applications are non-refundable.",
+        "Credit, background and eviction reports are provided by TransUnion."
+      ],
+      "sources": [
+        {
+          "label": "RentSpree pricing",
+          "url": "https://rentspree.com/pricing"
+        }
+      ],
+      "bestFor": "Landlords who want free listings and applicant-paid tenant screening, with optional paid plan for rent collection",
+      "checkedAt": "2026-11-28"
     }
   ]
 }

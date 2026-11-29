@@ -26,6 +26,15 @@
         "/states/pennsylvania",
         "/tools/landlord-studio"
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "type": "nightly",
+      "title": "Added Georgia landlord rules (2 rules from the official DCA handbook) and RentSpree tool review",
+      "paths": [
+        "/states/georgia",
+        "/tools/rentspree"
+      ]
     }
   ]
 }

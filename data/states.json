@@ -295,12 +295,35 @@
       "code": "GA",
       "name": "Georgia",
       "slug": "georgia",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-11-28",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "Two months' rent",
+          "detail": "Georgia's official landlord-tenant handbook says a landlord cannot require a security deposit of more than two months' rent. The handbook also says landlords who own more than ten rental units (including units owned by a spouse or children) or who use a management agent must hold deposits in a dedicated escrow account or post a bond with the superior court clerk.",
+          "quote": "A landlord cannot require a security deposit that is an amount more than two (2) months rent.",
+          "citation": "Georgia Landlord-Tenant Handbook (DCA), Security Deposit When Moving In",
+          "sourceUrl": "https://dca.georgia.gov/document/manuals/georgia-landlord-tenant-handbook-english/download",
+          "sourceName": "Georgia Department of Community Affairs (Georgia Landlord-Tenant Handbook, revised 8-29-24)",
+          "checkedAt": "2026-11-28",
+          "slug": "georgia-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 30 days after the lease ends or the tenant leaves, whichever is last",
+          "detail": "If the landlord keeps part of the deposit for damage, the landlord must send notice within 30 days identifying the damage, its estimated dollar amount, and a refund of any difference. Mail goes to the tenant's last known address. Per the handbook, a landlord who owns more than ten units or uses a management agent can owe three times the amount withheld plus attorney fees, unless the withholding was a mistake made despite efforts to avoid one.",
+          "quote": "All landlords, regardless of the number of units owned, must return the security deposit within thirty (30) days after termination of the lease",
+          "citation": "Georgia Landlord-Tenant Handbook (DCA), Returning the security deposit",
+          "sourceUrl": "https://dca.georgia.gov/document/manuals/georgia-landlord-tenant-handbook-english/download",
+          "sourceName": "Georgia Department of Community Affairs (Georgia Landlord-Tenant Handbook, revised 8-29-24)",
+          "checkedAt": "2026-11-28",
+          "slug": "georgia-deposit-return"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
         "late-fee",
         "entry-notice",
         "termination-notice"

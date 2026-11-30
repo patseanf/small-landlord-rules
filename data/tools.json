@@ -642,6 +642,45 @@
       ],
       "bestFor": "Landlords who want free listings and applicant-paid tenant screening, with optional paid plan for rent collection",
       "checkedAt": "2026-11-28"
+    },
+    {
+      "slug": "appfolio",
+      "name": "AppFolio",
+      "category": "Property management software (built for larger portfolios)",
+      "website": "https://www.appfolio.com/",
+      "pricingUrl": "https://www.appfolio.com/pricing",
+      "plans": [
+        {
+          "name": "Core",
+          "price": "Starting at $1.49 per unit per month",
+          "note": "Minimum spend and 50 unit minimum apply; contact AppFolio for details"
+        },
+        {
+          "name": "Plus",
+          "price": "Starting at $3.20 per unit per month",
+          "note": "Minimum spend and units apply; contact AppFolio for details"
+        },
+        {
+          "name": "Max",
+          "price": "Starting at $5.00 per unit per month",
+          "note": "Minimum spend and units apply; contact AppFolio for details"
+        }
+      ],
+      "screening": "Check provider",
+      "ach": "Check provider",
+      "card": "Check provider",
+      "notes": [
+        "AppFolio's pricing page lists per-unit starting prices with minimums and directs buyers to request a quote; the 50-unit minimum on Core makes it a poor fit for most small landlords.",
+        "The pricing page does not list tenant screening, ACH or card payment fees; check with AppFolio."
+      ],
+      "sources": [
+        {
+          "label": "AppFolio pricing",
+          "url": "https://www.appfolio.com/pricing"
+        }
+      ],
+      "bestFor": "Property managers with large portfolios (50+ units) who need full accounting, leasing and maintenance workflows",
+      "checkedAt": "2026-11-29"
     }
   ]
 }

@@ -720,13 +720,47 @@
       "code": "NJ",
       "name": "New Jersey",
       "slug": "new-jersey",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-11-29",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "One and one-half months' rent",
+          "detail": "New Jersey's Landlord-Tenant Information Service says landlords cannot require more than 1.5 times the monthly rent as a security deposit, and any additional yearly increase cannot exceed 10% of the current deposit. The bulletin says the law applies to all rental units except owner-occupied premises with not more than two rental units, though tenants there can invoke it with 30 days' written notice.",
+          "quote": "Landlords are not permitted to require more than one and one half times the monthly rental payment as a security deposit.",
+          "citation": "N.J.S.A. 46:8-19 through 26, as summarized in the DCA Security Deposit Bulletin, Amount of Security Deposit",
+          "sourceUrl": "https://www.nj.gov/dca/codes/publications/pdf_lti/secty_deposit_bulletin.pdf",
+          "sourceName": "New Jersey Department of Community Affairs, Division of Codes and Standards (Security Deposit Bulletin, revised July 2025)",
+          "checkedAt": "2026-11-29",
+          "slug": "new-jersey-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 30 days after the lease terminates",
+          "detail": "The landlord must return the deposit plus the tenant's portion of interest, less allowable deductions, by personal delivery, certified or registered mail, with an itemized list of interest and deductions sent within the same 30 days. Per the bulletin, if the landlord fails to return it, a successful tenant suit can recover double the amount, plus costs and, at the court's discretion, reasonable attorney's fees.",
+          "quote": "Within 30 days after the termination of a tenant’s lease the landlord must return the tenant’s security deposit plus the tenant’s portion of interest, less any allowable fees, by personal delivery, certified or registered mail.",
+          "citation": "N.J.S.A. 46:8-21.1, as summarized in the DCA Security Deposit Bulletin, Return of Security Deposit",
+          "sourceUrl": "https://www.nj.gov/dca/codes/publications/pdf_lti/secty_deposit_bulletin.pdf",
+          "sourceName": "New Jersey Department of Community Affairs, Division of Codes and Standards (Security Deposit Bulletin, revised July 2025)",
+          "checkedAt": "2026-11-29",
+          "slug": "new-jersey-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Rent grace period before late charges",
+          "answer": "Five business days' grace, but only for qualifying senior and benefit-recipient tenants",
+          "detail": "N.J.S.A. 2A:42-6.1 bars any late charge that includes the five-business-day grace period (business day excludes Saturdays, Sundays and State or federal holidays). Under 2A:42-6.3 this applies only to premises rented by seniors receiving Social Security or other government pensions and by recipients of Social Security Disability, SSI or Work First New Jersey benefits. We did not find a general statutory cap on late-fee amounts in the sources checked, so confirm your lease terms with an attorney.",
+          "quote": "No delinquency or other late charge shall be made which includes the grace period of five business days.",
+          "citation": "N.J.S.A. 2A:42-6.1 and 2A:42-6.3",
+          "sourceUrl": "https://www.nj.gov/dca/codes/publications/pdf_lti/sencitzen_5day_grace_period_law.pdf",
+          "sourceName": "New Jersey Department of Community Affairs, Division of Codes and Standards (Senior Citizens Five Day Grace Period, N.J.S.A. 2A:42-6.1 through 6.3)",
+          "checkedAt": "2026-11-29",
+          "slug": "new-jersey-late-fee"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
         "entry-notice",
         "termination-notice"
       ]

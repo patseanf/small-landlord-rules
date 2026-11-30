@@ -35,6 +35,15 @@
         "/states/georgia",
         "/tools/rentspree"
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "type": "nightly",
+      "title": "Added New Jersey landlord rules (3 rules from official NJ DCA sources) and AppFolio tool review",
+      "paths": [
+        "/states/new-jersey",
+        "/tools/appfolio"
+      ]
     }
   ]
 }

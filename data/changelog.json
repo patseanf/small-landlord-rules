@@ -44,6 +44,15 @@
         "/states/new-jersey",
         "/tools/appfolio"
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "type": "nightly",
+      "title": "Added Colorado landlord rules (3 rules from official Colorado General Assembly sources) and Rentler tool review",
+      "paths": [
+        "/states/colorado",
+        "/tools/rentler"
+      ]
     }
   ]
 }

@@ -186,13 +186,47 @@
       "code": "CO",
       "name": "Colorado",
       "slug": "colorado",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-11-30",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "Two months' rent",
+          "detail": "Colorado's Legislative Council Staff says the maximum security deposit a landlord can require is two monthly rent payments (C.R.S. 38-12-102.5, added by SB23-184, effective August 7, 2023). Pet-related deposits are separately limited to $300, which must be refundable.",
+          "quote": "The maximum security deposit a landlord can require from a tenant is two monthly rent payments.",
+          "citation": "C.R.S. 38-12-102.5, as summarized by Legislative Council Staff",
+          "sourceUrl": "https://content.leg.colorado.gov/sites/default/files/landlord_tenant_ip_memo_final_oct_24.pdf",
+          "sourceName": "Colorado General Assembly, Legislative Council Staff (Landlord-Tenant Issue Brief, September 2024)",
+          "checkedAt": "2026-11-30",
+          "slug": "colorado-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 30 days (leases may extend to no more than 60 days)",
+          "detail": "For lease terminations or surrenders on or after January 1, 2026, HB25-1249 changes the return period in C.R.S. 38-12-103(1) from one month to thirty days. The lease may specify a longer period, but not more than sixty days. The landlord may not keep deposit money for normal wear and tear or for damage or defects that preexisted the tenancy.",
+          "quote": "A landlord shall, within one month THIRTY DAYS after the termination of a lease or surrender and acceptance of the premises, whichever occurs last, return to the tenant the full security deposit deposited with the landlord by the tenant, unless the lease agreement specifies a longer period of time, but not to exceed sixty days.",
+          "citation": "C.R.S. 38-12-103(1)(a), as amended by HB25-1249 section 3 (effective January 1, 2026); capitals in the quote mark new statutory text",
+          "sourceUrl": "https://leg.colorado.gov/laws/session-laws/HB25-1249/401/download",
+          "sourceName": "Colorado General Assembly, House Bill 25-1249 (Session Laws 2025, Chapter 401)",
+          "checkedAt": "2026-11-30",
+          "slug": "colorado-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "Greater of $50 or 5% of the past-due rent, only after rent is 7 days late",
+          "detail": "Legislative Council Staff says a landlord cannot charge a late fee unless rent is overdue by at least seven days, the fee can be no more than $50 or five percent of the past-due rent, whichever is greater, and it must be disclosed in the rental agreement (C.R.S. 38-12-105). The brief is dated September 2024; confirm no later amendments before relying on it.",
+          "quote": "The maximum late fee a landlord may charges is $50 or five percent of the past due rent, whichever one is greater.",
+          "citation": "C.R.S. 38-12-105, as summarized by Legislative Council Staff",
+          "sourceUrl": "https://content.leg.colorado.gov/sites/default/files/landlord_tenant_ip_memo_final_oct_24.pdf",
+          "sourceName": "Colorado General Assembly, Legislative Council Staff (Landlord-Tenant Issue Brief, September 2024)",
+          "checkedAt": "2026-11-30",
+          "slug": "colorado-late-fee"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
         "entry-notice",
         "termination-notice"
       ]

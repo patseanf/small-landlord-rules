@@ -681,6 +681,50 @@
       ],
       "bestFor": "Property managers with large portfolios (50+ units) who need full accounting, leasing and maintenance workflows",
       "checkedAt": "2026-11-29"
+    },
+    {
+      "slug": "rentler",
+      "name": "Rentler",
+      "category": "Free listings with pay-per-feature screening and forms",
+      "website": "https://www.rentler.com/",
+      "pricingUrl": "https://www.rentler.com/pricing",
+      "plans": [
+        {
+          "name": "Landlord account",
+          "price": "Free",
+          "note": "Add and manage properties for free; one listing free"
+        },
+        {
+          "name": "Rentability Report",
+          "price": "$19.95 per report",
+          "note": "Pay per report"
+        },
+        {
+          "name": "Forms",
+          "price": "$99 for 30-day access",
+          "note": "Legal forms access"
+        },
+        {
+          "name": "Listing features",
+          "price": "Featured Days $15/day; Ribbons $25",
+          "note": "Optional"
+        }
+      ],
+      "screening": "$45 per application (paid by tenant), includes background screening and credit report",
+      "ach": "Online rent payments free for landlords; tenant ACH fee $2.00",
+      "card": "Tenant pays 3.49% + $0.30 for debit and credit cards",
+      "notes": [
+        "Rentler's pricing page says landlords can add and manage properties for free; it charges for features like applications, digital forms and payment processing.",
+        "Tenant rent reporting to all 3 credit bureaus is $6.95 monthly, per the pricing page."
+      ],
+      "sources": [
+        {
+          "label": "Rentler pricing",
+          "url": "https://www.rentler.com/pricing"
+        }
+      ],
+      "bestFor": "Small landlords who want free listings and tenant-paid screening, buying forms only when needed",
+      "checkedAt": "2026-11-30"
     }
   ]
 }

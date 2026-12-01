@@ -1,16 +1,7 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "items": [
-    {
-      "id": "state-rules:colorado",
-      "type": "state-rules",
-      "title": "Colorado landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "colorado",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 1,
-      "status": "queued"
-    },
     {
       "id": "state-rules:tennessee",
       "type": "state-rules",
@@ -440,15 +431,6 @@
       "title": "Washington: Security deposit limit",
       "targetSlug": "washington-deposit-cap",
       "sourceHint": "Official statute text; if the statute is silent, cite an official source that says so",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "tool:rentler",
-      "type": "tool",
-      "title": "Rentler: real fees for small landlords",
-      "targetSlug": "rentler",
-      "sourceHint": "Provider's own pricing/fee pages only",
       "priority": 2,
       "status": "queued"
     },

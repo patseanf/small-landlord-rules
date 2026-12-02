@@ -1,16 +1,7 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "items": [
-    {
-      "id": "state-rules:tennessee",
-      "type": "state-rules",
-      "title": "Tennessee landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "tennessee",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 1,
-      "status": "queued"
-    },
     {
       "id": "state-rules:indiana",
       "type": "state-rules",
@@ -466,15 +457,6 @@
       "type": "tool",
       "title": "RentDrop: real fees for small landlords",
       "targetSlug": "rentdrop",
-      "sourceHint": "Provider's own pricing/fee pages only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "tool:landlordy",
-      "type": "tool",
-      "title": "Landlordy: real fees for small landlords",
-      "targetSlug": "landlordy",
       "sourceHint": "Provider's own pricing/fee pages only",
       "priority": 2,
       "status": "queued"

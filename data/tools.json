@@ -725,6 +725,51 @@
       ],
       "bestFor": "Small landlords who want free listings and tenant-paid screening, buying forms only when needed",
       "checkedAt": "2026-11-30"
+    },
+    {
+      "slug": "landlordy",
+      "name": "Landlordy",
+      "category": "Mobile landlord record-keeping app (iOS and Android)",
+      "website": "https://www.landlordy.com/",
+      "pricingUrl": "https://www.landlordy.com/pricing",
+      "plans": [
+        {
+          "name": "Free",
+          "price": "Free",
+          "note": "Limited to a single rental property/unit and single tenant lease, with limits on expense/payment records; no backup/restore"
+        },
+        {
+          "name": "Mini",
+          "price": "Check provider",
+          "note": "Up to 2 rental units; price shown in the app (Settings > Upgrade) by country/region"
+        },
+        {
+          "name": "Plus",
+          "price": "Check provider",
+          "note": "Up to 10 rental units, recurring rent invoices and expenses, PDF invoice sharing; price shown in the app"
+        },
+        {
+          "name": "Pro",
+          "price": "Check provider",
+          "note": "Unlimited properties/units and multiple portfolios; price shown in the app"
+        }
+      ],
+      "screening": "Check provider (not listed on the pricing page)",
+      "ach": "Check provider (not listed on the pricing page)",
+      "card": "Check provider (not listed on the pricing page)",
+      "notes": [
+        "Landlordy's pricing page does not publish dollar prices; it says premium prices appear in the app and vary by country/region and exchange rates.",
+        "Data is stored on your device only (not on Landlordy's servers or in the cloud); backup and restore uses Dropbox in the premium editions.",
+        "Available for iOS 16.4+ and Android 10+ only; not available for Windows, Mac or as a web app."
+      ],
+      "sources": [
+        {
+          "label": "Landlordy pricing and availability",
+          "url": "https://www.landlordy.com/pricing"
+        }
+      ],
+      "bestFor": "Landlords with a few units who want simple on-device rent and expense records rather than online rent collection",
+      "checkedAt": "2026-12-01"
     }
   ]
 }

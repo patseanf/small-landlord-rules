@@ -53,6 +53,15 @@
         "/states/colorado",
         "/tools/rentler"
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "type": "nightly",
+      "title": "Added Tennessee landlord rules (2 rules from official Tennessee Secretary of State session law) and Landlordy tool review",
+      "paths": [
+        "/states/tennessee",
+        "/tools/landlordy"
+      ]
     }
   ]
 }

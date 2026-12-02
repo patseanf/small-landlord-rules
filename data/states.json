@@ -1115,14 +1115,37 @@
       "code": "TN",
       "name": "Tennessee",
       "slug": "tennessee",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-01",
+      "rules": [
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "Fee allowed only after a 5-day grace period (due date counts as day 1); capped at 10% of the rent past due",
+          "detail": "Under T.C.A. 66-28-201(d), as rewritten by Public Chapter 272 (2011, effective October 1, 2011), a late fee may be charged only after a five-day grace period that includes the due date. If day five is a Sunday or legal holiday, no late fee may be charged as long as rent is paid the next business day. This chapter (the Uniform Residential Landlord and Tenant Act) applies only in Tennessee counties with a population over 75,000: the Tennessee Department of Health booklet lists Anderson, Blount, Bradley, Davidson, Hamilton, Knox, Madison, Maury, Montgomery, Rutherford, Sevier, Shelby, Sullivan, Sumner, Washington, Williamson and Wilson. Check the current code for later amendments.",
+          "quote": "Any charge or fee, however described, which is charged by the landlord for the late payment of rent, shall not exceed ten percent (10%) of the amount of rent past due.",
+          "citation": "T.C.A. 66-28-201(d), as amended by Public Chapter 272 (2011), section 4",
+          "sourceUrl": "https://publications.tnsosfiles.com/acts/107/pub/pc0272.pdf",
+          "sourceName": "Tennessee Secretary of State, Public Chapter 272 (2011), amending T.C.A. Title 66, Chapter 28",
+          "checkedAt": "2026-12-01",
+          "slug": "tennessee-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "No general advance-notice period; 24 hours' notice only for showing the unit to prospective tenants in the last 30 days",
+          "detail": "Under T.C.A. 66-28-403, as rewritten by Public Chapter 272 (2011), the tenant may not unreasonably withhold consent to entry for inspections, repairs and showings. The landlord may enter without consent in an emergency. Apart from that, the landlord has no right of access except by court order, if the unit is abandoned or surrendered, if the tenant is deceased, incapacitated or incarcerated, or during the final 30 days of the rental agreement to show the unit to prospective tenants, which requires the right to be in the rental agreement and at least 24 hours' notice. The landlord may not abuse access or use it to harass. The statute does not set a fixed notice period for other entries, so put one in the lease. Applies only in URLTA counties (population over 75,000). Check the current code for later amendments.",
+          "quote": "Within the final thirty (30) days of the termination of the rental agreement for the purpose of showing the premises to prospective tenants; provided that such right of access is set forth in the rental agreement and notice is given to the tenant at least twenty-four (24) hours prior to entry.",
+          "citation": "T.C.A. 66-28-403(a), (e)(5), as amended by Public Chapter 272 (2011), section 10",
+          "sourceUrl": "https://publications.tnsosfiles.com/acts/107/pub/pc0272.pdf",
+          "sourceName": "Tennessee Secretary of State, Public Chapter 272 (2011), amending T.C.A. Title 66, Chapter 28",
+          "checkedAt": "2026-12-01",
+          "slug": "tennessee-entry-notice"
+        }
+      ],
       "pendingTopics": [
         "deposit-cap",
         "deposit-return",
-        "late-fee",
-        "entry-notice",
         "termination-notice"
       ]
     },

@@ -39,6 +39,21 @@
         "Screening: Innago $30–$35 applicant-paid by default; RentRedi $39.99 tenant-paid ($49.99 with income verification)."
       ],
       "checkedAt": "2026-11-26"
+    },
+    {
+      "slug": "turbotenant-vs-rentredi",
+      "a": "turbotenant",
+      "b": "rentredi",
+      "title": "TurboTenant vs RentRedi: fees compared",
+      "summary": "TurboTenant has a $0 plan and paid plans at $12.42 and $16.58 per month; RentRedi has no free plan and charges one subscription ($12 to $29.95 per month depending on billing term) with unlimited units.",
+      "points": [
+        "Landlord cost: TurboTenant Free $0/month, Essentials from $12.42/month, Pro from $16.58/month; RentRedi $29.95 monthly, $20/month billed semi-annually, or $12/month billed annually (all with the same features).",
+        "Screening (renter-paid): TurboTenant $55 on the free plan and $45 on Pro; RentRedi $39.99, or $49.99 with income verification.",
+        "Rent payments: TurboTenant bank transfer (ACH) $2 on the free plan and free on Pro, cards 3.49%; RentRedi's pricing page does not list ACH or card fees (check provider).",
+        "Units: RentRedi states unlimited properties, tenants and teammates on every plan; TurboTenant's pricing page does not state a unit cap for its software plans.",
+        "RentRedi's pricing page showed a Cyber Monday promotion ($50 off the annual plan) on 2026-12-02; the $12/month figure is its standard annual price."
+      ],
+      "checkedAt": "2026-12-02"
     }
   ]
 }

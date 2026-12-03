@@ -62,6 +62,15 @@
         "/states/tennessee",
         "/tools/landlordy"
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "type": "nightly",
+      "title": "Added Indiana landlord rules (3 statute-cited rules from the Indiana Code) and TurboTenant vs RentRedi fee comparison",
+      "paths": [
+        "/states/indiana",
+        "/compare/turbotenant-vs-rentredi"
+      ]
     }
   ]
 }

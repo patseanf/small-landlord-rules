@@ -1,16 +1,7 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "items": [
-    {
-      "id": "state-rules:indiana",
-      "type": "state-rules",
-      "title": "Indiana landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "indiana",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 1,
-      "status": "queued"
-    },
     {
       "id": "state-rules:missouri",
       "type": "state-rules",
@@ -458,15 +449,6 @@
       "title": "RentDrop: real fees for small landlords",
       "targetSlug": "rentdrop",
       "sourceHint": "Provider's own pricing/fee pages only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "compare:turbotenant-vs-rentredi",
-      "type": "compare",
-      "title": "turbotenant vs rentredi: fees compared",
-      "targetSlug": "turbotenant-vs-rentredi",
-      "sourceHint": "Both providers' pricing pages, re-checked the same night",
       "priority": 2,
       "status": "queued"
     },

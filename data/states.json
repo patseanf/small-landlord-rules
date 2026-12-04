@@ -713,15 +713,49 @@
       "code": "MO",
       "name": "Missouri",
       "slug": "missouri",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-03",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "Two months' rent maximum",
+          "detail": "RSMo 535.300.1 bars a landlord from demanding or receiving a security deposit in excess of two months' rent. Deposits must be held in a federally insured bank, credit union, or depository institution (535.300.2); interest earned belongs to the landlord. Check the current statute for later amendments.",
+          "quote": "A landlord may not demand or receive a security deposit in excess of two months' rent.",
+          "citation": "RSMo 535.300.1, .2",
+          "sourceUrl": "https://revisor.mo.gov/main/OneSection.aspx?section=535.300",
+          "sourceName": "Missouri Revisor of Statutes, Revised Statutes of Missouri",
+          "checkedAt": "2026-12-03",
+          "slug": "missouri-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 30 days after the tenancy ends: return the deposit or send an itemized list of damages plus the balance",
+          "detail": "RSMo 535.300.3 requires the landlord, within thirty days after termination of the tenancy, to return the full deposit or furnish a written itemized list of the damages withheld along with the balance; mailing to the tenant's last known address satisfies this. Under 535.300.6, a landlord that wrongfully withholds any part of the deposit owes the tenant twice the amount wrongfully withheld. The landlord must give reasonable written notice of the move-out inspection date (535.300.5). Check the current statute for later amendments.",
+          "quote": "Within thirty days after the date of termination of the tenancy, the landlord shall: (1) Return the full amount of the security deposit; or (2) Furnish to the tenant a written itemized list of the damages for which the security deposit or any portion thereof is withheld, along with the balance of the security deposit.",
+          "citation": "RSMo 535.300.3, .5, .6",
+          "sourceUrl": "https://revisor.mo.gov/main/OneSection.aspx?section=535.300",
+          "sourceName": "Missouri Revisor of Statutes, Revised Statutes of Missouri",
+          "checkedAt": "2026-12-03",
+          "slug": "missouri-deposit-return"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "One month's written notice",
+          "detail": "RSMo 441.060.1 allows a tenancy at will, by sufferance, or for less than one year to be terminated by one month's written notice to the person in possession. Under 441.060.3, oral or unsigned rental agreements are treated as month-to-month and either party may end them with one month's written notice. Subsection 4 contains additional provisions on month-to-month terminations; read the full section and the current statute for later amendments.",
+          "quote": "may be terminated by either party thereto, or the party's agent, giving to the other party, or the party's agent, one month's notice, in writing, of the party's intention to terminate such tenancy.",
+          "citation": "RSMo 441.060.1, .3",
+          "sourceUrl": "https://revisor.mo.gov/main/OneSection.aspx?section=441.060",
+          "sourceName": "Missouri Revisor of Statutes, Revised Statutes of Missouri",
+          "checkedAt": "2026-12-03",
+          "slug": "missouri-termination-notice"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
         "late-fee",
-        "entry-notice",
-        "termination-notice"
+        "entry-notice"
       ]
     },
     {

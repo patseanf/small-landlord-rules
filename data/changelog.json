@@ -71,6 +71,15 @@
         "/states/indiana",
         "/compare/turbotenant-vs-rentredi"
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "type": "nightly",
+      "title": "Added Missouri landlord rules (3 statute-cited rules from the Revised Statutes of Missouri) and TurboTenant vs Innago fee comparison",
+      "paths": [
+        "/states/missouri",
+        "/compare/turbotenant-vs-innago"
+      ]
     }
   ]
 }

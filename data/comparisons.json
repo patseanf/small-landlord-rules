@@ -54,6 +54,20 @@
         "RentRedi's pricing page showed a Cyber Monday promotion ($50 off the annual plan) on 2026-12-02; the $12/month figure is its standard annual price."
       ],
       "checkedAt": "2026-12-02"
+    },
+    {
+      "slug": "turbotenant-vs-innago",
+      "a": "turbotenant",
+      "b": "innago",
+      "title": "TurboTenant vs Innago: fees compared",
+      "summary": "Innago is free for landlords and earns from tenant fees (ACH $2, card 2.99%, screening $30–$35). TurboTenant has a $0 plan and paid plans from $12.42 and $16.58 per month; on its free plan tenants pay $2 ACH, 3.49% cards and $55 screening.",
+      "points": [
+        "Landlord cost: TurboTenant Free $0/month, Essentials from $12.42/month, Pro from $16.58/month; Innago $0 with no monthly fee, setup fee or contract.",
+        "Screening (renter-paid by default): TurboTenant $55 on the free plan and $45 on Pro; Innago $30–$35, plus $10 for income verification.",
+        "Rent payments: TurboTenant bank transfer (ACH) $2 on the free plan and free on Pro, cards 3.49%; Innago ACH $2 and cards 2.99% (tenant-paid).",
+        "Both let the landlord pay the screening fee instead of the applicant; check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-03"
     }
   ]
 }

@@ -80,6 +80,15 @@
         "/states/missouri",
         "/compare/turbotenant-vs-innago"
       ]
+    },
+    {
+      "date": "2026-12-04",
+      "type": "nightly",
+      "title": "Added Maryland landlord rules (3 rules from the Maryland General Assembly statute site) and Avail vs Innago fee comparison",
+      "paths": [
+        "/states/maryland",
+        "/compare/avail-vs-innago"
+      ]
     }
   ]
 }

@@ -559,13 +559,47 @@
       "code": "MD",
       "name": "Maryland",
       "slug": "maryland",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-04",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "One month's rent maximum per dwelling unit",
+          "detail": "Md. Code, Real Prop. 8-203(b)(1) bars a security deposit above the equivalent of 1 month's rent per dwelling unit, regardless of the number of tenants. A limited exception in 8-203(b)(2) allows up to 2 months' rent when the tenant qualifies for utility assistance through the Department of Human Services, the lease requires the tenant to pay utilities directly to the landlord, and both agree in writing. A violation lets the tenant recover up to three times the extra amount plus reasonable attorney's fees (8-203(b)(3)). Check the current statute for later amendments.",
+          "quote": "a landlord may not impose a security deposit in excess of the equivalent of 1 month's rent per dwelling unit, regardless of the number of tenants.",
+          "citation": "Md. Code, Real Prop. 8-203(b)",
+          "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-203&enactments=false",
+          "sourceName": "Maryland General Assembly, Real Property Article",
+          "checkedAt": "2026-12-04",
+          "slug": "maryland-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 45 days after the tenancy ends, with simple interest, less damages rightfully withheld",
+          "detail": "Md. Code, Real Prop. 8-203(e)(1) requires the landlord to return the deposit within 45 days after the end of the tenancy, with simple interest at the daily U.S. Treasury yield curve rate for 1 year (as of the first business day of each year) or 1.5% a year, whichever is greater, less damages rightfully withheld. Interest is owed only on deposits of $50 or more held at least 6 months (8-203(e)(2)-(3)). If the landlord fails without a reasonable basis to return it on time, the tenant may sue for up to three times the amount withheld plus attorney's fees (8-203(e)(4)). Check the current statute for later amendments.",
+          "quote": "Within 45 days after the end of the tenancy, the landlord shall return the security deposit to the tenant together with simple interest",
+          "citation": "Md. Code, Real Prop. 8-203(e)",
+          "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-203&enactments=false",
+          "sourceName": "Maryland General Assembly, Real Property Article",
+          "checkedAt": "2026-12-04",
+          "slug": "maryland-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "Late penalty capped at 5% of the unpaid rent for the rental period",
+          "detail": "Md. Code, Real Prop. 8-208(d)(3)(i) makes unlawful any lease provision that sets a late-payment penalty above 5% of the unpaid rent due for the rental period. For leases with weekly rent installments, 8-208(d)(3)(ii) caps the late penalty at $3 per week or $12 per month. A prohibited lease provision is unenforceable by the landlord, and the tenant may recover actual damages and attorney's fees (8-208(g)). Check the current statute for later amendments.",
+          "quote": "Provides for a penalty for the late payment of rent in excess of 5% of the amount of unpaid rent due for the rental period for which the payment was delinquent",
+          "citation": "Md. Code, Real Prop. 8-208(d)(3), (g)",
+          "sourceUrl": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=grp&section=8-208&enactments=false",
+          "sourceName": "Maryland General Assembly, Real Property Article",
+          "checkedAt": "2026-12-04",
+          "slug": "maryland-late-fee"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
         "entry-notice",
         "termination-notice"
       ]

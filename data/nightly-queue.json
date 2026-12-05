@@ -1,16 +1,7 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "items": [
-    {
-      "id": "state-rules:maryland",
-      "type": "state-rules",
-      "title": "Maryland landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "maryland",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 1,
-      "status": "queued"
-    },
     {
       "id": "state-rules:wisconsin",
       "type": "state-rules",
@@ -440,15 +431,6 @@
       "title": "RentDrop: real fees for small landlords",
       "targetSlug": "rentdrop",
       "sourceHint": "Provider's own pricing/fee pages only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "compare:avail-vs-innago",
-      "type": "compare",
-      "title": "avail vs innago: fees compared",
-      "targetSlug": "avail-vs-innago",
-      "sourceHint": "Both providers' pricing pages, re-checked the same night",
       "priority": 2,
       "status": "queued"
     },

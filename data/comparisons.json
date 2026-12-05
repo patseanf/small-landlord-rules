@@ -68,6 +68,20 @@
         "Both let the landlord pay the screening fee instead of the applicant; check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-03"
+    },
+    {
+      "slug": "avail-vs-innago",
+      "a": "avail",
+      "b": "innago",
+      "title": "Avail vs Innago: fees compared",
+      "summary": "Innago is free for landlords and earns from tenant fees (ACH $2, card 2.99%, screening $30–$35). Avail has a free Unlimited plan and Unlimited Plus at $9/unit/month; on the free plan tenants pay $2.50 per bank transfer and 3.5% on cards.",
+      "points": [
+        "Landlord cost: Avail Unlimited $0/unit, Unlimited Plus $9/unit/month; Innago $0 with no monthly fee, setup fee or contract.",
+        "Rent payments: Avail bank transfer $2.50 on the free plan (no fee on Unlimited Plus), cards 3.5% on any plan; Innago ACH $2 and cards 2.99% (tenant-paid by default).",
+        "Screening: Innago $30–$35 per applicant, plus $10 for income verification; Avail's pricing page does not list a flat screening price (it varies by location).",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-04"
     }
   ]
 }

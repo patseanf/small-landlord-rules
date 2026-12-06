@@ -89,6 +89,15 @@
         "/states/maryland",
         "/compare/avail-vs-innago"
       ]
+    },
+    {
+      "date": "2026-12-05",
+      "type": "nightly",
+      "title": "Added Wisconsin landlord rules (4 rules from the Wisconsin Legislature statute and administrative code site) and Baselane vs TurboTenant fee comparison",
+      "paths": [
+        "/states/wisconsin",
+        "/compare/baselane-vs-turbotenant"
+      ]
     }
   ]
 }

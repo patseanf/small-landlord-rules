@@ -82,6 +82,20 @@
         "Check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-04"
+    },
+    {
+      "slug": "baselane-vs-turbotenant",
+      "a": "baselane",
+      "b": "turbotenant",
+      "title": "Baselane vs TurboTenant: fees compared",
+      "summary": "Both have a $0 plan. Baselane Core is free and Smart is $20/month on an annual plan; TurboTenant's paid plans start at $12.42/month (Essentials) and $16.58/month (Pro). Tenant card fees are 3.49% at both; screening is $24.99+ at Baselane and $55 (free plan) or $45 (Pro) at TurboTenant.",
+      "points": [
+        "Landlord cost: Baselane Core $0, Smart $20/month on an annual plan (30-day trial); TurboTenant Free $0, Essentials from $12.42/month, Pro from $16.58/month.",
+        "Rent payments: Baselane ACH $2-$5 (waived for Baselane deposits), cards 3.49%; TurboTenant ACH $2 on the free plan and free on Pro, cards 3.49%.",
+        "Screening: Baselane from $24.99; TurboTenant $55 on the free plan or $45 on Pro, renter-paid unless the landlord chooses to cover it.",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-05"
     }
   ]
 }

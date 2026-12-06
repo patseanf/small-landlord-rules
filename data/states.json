@@ -1479,15 +1479,60 @@
       "code": "WI",
       "name": "Wisconsin",
       "slug": "wisconsin",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-05",
+      "rules": [
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 21 days after the tenancy ends (or the landlord learns the tenant left), less lawful deductions",
+          "detail": "Wis. Stat. 704.28(4) and Wis. Admin. Code ATCP 134.06(2) require the landlord to deliver or mail the full deposit, less amounts that may be withheld, within 21 days after the rental agreement terminates. If the tenant leaves before the end date or is evicted, the clock runs from the termination date or, if the landlord re-rents first, from the date the new tenancy begins; if the tenant leaves after the end date, it runs from when the landlord learns the tenant has vacated. Deductions are limited to amounts reasonably necessary for tenant damage, unpaid rent, certain utility charges, or items listed in a separate nonstandard rental provisions document, and never for normal wear and tear (704.28(1)-(3)). Check the current statute and rule for later amendments.",
+          "quote": "A landlord shall deliver or mail to a tenant the full amount of any security deposit paid by the tenant, less any amounts that may be withheld under subs. (1) and (2), within 21 days after",
+          "citation": "Wis. Stat. 704.28(1)-(4); Wis. Admin. Code ATCP 134.06(2)",
+          "sourceUrl": "https://docs.legis.wisconsin.gov/document/statutes/704.28",
+          "sourceName": "Wisconsin Legislature, Wis. Stat. ch. 704",
+          "checkedAt": "2026-12-05",
+          "slug": "wisconsin-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "Only if the rental agreement provides for it; no flat statutory dollar cap in these provisions",
+          "detail": "Wis. Admin. Code ATCP 134.09(8) says a landlord may not charge a late rent fee or penalty except as specifically provided under the rental agreement. Before charging one, the landlord must apply all rent prepayments from that tenant to the rent owed, and may not charge a fee or penalty for nonpayment of a late fee itself. This page does not state a numerical cap because the cited rule does not set one; courts and other law (for example the lease terms and any local rules) may limit what is enforceable. Check the current rule for later amendments.",
+          "quote": "No landlord may charge a late rent fee or late rent penalty to a tenant, except as specifically provided under the rental agreement.",
+          "citation": "Wis. Admin. Code ATCP 134.09(8)",
+          "sourceUrl": "https://docs.legis.wisconsin.gov/document/administrativecode/ATCP%20134.09",
+          "sourceName": "Wisconsin Legislature, Wis. Admin. Code ATCP 134.09",
+          "checkedAt": "2026-12-05",
+          "slug": "wisconsin-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 12 hours advance notice, at reasonable times, unless the tenant consents to shorter notice",
+          "detail": "Wis. Stat. 704.05(2) lets the landlord enter on advance notice and at reasonable times to inspect, make repairs, or show the unit. Wis. Admin. Code ATCP 134.09(2)(a) defines advance notice as at least 12 hours unless the tenant, once notified, consents to a shorter period. No notice is required if the tenant requests or consents to a known entry time, a health or safety emergency exists, or the tenant is absent and the landlord reasonably believes entry is needed to protect the premises (134.09(2)(b)). The landlord must also announce their presence and identify themselves on request (134.09(2)(d)). Check the current rule for later amendments.",
+          "quote": "Advance notice means at least 12 hours advance notice unless the tenant, upon being notified of the proposed entry, consents to a shorter time period.",
+          "citation": "Wis. Stat. 704.05(2); Wis. Admin. Code ATCP 134.09(2)",
+          "sourceUrl": "https://docs.legis.wisconsin.gov/document/administrativecode/ATCP%20134.09",
+          "sourceName": "Wisconsin Legislature, Wis. Admin. Code ATCP 134.09",
+          "checkedAt": "2026-12-05",
+          "slug": "wisconsin-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "At least 28 days written notice, ending at the end of a rental period",
+          "detail": "Wis. Stat. 704.19(3) requires at least 28 days' notice to end a periodic tenancy such as month-to-month, from either landlord or tenant, unless rent is payable more often than monthly (then notice equal to the rent period is enough). Under 704.19(2)(b) a periodic tenancy ends only at the end of a rental period, and 704.19(4) requires written notice stating the intent to terminate and the termination date. Nonpayment, lease-breach and other for-cause notices are governed separately by 704.17. Check the current statute for later amendments.",
+          "quote": "At least 28 days' notice must be given except in the following cases: If rent is payable on a basis less than monthly, notice at least equal to the rent-paying period is sufficient",
+          "citation": "Wis. Stat. 704.19(2)-(4)",
+          "sourceUrl": "https://docs.legis.wisconsin.gov/document/statutes/704.19",
+          "sourceName": "Wisconsin Legislature, Wis. Stat. ch. 704",
+          "checkedAt": "2026-12-05",
+          "slug": "wisconsin-termination-notice"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
+        "deposit-cap"
       ]
     },
     {

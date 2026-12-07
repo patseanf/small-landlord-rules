@@ -98,6 +98,15 @@
         "/states/wisconsin",
         "/compare/baselane-vs-turbotenant"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "type": "nightly",
+      "title": "Added Minnesota landlord rules (4 rules from the Minnesota Revisor of Statutes) and Rentec Direct vs Buildium fee comparison",
+      "paths": [
+        "/states/minnesota",
+        "/compare/rentec-direct-vs-buildium"
+      ]
     }
   ]
 }

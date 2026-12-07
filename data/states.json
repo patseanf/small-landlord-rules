@@ -717,15 +717,60 @@
       "code": "MN",
       "name": "Minnesota",
       "slug": "minnesota",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-06",
+      "rules": [
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within three weeks after the tenancy ends (five days after legal condemnation), and after the tenant gives a mailing address, return the deposit with interest or send a written statement of the reasons for withholding",
+          "detail": "Minn. Stat. 504B.178 subd. 3 requires the landlord, after receiving the tenant's mailing address or delivery instructions, to return the deposit with interest or give a written statement showing the specific reason for withholding. Mailing it first class within the deadline is sufficient. Deposits bear simple interest at 1% per year (subd. 2). Only amounts reasonably necessary to cover unpaid rent or other funds due, or to restore the premises to their starting condition (ordinary wear and tear excepted), may be withheld, and the landlord bears the burden of proving the reason. Failing to comply can make the landlord liable for the withheld amount again as a penalty (subd. 4), plus up to $500 punitive damages for bad faith retention (subd. 7). Check the current statute for later amendments.",
+          "quote": "Every landlord shall: (1) within three weeks after termination of the tenancy; or (2) within five days of the date when the tenant leaves the building or dwelling due to the legal condemnation of the building or dwelling",
+          "citation": "Minn. Stat. 504B.178 subds. 2-4, 7",
+          "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/504B.178",
+          "sourceName": "Minnesota Office of the Revisor of Statutes, Minn. Stat. ch. 504B",
+          "checkedAt": "2026-12-06",
+          "slug": "minnesota-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "Allowed only if agreed in writing; the fee may not exceed 8% of the overdue rent payment",
+          "detail": "Minn. Stat. 504B.177(a) bars a late fee unless the landlord and tenant agreed in writing that one may be imposed, and the agreement must say when it will be imposed. The fee may never exceed eight percent of the overdue rent payment. For tenancies with a government housing assistance payments contract, the fee may only be assessed on the portion of rent payable by the tenant (paragraph (c)). Check the current statute for later amendments.",
+          "quote": "In no case may the late fee exceed eight percent of the overdue rent payment.",
+          "citation": "Minn. Stat. 504B.177",
+          "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/504B.177",
+          "sourceName": "Minnesota Office of the Revisor of Statutes, Minn. Stat. ch. 504B",
+          "checkedAt": "2026-12-06",
+          "slug": "minnesota-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "Reasonable notice of at least 24 hours in advance, for a reasonable business purpose, between 8:00 a.m. and 8:00 p.m.",
+          "detail": "Minn. Stat. 504B.211 subd. 2 lets a landlord enter only for a reasonable business purpose after a good faith effort to give reasonable notice of not less than 24 hours. The notice must specify a time or anticipated window of entry, and entry is limited to 8:00 a.m. to 8:00 p.m. unless landlord and tenant agree otherwise. Subd. 4 allows entry without prior notice when the landlord reasonably suspects immediate entry is needed to prevent injury to persons or property, to determine the tenant's safety, or to comply with local ordinances on unlawful activity. A tenant cannot be required to waive the notice right in the lease. Check the current statute for later amendments.",
+          "quote": "a landlord may enter the premises rented by a residential tenant only for a reasonable business purpose and after making a good faith effort to give the residential tenant reasonable notice under the circumstances of not less than 24 hours in advance of the intent to enter.",
+          "citation": "Minn. Stat. 504B.211 subds. 2-4",
+          "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/504B.211",
+          "sourceName": "Minnesota Office of the Revisor of Statutes, Minn. Stat. ch. 504B",
+          "checkedAt": "2026-12-06",
+          "slug": "minnesota-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Written notice at least as long as the rent interval or three months, whichever is less",
+          "detail": "Minn. Stat. 504B.135 says a tenancy at will may be ended by either party by written notice at least as long as the interval between rent due dates or three months, whichever is less. For a month-to-month tenancy that means one rental period. Check the lease and the current statute for later amendments and any local rules.",
+          "quote": "A tenancy at will may be terminated by either party by giving notice in writing. The time of the notice must be at least as long as the interval between the time rent is due or three months, whichever is less.",
+          "citation": "Minn. Stat. 504B.135",
+          "sourceUrl": "https://www.revisor.mn.gov/statutes/cite/504B.135",
+          "sourceName": "Minnesota Office of the Revisor of Statutes, Minn. Stat. ch. 504B",
+          "checkedAt": "2026-12-06",
+          "slug": "minnesota-termination-notice"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
+        "deposit-cap"
       ]
     },
     {

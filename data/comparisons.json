@@ -96,6 +96,21 @@
         "Check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-05"
+    },
+    {
+      "slug": "rentec-direct-vs-buildium",
+      "a": "rentec-direct",
+      "b": "buildium",
+      "title": "Rentec Direct vs Buildium: fees compared",
+      "summary": "Rentec Direct is far cheaper at small scale: Starter is $25/month flat for up to 10 properties and Pro/PM start at $50/month, versus Buildium Essential from $65/month and Growth from $202/month. Buildium charges a $99 bank account setup fee on Essential; Rentec lists free merchant setup.",
+      "points": [
+        "Landlord cost: Rentec Starter $25/month (up to 10 properties), Pro and PM from $50/month; Buildium Essential from $65/month, Growth from $202/month, Premium from $420/month.",
+        "Rent payments: Rentec Starter ACH $2.00 and cards 3.50%; Pro/PM one free incoming ACH per active property per month then $0.50, cards 2.95%. Buildium incoming EFT $2.35 (Essential), $1.35 (Growth), free for 12 months then $0.60 (Premium), cards 2.99%.",
+        "Screening: Rentec basic $14.95 (Starter) or $10.00 (Pro/PM) through $29.45/$18.00 for premium; Buildium $17 per screening landlord-paid or $35 applicant-paid.",
+        "Setup: Rentec has free setup and a two-week free trial; Buildium charges $99 per business bank account on Essential.",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-06"
     }
   ]
 }

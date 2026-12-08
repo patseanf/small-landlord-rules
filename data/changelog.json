@@ -107,6 +107,15 @@
         "/states/minnesota",
         "/compare/rentec-direct-vs-buildium"
       ]
+    },
+    {
+      "date": "2026-12-07",
+      "type": "nightly",
+      "title": "Added Oregon landlord rules (4 statute-cited rules from the Oregon Revised Statutes) and DoorLoop vs Buildium fee comparison",
+      "paths": [
+        "/states/oregon",
+        "/compare/doorloop-vs-buildium"
+      ]
     }
   ]
 }

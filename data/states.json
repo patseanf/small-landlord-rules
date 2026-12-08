@@ -1164,15 +1164,60 @@
       "code": "OR",
       "name": "Oregon",
       "slug": "oregon",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-07",
+      "rules": [
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 31 days after the tenancy ends and the tenant delivers possession, return the deposit (or the unclaimed portion) and give a written accounting of any amount claimed",
+          "detail": "ORS 90.300(13) requires the landlord to return the security deposit or prepaid rent, or the portion not claimed, no later than 31 days after the tenancy terminates and the tenant delivers possession. To claim all or part of it, the landlord must give the tenant a written accounting that specifically states the basis of the claim within the same 31 days, with separate accountings for security deposits and prepaid rent (subsection (12)). The deposit or accounting is delivered personally, by first class mail, or by email where ORS 90.155(1)(d) allows it. A landlord may claim only the amount reasonably necessary to remedy the tenant's defaults, such as unpaid rent, and to repair damage caused by the tenant, not including ordinary wear and tear (subsection (7)). If the landlord misses the deadline, or in bad faith fails to return money due, the tenant may recover twice the amount withheld (subsection (16)). The 2026 Oregon Laws amended-or-repealed table does not list ORS 90.300 as amended in the 2026 session. Check the current statute for later amendments.",
+          "quote": "The landlord shall return to the tenant the security deposit or prepaid rent or the portion of the security deposit or prepaid rent that the landlord does not claim in the manner provided by subsections (11) and (12) of this section not later than 31 days after the tenancy terminates and the tenant delivers possession to the landlord.",
+          "citation": "ORS 90.300(7), (12)-(14), (16)",
+          "sourceUrl": "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html",
+          "sourceName": "Oregon Legislature, Oregon Revised Statutes chapter 90",
+          "checkedAt": "2026-12-07",
+          "slug": "oregon-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "Only if the rent is not received by the fourth day of the rental period and a written rental agreement sets out the fee; the amount must fit one of three statutory limits",
+          "detail": "ORS 90.260(1) allows a late charge or fee only if the rent payment is not received by the fourth day of the weekly or monthly rental period and a written rental agreement specifies the tenant's obligation to pay it, the type and amount of the charge, and the date rent is due and the date late charges become due. Under subsection (2), the charge may not exceed: (a) a reasonable flat amount charged once per rental period, meaning the customary amount charged by landlords for that rental market; (b) a reasonable per-day amount starting on the fifth day, which may not exceed six percent of that reasonable flat amount; or (c) five percent of the periodic rent, charged once for each succeeding five-day period of delinquency starting on the fifth day. A landlord may not deduct an earlier late charge from a later rent payment so as to make that payment delinquent (subsection (4)), and nonpayment of a late charge alone is not grounds for a nonpayment termination under ORS 90.394 (subsection (6)). A 2026 law on electronic payments (2026 Oregon Laws chapter 23, effective June 5, 2026) adds that a landlord may not charge a late fee if the landlord refuses a payment the tenant offers by check or another commercially reasonable method. The 2026 amended-or-repealed table does not list ORS 90.260 itself. Check the current statute for later amendments.",
+          "quote": "A landlord may impose a late charge or fee, however designated, only if: (a) The rent payment is not received by the fourth day of the weekly or monthly rental period for which rent is payable; and (b) There exists a written rental agreement that specifies: (A) The tenant’s obligation to pay a late charge on delinquent rent payments; (B) The type and amount of the late charge, as described in subsection (2) of this section; and (C) The date on which rent payments are due and the date or day on which late charges become due.",
+          "citation": "ORS 90.260(1)-(2), (4), (6)",
+          "sourceUrl": "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html",
+          "sourceName": "Oregon Legislature, Oregon Revised Statutes chapter 90",
+          "checkedAt": "2026-12-07",
+          "slug": "oregon-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 24 hours’ actual notice, at reasonable times, unless the tenant agrees otherwise for a specific entry; the tenant may deny consent",
+          "detail": "ORS 90.322(1)(f) says that in all cases other than the listed exceptions, unless landlord and tenant agree otherwise about a specific entry, the landlord must give the tenant at least 24 hours’ actual notice of the intent to enter and may enter only at reasonable times. After receiving notice, the tenant may deny consent by giving actual notice of the denial or by attaching a written denial to the main entrance. Exceptions include emergencies, where the landlord may enter without notice but must give the tenant actual notice within 24 hours after an entry made in the tenant's absence (paragraph (b)); repairs the tenant requested in writing, which allow entry without further notice (paragraph (c)); and serving notices on areas outside the dwelling unit (paragraph (a)). A landlord may not abuse the right of access or use it to harass the tenant (subsection (2)). The 2026 amended-or-repealed table does not list ORS 90.322. Check the current statute for later amendments.",
+          "quote": "In all other cases, unless there is an agreement between the landlord and the tenant to the contrary regarding a specific entry, the landlord shall give the tenant at least 24 hours’ actual notice of the intent of the landlord to enter and the landlord or landlord’s agent may enter only at reasonable times.",
+          "citation": "ORS 90.322(1)(b), (1)(f), (2)",
+          "sourceUrl": "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html",
+          "sourceName": "Oregon Legislature, Oregon Revised Statutes chapter 90",
+          "checkedAt": "2026-12-07",
+          "slug": "oregon-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Tenant: written notice at least 30 days ahead. Landlord: at least 30 days during the first year of occupancy; after that, only for cause or a qualifying landlord reason, generally with 90 days’ notice",
+          "detail": "Under ORS 90.427(3), a tenant may end a month-to-month tenancy at any time with written notice at least 30 days before the termination date. The landlord may end it without cause with at least 30 days’ written notice during the first year of occupancy. After the first year, subsection (3)(c) lets the landlord end it only for a tenant cause under the listed statutes, or for a qualifying landlord reason with notice as described in subsections (5) and (6). Qualifying reasons include demolition or conversion to nonresidential use, major repairs that make the unit unsafe, the landlord or an immediate family member moving in, and a sale to a buyer who will live there; the notice is generally at least 90 days, or 60 days if the buyer-occupancy notice comes with one month's rent. Subsection (8) is an exception for a unit in the same building or on the same property as the landlord's primary residence where there are no more than two dwelling units: after the first year the landlord may end a month-to-month tenancy without cause with at least 60 days’ written notice. The 2026 amended-or-repealed table does not list ORS 90.427. Check the lease and the current statute for later amendments.",
+          "quote": "At any time during the tenancy, the tenant may terminate the tenancy by giving the landlord notice in writing not less than 30 days prior to the date designated in the notice for the termination of the tenancy.",
+          "citation": "ORS 90.427(3), (5), (8)",
+          "sourceUrl": "https://www.oregonlegislature.gov/bills_laws/ors/ors090.html",
+          "sourceName": "Oregon Legislature, Oregon Revised Statutes chapter 90",
+          "checkedAt": "2026-12-07",
+          "slug": "oregon-termination-notice"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
+        "deposit-cap"
       ]
     },
     {

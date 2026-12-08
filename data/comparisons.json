@@ -111,6 +111,21 @@
         "Check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-06"
+    },
+    {
+      "slug": "doorloop-vs-buildium",
+      "a": "doorloop",
+      "b": "buildium",
+      "title": "DoorLoop vs Buildium: fees compared",
+      "summary": "Both price for growing portfolios. DoorLoop One starts at $2.50/unit/month billed yearly with a $199/month minimum, so a small landlord pays at least $199/month; Buildium Essential starts at $65/month. Buildium charges a $99 bank account setup fee on Essential; DoorLoop's incoming ACH is $1.50 on One and free on Connect and Multiply.",
+      "points": [
+        "Landlord cost: DoorLoop One from $2.50/unit/month billed yearly ($3.00 monthly) with a minimum of $199/month yearly ($239 monthly); Connect from $4.00/unit/month billed yearly ($4.80 monthly); Multiply from $5.00/unit/month billed yearly ($6.00 monthly), invite only. Buildium Essential from $65/month, Growth from $202/month, Premium from $420/month.",
+        "Rent payments: DoorLoop incoming ACH $1.50 on One, free on Connect and Multiply; DoorLoop does not publish a card fee on its pricing page. Buildium incoming EFT $2.35 (Essential), $1.35 (Growth), free for 12 months then $0.60 (Premium); cards 2.99%.",
+        "Screening: DoorLoop $35; Buildium $17 per screening landlord-paid or $35 applicant-paid, enhanced screening $20 on Growth and Premium.",
+        "Setup: Buildium charges $99 per business bank account on Essential (Growth includes 10 free, Premium 100 free).",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-07"
     }
   ]
 }

@@ -265,20 +265,26 @@
       "plans": [
         {
           "name": "DoorLoop One",
-          "price": "From $2.50/unit/month",
-          "note": "billed yearly; minimum spend and units apply"
+          "price": "From $2.50/unit/month billed yearly; $3.00/unit/month billed monthly",
+          "note": "minimum $199/month yearly or $239/month monthly; as low as $1.50 (yearly) or $1.80 (monthly) per unit above 100"
         },
         {
           "name": "DoorLoop Connect",
-          "price": "From $4.00/unit/month",
-          "note": "minimum spend and units apply"
+          "price": "From $4.00/unit/month billed yearly; $4.80/unit/month billed monthly",
+          "note": "minimum shown as $299/month on the yearly view and $259/month on the monthly view"
+        },
+        {
+          "name": "DoorLoop Multiply",
+          "price": "From $5.00/unit/month billed yearly; $6.00/unit/month billed monthly",
+          "note": "invite only; minimum $399/month yearly or $479/month monthly"
         }
       ],
       "screening": "$35",
-      "ach": "Incoming ACH from $1.50; free incoming ACH on Connect",
+      "ach": "Incoming ACH $1.50 (DoorLoop One); free on Connect and Multiply",
       "card": "Check provider",
       "notes": [
-        "As low as $1.50 per unit above 100 units on One."
+        "Yearly billing is the default view on the pricing page (\"Save up to 25% on Yearly!\").",
+        "DoorLoop says landlords can pass payment fees to tenants as a convenience fee."
       ],
       "sources": [
         {
@@ -287,7 +293,7 @@
         }
       ],
       "bestFor": "Growing portfolios that want full accounting and AI tenant messaging",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-07"
     },
     {
       "slug": "buildium",
@@ -325,7 +331,7 @@
         }
       ],
       "bestFor": "Property managers and larger portfolios",
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-07"
     },
     {
       "slug": "hemlane",

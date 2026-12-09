@@ -1277,15 +1277,49 @@
       "code": "SC",
       "name": "South Carolina",
       "slug": "south-carolina",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-08",
+      "rules": [
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Itemize any deductions in a written notice, with any amount due, within 30 days after the tenancy ends and possession is delivered (and the tenant demands it, whichever is later)",
+          "detail": "S.C. Code § 27-40-410(a) says that on termination of the tenancy, property or money held as security must be returned less amounts withheld for accrued rent and for damages caused by the tenant's noncompliance with § 27-40-510. Any deduction must be itemized in a written notice to the tenant, together with the amount due, if any, within thirty days after termination of the tenancy and delivery of possession and demand by the tenant, whichever is later. The tenant must give the landlord a written forwarding address; if the tenant does not, and the landlord had no notice of the tenant's whereabouts and mailed the notice and amount due to the last known address, the tenant is not entitled to damages under that subsection. Under § 27-40-410(b), a landlord who fails to return prepaid rent or the deposit with the required notice may owe the tenant three times the amount wrongfully withheld plus reasonable attorney's fees. Check the current Code for later amendments.",
+          "quote": "Any deduction from the security/rental deposit must be itemized by the landlord in a written notice to the tenant together with the amount due, if any, within thirty days after termination of the tenancy and delivery of possession and demand by the tenant, whichever is later.",
+          "citation": "S.C. Code § 27-40-410(a)-(b)",
+          "sourceUrl": "https://www.scstatehouse.gov/code/t27c040.php",
+          "sourceName": "South Carolina Legislature, Code of Laws Title 27 Chapter 40 (South Carolina Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-08",
+          "slug": "south-carolina-deposit-return"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 24 hours' notice of intent to enter, and entry only at reasonable times, except emergencies and certain scheduled or tenant-requested services",
+          "detail": "S.C. Code § 27-40-530(c) says that, except in the cases listed in subsection (b), the landlord must give the tenant at least twenty-four hours notice of the intent to enter and may enter only at reasonable times. A landlord may not abuse the right of access or use it to harass the tenant. Under subsection (b), a landlord may enter without the tenant's consent at any time in an emergency; between 9:00 a.m. and 6:00 p.m. for regularly scheduled periodic services (such as filter changes or pest treatment) if the right is conspicuously set out in writing in the rental agreement and the landlord announces the intent to enter first; and between 8:00 a.m. and 8:00 p.m. for services the tenant requested, again announcing the intent to enter first. The tenant may not unreasonably withhold consent to entry for inspections, repairs and showings (subsection (a)). Check the current Code for later amendments.",
+          "quote": "A landlord shall not abuse the right of access or use it to harass the tenant. Except in cases under item (b) above, the landlord shall give the tenant at least twenty-four hours notice of his intent to enter and may enter only at reasonable times.",
+          "citation": "S.C. Code § 27-40-530(a)-(c)",
+          "sourceUrl": "https://www.scstatehouse.gov/code/t27c040.php",
+          "sourceName": "South Carolina Legislature, Code of Laws Title 27 Chapter 40 (South Carolina Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-08",
+          "slug": "south-carolina-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Written notice at least 30 days before the termination date, by either the landlord or the tenant",
+          "detail": "S.C. Code § 27-40-770(b) lets the landlord or the tenant terminate a month-to-month tenancy by a written notice given to the other at least thirty days before the termination date specified in the notice. For a week-to-week tenancy, subsection (a) requires a written notice at least seven days before the termination date. Under § 27-40-310(d), unless the rental agreement fixes a definite term, the tenancy is month to month (week to week for a roomer paying weekly rent). Check the lease and the current Code for later amendments.",
+          "quote": "The landlord or the tenant may terminate a month-to-month tenancy by a written notice given to the other at least thirty days before the termination date specified in the notice.",
+          "citation": "S.C. Code § 27-40-770(a)-(b); § 27-40-310(d)",
+          "sourceUrl": "https://www.scstatehouse.gov/code/t27c040.php",
+          "sourceName": "South Carolina Legislature, Code of Laws Title 27 Chapter 40 (South Carolina Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-08",
+          "slug": "south-carolina-termination-notice"
+        }
+      ],
       "pendingTopics": [
         "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
+        "late-fee"
       ]
     },
     {

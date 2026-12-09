@@ -16,12 +16,12 @@
         {
           "name": "Essentials",
           "price": "From $12.42/month",
-          "note": "$149/year for 1–10 units"
+          "note": null
         },
         {
           "name": "Pro",
           "price": "From $16.58/month",
-          "note": "$199/year for 1–10 units"
+          "note": null
         }
       ],
       "screening": "Renter-paid: $55 on the free plan, $45 on Pro",
@@ -38,7 +38,7 @@
         }
       ],
       "bestFor": "Landlords who want free listings, applications and screening with an optional annual upgrade",
-      "checkedAt": "2026-12-05"
+      "checkedAt": "2026-12-08"
     },
     {
       "slug": "rentredi",
@@ -354,10 +354,15 @@
           "name": "Essential",
           "price": "$20/unit + $28 platform fee",
           "note": "$48/month for one unit; adds a repair coordinator"
+        },
+        {
+          "name": "Complete",
+          "price": "$58/unit + $28 platform fee",
+          "note": "$86/month for one unit; adds management assistant"
         }
       ],
       "screening": "$40 total, tenant-paid",
-      "ach": "No fee on paid plans",
+      "ach": "No fee on paid plans (Basic, Essential, Complete)",
       "card": "3%",
       "notes": [
         "Optional listing syndication to 7 exclusive websites is $89 for 30 days."
@@ -369,7 +374,7 @@
         }
       ],
       "bestFor": "Remote landlords who want repair coordination",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-08"
     },
     {
       "slug": "zillow-rental-manager",

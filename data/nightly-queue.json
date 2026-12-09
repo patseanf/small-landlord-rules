@@ -1,16 +1,7 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "items": [
-    {
-      "id": "state-rules:south-carolina",
-      "type": "state-rules",
-      "title": "South Carolina landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "south-carolina",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
     {
       "id": "state-rules:alabama",
       "type": "state-rules",
@@ -404,15 +395,6 @@
       "title": "RentDrop: real fees for small landlords",
       "targetSlug": "rentdrop",
       "sourceHint": "Provider's own pricing/fee pages only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "compare:hemlane-vs-turbotenant",
-      "type": "compare",
-      "title": "hemlane vs turbotenant: fees compared",
-      "targetSlug": "hemlane-vs-turbotenant",
-      "sourceHint": "Both providers' pricing pages, re-checked the same night",
       "priority": 2,
       "status": "queued"
     },

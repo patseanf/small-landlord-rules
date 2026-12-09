@@ -126,6 +126,21 @@
         "Check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-07"
+    },
+    {
+      "slug": "hemlane-vs-turbotenant",
+      "a": "hemlane",
+      "b": "turbotenant",
+      "title": "Hemlane vs TurboTenant: fees compared",
+      "summary": "Both have a $0 plan. Hemlane's paid plans start at $2/unit plus a $28 platform fee ($30/month for one unit) and charge no ACH fee; TurboTenant's paid plans start at $12.42/month, with renter-paid screening of $55 on free and $45 on Pro, versus Hemlane's $40 tenant-paid screening.",
+      "points": [
+        "Landlord cost: Hemlane Starter $0/month, Basic $2/unit + $28 platform fee ($30/month for one unit), Essential $20/unit + $28 ($48/month for one unit), Complete $58/unit + $28 ($86/month for one unit); TurboTenant Free $0/month, Essentials from $12.42/month, Pro from $16.58/month.",
+        "Screening (tenant-paid): Hemlane $40 total; TurboTenant $55 on the free plan and $45 on Pro. TurboTenant says landlords can choose to pay the screening fee themselves.",
+        "Rent payments: Hemlane ACH has no fee on paid plans and cards are 3%; TurboTenant bank transfer (ACH) is $2 on the free plan and free on Pro, cards 3.49%.",
+        "Services: Hemlane Essential adds a repair coordinator and Complete adds a property management assistant; Hemlane tenant placement starts at $695. TurboTenant tenant placement (Autopilot) is a one-time $1,500 flat fee.",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-08"
     }
   ]
 }

@@ -116,6 +116,15 @@
         "/states/oregon",
         "/compare/doorloop-vs-buildium"
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "type": "nightly",
+      "title": "Added South Carolina landlord rules (3 statute-cited rules from the South Carolina Code of Laws) and Hemlane vs TurboTenant fee comparison",
+      "paths": [
+        "/states/south-carolina",
+        "/compare/hemlane-vs-turbotenant"
+      ]
     }
   ]
 }

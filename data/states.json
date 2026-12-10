@@ -529,15 +529,38 @@
       "code": "LA",
       "name": "Louisiana",
       "slug": "louisiana",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-09",
+      "rules": [
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Return the deposit within one month after the lease terminates; if you keep any part, send an itemized statement within one month after the tenancy ends or within 15 days after that one-month date",
+          "detail": "La. R.S. 9:3251(A) says a deposit securing a residential lease must be returned within one month after the lease terminates. The landlord may keep only what is reasonably necessary to remedy a tenant default or unreasonable wear to the premises. If any part is retained, the landlord must forward an itemized statement accounting for it and giving the reasons within one month after the tenancy terminates or within fifteen days after the date that is one month after the tenancy terminates (language added by Acts 2026, No. 63). The tenant must furnish a forwarding address at the end of the lease. Under subsection (C), subsection A does not apply if the tenant abandons the premises without giving required notice or before the lease ends. Under R.S. 9:3252(A), willful failure to comply lets the tenant recover the amount wrongfully retained plus $300 or twice that amount, whichever is greater; failure to remit within thirty days after written demand for a refund counts as willful failure. Check the current statutes for later amendments.",
+          "quote": "shall be returned to the tenant or lessee of residential or dwelling premises within one month after the lease shall terminate.",
+          "citation": "La. R.S. 9:3251(A), (C); La. R.S. 9:3252(A)",
+          "sourceUrl": "https://legis.la.gov/legis/Law.aspx?d=107468",
+          "sourceName": "Louisiana State Legislature, Louisiana Laws (Revised Statutes, Civil Code and Code of Civil Procedure)",
+          "checkedAt": "2026-12-09",
+          "slug": "louisiana-deposit-return"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Notice to end a month-to-month lease",
+          "answer": "Ten calendar days before the end of the month for a month-to-month lease (30 days for lease periods longer than a month)",
+          "detail": "La. Civil Code art. 2728 sets when notice of termination must be given: in a lease whose term is measured by a period longer than a month, thirty calendar days before the end of that period; in a month-to-month lease, ten calendar days before the end of that month; in a lease measured by a period of a week or longer but shorter than a month, five calendar days before the end of that period. A notice given on time ends the lease at the end of the period specified in the notice. Separately, La. Code of Civil Procedure art. 4701 requires a landlord who wants possession after a lease ends to deliver written notice to vacate allowing the tenant not less than five days from delivery to vacate; a tenant may waive that notice in a written waiver contained in the lease. Check the current Code and your lease for later amendments.",
+          "quote": "In a month-to-month lease, ten calendar days before the end of that month;",
+          "citation": "La. Civ. Code art. 2728; La. C.C.P. art. 4701",
+          "sourceUrl": "https://legis.la.gov/legis/Law.aspx?d=109792",
+          "sourceName": "Louisiana State Legislature, Louisiana Laws (Revised Statutes, Civil Code and Code of Civil Procedure)",
+          "checkedAt": "2026-12-09",
+          "slug": "louisiana-termination-notice"
+        }
+      ],
       "pendingTopics": [
         "deposit-cap",
-        "deposit-return",
         "late-fee",
-        "entry-notice",
-        "termination-notice"
+        "entry-notice"
       ]
     },
     {

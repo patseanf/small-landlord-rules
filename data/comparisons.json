@@ -141,6 +141,22 @@
         "Check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-08"
+    },
+    {
+      "slug": "rentprep-vs-transunion-smartmove",
+      "a": "rentprep",
+      "b": "transunion-smartmove",
+      "title": "RentPrep vs TransUnion SmartMove: fees compared",
+      "summary": "Both charge per applicant with no membership. RentPrep's packages run $29 (credit only or background only) to $49 (complete); TransUnion SmartMove's run $25 (Basic) to $42 (Plus) to $49 (Premium).",
+      "points": [
+        "Entry price: RentPrep Credit Report Only $29 and Full Background Check Only $29 (landlord-pay only); SmartMove SmartCheck Basic $25 (ResidentScore and criminal background report).",
+        "Most complete package: RentPrep Complete Screening Package $49 (credit, SSN verification, nationwide criminal and sex offender search, evictions, judgments and liens, screener review); SmartMove SmartCheck Premium $49 (adds Income Estimator and Identity Check reports); SmartCheck Plus is $42.",
+        "Who pays: RentPrep credit and complete packages offer landlord- and tenant-pay options; SmartMove lets you pay or pass the cost to the applicant where permitted.",
+        "Income add-ons: RentPrep $10 (income verification) or $15 (income and employment); SmartMove income verification add-on is $11.",
+        "Fees: SmartMove has no memberships, subscriptions or minimums, and prices are plus tax where applicable; RentPrep reports are now delivered by Stessa.",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-09"
     }
   ]
 }

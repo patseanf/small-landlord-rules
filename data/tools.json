@@ -477,7 +477,7 @@
         }
       ],
       "bestFor": "Landlords who only need screening",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-09"
     },
     {
       "slug": "transunion-smartmove",
@@ -487,12 +487,22 @@
       "pricingUrl": "https://www.mysmartmove.com/pricing",
       "plans": [
         {
-          "name": "Membership",
-          "price": "Free",
-          "note": "pay per report"
+          "name": "SmartCheck Premium",
+          "price": "$49 per applicant",
+          "note": "adds Income Estimator and Identity Check reports"
+        },
+        {
+          "name": "SmartCheck Plus",
+          "price": "$42 per applicant",
+          "note": "ResidentScore, criminal, credit and eviction-related reports"
+        },
+        {
+          "name": "SmartCheck Basic",
+          "price": "$25 per applicant",
+          "note": "ResidentScore and criminal background report"
         }
       ],
-      "screening": "Pay-per-report packages (SmartCheck Premium, Plus, Basic); landlord or applicant can pay. Package prices: Check provider",
+      "screening": "Pay-per-report: Premium $49, Plus $42, Basic $25 (plus tax where applicable); landlord or applicant can pay where permitted; income verification add-on $11",
       "ach": "Not applicable",
       "card": "Not applicable",
       "notes": [
@@ -505,7 +515,7 @@
         }
       ],
       "bestFor": "Landlords who want TransUnion reports without software",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-09"
     },
     {
       "slug": "steadily",

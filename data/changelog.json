@@ -125,6 +125,15 @@
         "/states/south-carolina",
         "/compare/hemlane-vs-turbotenant"
       ]
+    },
+    {
+      "date": "2026-12-09",
+      "type": "nightly",
+      "title": "Added Louisiana landlord rules (2 statute-cited rules from the Louisiana Revised Statutes and Civil Code) and RentPrep vs TransUnion SmartMove fee comparison",
+      "paths": [
+        "/states/louisiana",
+        "/compare/rentprep-vs-transunion-smartmove"
+      ]
     }
   ]
 }

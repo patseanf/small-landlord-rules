@@ -157,6 +157,22 @@
         "Check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-09"
+    },
+    {
+      "slug": "stessa-vs-rentredi",
+      "a": "stessa",
+      "b": "rentredi",
+      "title": "Stessa vs RentRedi: fees compared",
+      "summary": "Stessa has a free Essentials plan with paid Manage ($12/month billed annually) and Pro ($28/month billed annually) tiers; RentRedi is one flat plan with every feature, listed at $12/month on its annual term.",
+      "points": [
+        "Subscription: Stessa Essentials is free, Manage is $12/month paid annually ($15 monthly), Pro is $28/month paid annually ($35 monthly); all include unlimited properties. RentRedi has one plan with a Monthly, 6-Month and Annual term; the annual term is $12/month and every term includes the full feature set with unlimited properties, tenants and teammates.",
+        "Rent collection: Stessa includes online rent collection, autopay and automated reminders and late fees on every plan; accelerated rent payments start on Manage. RentRedi includes ACH, card and cash payments, autopay and automatic late fees on all terms; its pricing page does not list per-payment fees.",
+        "Screening: RentRedi screening is tenant-paid, $39.99 for credit, criminal and eviction reports or $49.99 with Plaid-certified income verification; credit reporting is $5.99/month. Stessa includes tenant screening on every plan, and its pricing page does not list screening prices.",
+        "Leases and forms: Stessa state-specific lease templates cost $15 each on Essentials and are included on Manage and Pro; Manage and Pro add 60+ legal forms.",
+        "Bookkeeping: Stessa adds bank feeds, reports and a Schedule E report on Manage; RentRedi's pricing page lists accounting as part of its all-in-one feature set.",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-10"
     }
   ]
 }

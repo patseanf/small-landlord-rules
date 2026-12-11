@@ -1,21 +1,12 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "items": [
     {
       "id": "state-rules:alabama",
       "type": "state-rules",
       "title": "Alabama landlord rules: deposit limit, return deadline, late fees, entry and notice",
       "targetSlug": "alabama",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "state-rules:kentucky",
-      "type": "state-rules",
-      "title": "Kentucky landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "kentucky",
       "sourceHint": "Official state legislature code site or state AG/housing agency only",
       "priority": 2,
       "status": "queued"
@@ -394,15 +385,6 @@
       "type": "compare",
       "title": "zillow-rental-manager vs apartments-com-rental-manager: fees compared",
       "targetSlug": "zillow-rental-manager-vs-apartments-com-rental-manager",
-      "sourceHint": "Both providers' pricing pages, re-checked the same night",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "compare:stessa-vs-rentredi",
-      "type": "compare",
-      "title": "stessa vs rentredi: fees compared",
-      "targetSlug": "stessa-vs-rentredi",
       "sourceHint": "Both providers' pricing pages, re-checked the same night",
       "priority": 2,
       "status": "queued"

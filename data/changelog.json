@@ -134,6 +134,15 @@
         "/states/louisiana",
         "/compare/rentprep-vs-transunion-smartmove"
       ]
+    },
+    {
+      "date": "2026-12-10",
+      "type": "nightly",
+      "title": "Added Kentucky landlord rules (3 statute-cited rules from the Kentucky Revised Statutes) and Stessa vs RentRedi fee comparison",
+      "paths": [
+        "/states/kentucky",
+        "/compare/stessa-vs-rentredi"
+      ]
     }
   ]
 }

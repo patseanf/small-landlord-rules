@@ -514,15 +514,49 @@
       "code": "KY",
       "name": "Kentucky",
       "slug": "kentucky",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-10",
+      "rules": [
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return rules",
+          "answer": "No fixed return deadline in KRS 383.580; the landlord must hold deposits in a separate account and give signed before-and-after damage listings to keep any of the deposit",
+          "detail": "KRS 383.580 requires a landlord to keep tenants' security deposits in an account used only for that purpose and to tell the tenant where it is. Before move-in the landlord gives a damage listing with estimated repair costs; at move-out the landlord inspects and compiles a final listing of damage that is the basis for any charge, with estimated costs, and the tenant may inspect it and sign or dissent in writing. Under subsection (4), a landlord cannot keep any part of the deposit if it was not held in a separate account or if the initial and final damage listings were not provided. If the tenant leaves owing no rent and a refund is due, the landlord must send notice of the refund amount to the tenant's last known or reasonably determinable address; if there is no response within sixty (60) days of sending, the landlord may retain the deposit. If the tenant leaves without paying last month's rent and does not demand the deposit, the landlord may apply it to the debt after thirty (30) days. The section does not state a deposit cap or a fixed number of days to return the deposit. Important: under KRS 383.500, these Uniform Residential Landlord and Tenant Act sections (KRS 383.505 to 383.705) apply only where a city, county or urban-county government has adopted them, so confirm your locality has before relying on them. Check the current statutes for later amendments.",
+          "quote": "No landlord shall be entitled to retain any portion of a security deposit if the security deposit was not deposited in a separate account as required by subsection (1) of this section and if the initial and final damage listings required by subsections (2) and (3) of this section are not provided.",
+          "citation": "KRS 383.580(1)-(4), (6), (7); KRS 383.500",
+          "sourceUrl": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35733",
+          "sourceName": "Kentucky General Assembly, Kentucky Revised Statutes (Chapter 383)",
+          "checkedAt": "2026-12-10",
+          "slug": "kentucky-deposit-return"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least two days' notice, at reasonable times, except in an emergency or where giving notice is impracticable",
+          "detail": "KRS 383.615(3) says a landlord may not abuse the right of access or use it to harass the tenant, and, except in an emergency or unless it is impracticable, must give the tenant at least two (2) days' notice of intent to enter and may enter only at reasonable times. A landlord may enter without consent in an emergency (subsection 2). A tenant may not unreasonably withhold consent for inspections, repairs, services or showings (subsection 1). Beyond that, the landlord has no other right of access except by court order, as permitted by KRS 383.665 and 383.670(2), or when the tenant has abandoned or surrendered the premises. Important: under KRS 383.500, these Uniform Residential Landlord and Tenant Act sections (KRS 383.505 to 383.705) apply only where a city, county or urban-county government has adopted them, so confirm your locality has before relying on them. Check the current statutes for later amendments.",
+          "quote": "the landlord shall give the tenant at least two (2) days' notice of his intent to enter and may enter only at reasonable times.",
+          "citation": "KRS 383.615(1)-(4); KRS 383.500",
+          "sourceUrl": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35740",
+          "sourceName": "Kentucky General Assembly, Kentucky Revised Statutes (Chapter 383)",
+          "checkedAt": "2026-12-10",
+          "slug": "kentucky-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Notice to end a month-to-month lease",
+          "answer": "Written notice at least 30 days before the periodic rental date specified in the notice",
+          "detail": "KRS 383.695(2) lets either the landlord or the tenant end a month-to-month tenancy by written notice given to the other at least thirty (30) days before the periodic rental date specified in the notice. Week-to-week tenancies need seven (7) days' written notice (subsection 1). A tenancy that began when a written lease ended can be ended by written notice at least ten (10) days before the termination date, and if the tenant fails to pay rent within ten (10) days after it is due, the landlord may terminate at any time without notice (subsection 3). Important: under KRS 383.500, these Uniform Residential Landlord and Tenant Act sections (KRS 383.505 to 383.705) apply only where a city, county or urban-county government has adopted them, so confirm your locality has before relying on them. Check the current statutes for later amendments.",
+          "quote": "The landlord or the tenant may terminate a month-to-month tenancy by a written notice given to the other at least thirty (30) days before the periodic rental date specified in the notice.",
+          "citation": "KRS 383.695(1)-(3); KRS 383.500",
+          "sourceUrl": "https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=35756",
+          "sourceName": "Kentucky General Assembly, Kentucky Revised Statutes (Chapter 383)",
+          "checkedAt": "2026-12-10",
+          "slug": "kentucky-termination-notice"
+        }
+      ],
       "pendingTopics": [
         "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
+        "late-fee"
       ]
     },
     {

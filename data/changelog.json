@@ -143,6 +143,15 @@
         "/states/kentucky",
         "/compare/stessa-vs-rentredi"
       ]
+    },
+    {
+      "date": "2026-12-11",
+      "type": "nightly",
+      "title": "Added Connecticut landlord rules (2 statute-cited rules) and Avail vs RentRedi comparison",
+      "paths": [
+        "/states/connecticut",
+        "/compare/avail-vs-rentredi"
+      ]
     }
   ]
 }

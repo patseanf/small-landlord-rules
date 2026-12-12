@@ -235,12 +235,35 @@
       "code": "CT",
       "name": "Connecticut",
       "slug": "connecticut",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-11",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "Up to two months' rent for tenants under 62; up to one month's rent for tenants 62 or older",
+          "detail": "Conn. Gen. Stat. 47a-21(b) says a landlord may not demand a security deposit of more than two months' rent from a tenant under sixty-two years of age, and not more than one month's rent from a tenant sixty-two or older. A landlord who received more than one month's rent from a tenant who later turns sixty-two must return the excess on the tenant's request. The statute defines a security deposit as any advance rental payment or installment payment, except an advance payment of the first month's rent or a deposit for a key or special equipment. Check the current statutes for later amendments.",
+          "quote": "In the case of a tenant under sixty-two years of age, a landlord shall not demand a security deposit in an amount that exceeds two months' rent.",
+          "citation": "Conn. Gen. Stat. 47a-21(a)(11), (b)",
+          "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_831.htm",
+          "sourceName": "Connecticut General Assembly, General Statutes Chapter 831 (Sec. 47a-21)",
+          "checkedAt": "2026-12-11",
+          "slug": "connecticut-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return rules",
+          "answer": "Within 21 days after the tenancy ends or 15 days after receiving the tenant's written forwarding address, whichever is later",
+          "detail": "Conn. Gen. Stat. 47a-21(d)(2) lets a tenant give the landlord a written forwarding address when the tenancy ends. Not later than twenty-one days after termination of the tenancy, or fifteen days after receiving the forwarding address, whichever is later, the landlord must deliver either the full deposit plus accrued interest, or the balance after deductions for damages together with a written statement itemizing the nature and amount of the damages. A landlord who violates this subsection is liable for twice the amount of the deposit; if the only violation is failing to deliver accrued interest, the landlord owes ten dollars or twice the accrued interest, whichever is greater. The statute also requires interest on deposits (subsection (i)), which this page does not summarize. Check the current statutes for later amendments.",
+          "quote": "Not later than twenty-one days after termination of a tenancy or fifteen days after receiving written notification of such tenant's forwarding address, whichever is later, each landlord other than a rent receiver shall deliver to the tenant or former tenant at such forwarding address either (A) the full amount of the security deposit paid by such tenant plus accrued interest, or (B) the balance of such security deposit and accrued interest after deduction for any damages suffered by such landlord by reason of such tenant's failure to comply with such tenant's obligations, together with a written statement itemizing the nature and amount of such damages.",
+          "citation": "Conn. Gen. Stat. 47a-21(d)(2)",
+          "sourceUrl": "https://www.cga.ct.gov/current/pub/chap_831.htm",
+          "sourceName": "Connecticut General Assembly, General Statutes Chapter 831 (Sec. 47a-21)",
+          "checkedAt": "2026-12-11",
+          "slug": "connecticut-deposit-return"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
         "late-fee",
         "entry-notice",
         "termination-notice"

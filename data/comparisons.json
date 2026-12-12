@@ -173,6 +173,21 @@
         "Check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-10"
+    },
+    {
+      "slug": "avail-vs-rentredi",
+      "a": "avail",
+      "b": "rentredi",
+      "title": "Avail vs RentRedi: fees compared",
+      "summary": "Avail has a free Unlimited plan and a $9/unit/month Unlimited Plus upgrade, with tenants paying ACH and card fees; RentRedi is one flat plan with every feature, listed at $12/month on its annual term and $29.95 month-to-month.",
+      "points": [
+        "Subscription: Avail Unlimited is $0/unit with unlimited units; Unlimited Plus is $9/unit per month. RentRedi has one plan with Monthly ($29.95/month), 6-Month and Annual ($12/month) terms; every term includes the full feature set with unlimited properties, tenants and teammates and a 30-day money-back guarantee.",
+        "Rent collection: Avail charges tenants $2.50 per bank transfer on the free plan and nothing on Unlimited Plus; card payments carry a 3.5% tenant-paid fee on any plan. RentRedi includes ACH, card and cash payments, autopay and automatic late fees on all terms; its pricing page does not list per-payment fees.",
+        "Screening: RentRedi screening is tenant-paid, $39.99 for credit, criminal and eviction reports or $49.99 with Plaid-certified income verification. Avail screening costs vary by location under state law and are usually tenant-paid, though the landlord can cover them.",
+        "Leases and extras: Avail includes state-specific lawyer-reviewed leases with digital signing on the free plan; Unlimited Plus adds FastPay, custom application questions, lease customization and a branded property website.",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-11"
     }
   ]
 }

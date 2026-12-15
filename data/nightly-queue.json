@@ -1,6 +1,6 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-14",
   "items": [
     {
       "id": "state-rules:alabama",
@@ -25,24 +25,6 @@
       "type": "state-rules",
       "title": "Utah landlord rules: deposit limit, return deadline, late fees, entry and notice",
       "targetSlug": "utah",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "state-rules:nevada",
-      "type": "state-rules",
-      "title": "Nevada landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "nevada",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "state-rules:iowa",
-      "type": "state-rules",
-      "title": "Iowa landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "iowa",
       "sourceHint": "Official state legislature code site or state AG/housing agency only",
       "priority": 2,
       "status": "queued"

@@ -507,16 +507,71 @@
       "code": "IA",
       "name": "Iowa",
       "slug": "iowa",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-14",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "Two months' rent maximum",
+          "detail": "Iowa Code 562A.12(1) bars a landlord from demanding or receiving a security deposit worth more than two months' rent. Deposits must be held in a federally insured bank, savings and loan or credit union and not commingled with the landlord's personal funds; they may be held in a trust account, and interest earned during the first five years of a tenancy belongs to the landlord. Check the current statutes for later amendments.",
+          "quote": "A landlord shall not demand or receive as a security deposit an amount or value in excess of two months’ rent.",
+          "citation": "Iowa Code 562A.12(1)-(2)",
+          "sourceUrl": "https://www.legis.iowa.gov/docs/code/562A.pdf",
+          "sourceName": "Iowa General Assembly, Iowa Code Chapter 562A (Uniform Residential Landlord and Tenant Law)",
+          "checkedAt": "2026-12-14",
+          "slug": "iowa-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 30 days after the tenancy ends and the landlord receives the tenant's mailing address or delivery instructions",
+          "detail": "Under Iowa Code 562A.12(3), the landlord must return the deposit or give a written statement of the specific reasons for withholding any part of it within 30 days of termination and receipt of the tenant's mailing address or delivery instructions. Deductions are limited to unpaid rent or other sums due, restoring the unit to its starting condition (ordinary wear and tear excepted), and certain costs of recovering possession from a tenant who does not act in good faith; damages must be described. A landlord who misses the 30 days forfeits the right to withhold any part of the deposit (562A.12(4)). If the tenant gives no address or instructions within one year of termination, the deposit reverts to the landlord. The landlord bears the burden of proving the reason for withholding. Check the current statutes for later amendments.",
+          "quote": "A landlord shall, within thirty days from the date of termination of the tenancy and receipt of the tenant’s mailing address or delivery instructions, return the rental deposit to the tenant or furnish to the tenant a written statement showing the specific reason for withholding of the rental deposit or any portion thereof.",
+          "citation": "Iowa Code 562A.12(3)-(4)",
+          "sourceUrl": "https://www.legis.iowa.gov/docs/code/562A.pdf",
+          "sourceName": "Iowa General Assembly, Iowa Code Chapter 562A (Uniform Residential Landlord and Tenant Law)",
+          "checkedAt": "2026-12-14",
+          "slug": "iowa-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "Rent up to $700/month: no more than $12 per day or $60 per month. Rent over $700/month: no more than $20 per day or $100 per month",
+          "detail": "Iowa Code 562A.9(4) caps late fees that a rental agreement may provide for, in two tiers based on monthly rent. This section sets a ceiling on the fee amount; it does not state a grace period. Check the current statutes for later amendments.",
+          "quote": "For rental agreements in which the rent does not exceed seven hundred dollars per month, a rental agreement shall not provide for a late fee that exceeds twelve dollars per day or a total amount of sixty dollars per month. For rental agreements in which the rent is greater than seven hundred dollars per month, a rental agreement shall not provide for a late fee that exceeds twenty dollars per day or a total amount of one hundred dollars per month.",
+          "citation": "Iowa Code 562A.9(4)",
+          "sourceUrl": "https://www.legis.iowa.gov/docs/code/562A.pdf",
+          "sourceName": "Iowa General Assembly, Iowa Code Chapter 562A (Uniform Residential Landlord and Tenant Law)",
+          "checkedAt": "2026-12-14",
+          "slug": "iowa-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 24 hours' notice, at reasonable times, except in an emergency or where notice is impracticable",
+          "detail": "Iowa Code 562A.19(3) requires a landlord to give at least twenty-four hours' notice of intent to enter and to enter only at reasonable times, except in an emergency or if giving notice is impracticable. The landlord may enter without consent in an emergency (562A.19(2)), may not abuse access or use it to harass the tenant, and otherwise has no right of access except by court order, as permitted by sections 562A.28 and 562A.29, or if the tenant has abandoned or surrendered the premises. A tenant may not unreasonably withhold consent for inspections, repairs, services or showings. Check the current statutes for later amendments.",
+          "quote": "Except in case of emergency or if it is impracticable to do so, the landlord shall give the tenant at least twenty-four hours’ notice of the landlord’s intent to enter and enter only at reasonable times.",
+          "citation": "Iowa Code 562A.19(1)-(4)",
+          "sourceUrl": "https://www.legis.iowa.gov/docs/code/562A.pdf",
+          "sourceName": "Iowa General Assembly, Iowa Code Chapter 562A (Uniform Residential Landlord and Tenant Law)",
+          "checkedAt": "2026-12-14",
+          "slug": "iowa-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Written notice at least 30 days before the periodic rental date specified in the notice",
+          "detail": "Under Iowa Code 562A.34(2), either the landlord or the tenant may end a month-to-month tenancy with written notice given to the other at least thirty days before the periodic rental date specified in the notice. A week-to-week tenancy needs written notice at least ten days before the termination date (562A.34(1)). Check the current statutes for later amendments.",
+          "quote": "The landlord or the tenant may terminate a month-to-month tenancy by a written notice given to the other at least thirty days prior to the periodic rental date specified in the notice.",
+          "citation": "Iowa Code 562A.34(1)-(2)",
+          "sourceUrl": "https://www.legis.iowa.gov/docs/code/562A.pdf",
+          "sourceName": "Iowa General Assembly, Iowa Code Chapter 562A (Uniform Residential Landlord and Tenant Law)",
+          "checkedAt": "2026-12-14",
+          "slug": "iowa-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "KS",
@@ -951,14 +1006,59 @@
       "code": "NV",
       "name": "Nevada",
       "slug": "nevada",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
+      "status": "verified",
+      "checkedAt": "2026-12-14",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "3 months' periodic rent maximum (including last month's rent and any surety bond)",
+          "detail": "NRS 118A.242(1) bars a landlord from demanding or receiving a security deposit or surety bond, or a combination, including last month's rent, worth more than 3 months' periodic rent. A tenant may, with the landlord's consent, buy a surety bond in place of part or all of the deposit; the landlord does not have to accept one and cannot require one. A rental agreement cannot call the deposit nonrefundable, except for a reasonable nonrefundable cleaning charge. Check the current statutes for later amendments.",
+          "quote": "The landlord may not demand or receive a security deposit or a surety bond, or a combination thereof, including the last month’s rent, whose total amount or value exceeds 3 months’ periodic rent.",
+          "citation": "NRS 118A.242(1)-(3), (8)",
+          "sourceUrl": "https://www.leg.state.nv.us/nrs/nrs-118a.html",
+          "sourceName": "Nevada Legislature, Nevada Revised Statutes Chapter 118A",
+          "checkedAt": "2026-12-14",
+          "slug": "nevada-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 30 days after the tenancy ends, with an itemized written accounting",
+          "detail": "NRS 118A.242(4) limits deductions to amounts reasonably necessary for unpaid rent, repair of damage beyond normal wear, and reasonable cleaning costs. The landlord must provide an itemized written accounting and return the remainder no later than 30 days after the tenancy ends, by hand at the place rent is paid or by mail to the tenant's present or last known address. If the landlord fails or refuses to return the remainder within 30 days, the landlord is liable for damages equal to the entire deposit, plus an additional sum fixed by the court of up to the entire deposit (118A.242(6)-(7)). Check the current statutes for later amendments.",
+          "quote": "The landlord shall provide the tenant with an itemized, written accounting of the disposition of the security deposit or surety bond, or a combination thereof, and return any remaining portion of the security deposit to the tenant no later than 30 days after the termination of the tenancy",
+          "citation": "NRS 118A.242(4), (6)-(7)",
+          "sourceUrl": "https://www.leg.state.nv.us/nrs/nrs-118a.html",
+          "sourceName": "Nevada Legislature, Nevada Revised Statutes Chapter 118A",
+          "checkedAt": "2026-12-14",
+          "slug": "nevada-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "Reasonable late fee only, no sooner than 3 calendar days after rent is due, capped at 5% of the periodic rent",
+          "detail": "NRS 118A.210(4) allows a reasonable late fee only as set forth in the rental agreement. In a tenancy longer than week to week, no late fee may be charged until at least 3 calendar days after the rent due date; the fee must not exceed 5 percent of the periodic rent; and the maximum may not be increased based on a late fee previously imposed. Check the current statutes for later amendments.",
+          "quote": "In a tenancy that is longer than week to week, no late fee may be charged or imposed until at least 3 calendar days after the date that rent is due; Such a late fee must not exceed 5 percent of the amount of the periodic rent;",
+          "citation": "NRS 118A.210(4)",
+          "sourceUrl": "https://www.leg.state.nv.us/nrs/nrs-118a.html",
+          "sourceName": "Nevada Legislature, Nevada Revised Statutes Chapter 118A",
+          "checkedAt": "2026-12-14",
+          "slug": "nevada-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 24 hours' notice, during normal business hours, except in an emergency or with the tenant's express consent to shorter notice",
+          "detail": "NRS 118A.330(3) requires at least 24 hours' notice of intent to enter, and entry only at reasonable times during normal business hours unless the tenant expressly consents to shorter notice or to entry during nonbusiness hours for that particular entry. The landlord may enter without consent in an emergency (subsection 2), may not abuse access or harass the tenant, and has no other right of access except by court order, where the tenant has abandoned or surrendered the premises, or where permitted under NRS 118A.440. Check the current statutes for later amendments.",
+          "quote": "Except in case of emergency, the landlord shall give the tenant at least 24 hours’ notice of intent to enter and may enter only at reasonable times during normal business hours unless the tenant expressly consents to shorter notice or to entry during nonbusiness hours with respect to the particular entry.",
+          "citation": "NRS 118A.330(1)-(4)",
+          "sourceUrl": "https://www.leg.state.nv.us/nrs/nrs-118a.html",
+          "sourceName": "Nevada Legislature, Nevada Revised Statutes Chapter 118A",
+          "checkedAt": "2026-12-14",
+          "slug": "nevada-entry-notice"
+        }
+      ],
       "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
         "termination-notice"
       ]
     },

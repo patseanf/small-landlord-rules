@@ -152,6 +152,15 @@
         "/states/connecticut",
         "/compare/avail-vs-rentredi"
       ]
+    },
+    {
+      "date": "2026-12-14",
+      "type": "nightly",
+      "title": "Added Iowa landlord rules (5 rules from the official Iowa Code) and Nevada landlord rules (4 rules from the official Nevada Revised Statutes)",
+      "paths": [
+        "/states/iowa",
+        "/states/nevada"
+      ]
     }
   ]
 }

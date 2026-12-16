@@ -11,16 +11,71 @@
       "code": "AL",
       "name": "Alabama",
       "slug": "alabama",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-15",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "One month's periodic rent maximum, except for pets, changes to the premises, or increased liability risks",
+          "detail": "Ala. Code 35-9A-201(a) bars a landlord from demanding or receiving money as security in an amount in excess of one month's periodic rent for the tenant's obligations under a rental agreement, except for pets, changes to the premises, or increased liability risks to the landlord or premises. A rental agreement may not require the tenant to waive the chapter's security deposit requirements (35-9A-163(a)(1)). Check the current code for later amendments.",
+          "quote": "A landlord may not demand or receive money as security, in an amount in excess of one month’s periodic rent, except for pets, changes to the premises, or increased liability risks to the landlord or premises, for tenant’s obligations under a rental agreement.",
+          "citation": "Ala. Code 35-9A-201(a)",
+          "sourceUrl": "https://alison.legislature.state.al.us/code-of-alabama?section=35-9A-201",
+          "sourceName": "Alabama Legislature, Code of Alabama (Title 35, Chapter 9A, Alabama Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-15",
+          "slug": "alabama-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 60 days after the tenancy ends and the tenant delivers possession; double the original deposit if the refund or accounting is not mailed in time",
+          "detail": "Under Ala. Code 35-9A-201(b), the landlord may apply the deposit to accrued rent and damages from the tenant's noncompliance with 35-9A-301, itemized in a written notice delivered to the tenant together with the amount due 60 days after termination of the tenancy and delivery of possession. If the landlord does not refund the entire deposit, it must provide an itemized list of amounts withheld within the 60-day period (subsection (c)). The tenant must give a valid forwarding address in writing; otherwise the landlord mails to the tenant's last known address or the property, and an unclaimed deposit or outstanding check is forfeited after 90 days (subsection (d)). If the landlord fails to mail a timely refund or accounting within the 60-day period, the landlord must pay the tenant double the amount of the tenant's original deposit (subsection (f)). Check the current code for later amendments.",
+          "quote": "If the landlord fails to mail a timely refund or accounting within the 60-day period, the landlord shall pay the tenant double the amount of the tenant’s original deposit.",
+          "citation": "Ala. Code 35-9A-201(b)-(f)",
+          "sourceUrl": "https://alison.legislature.state.al.us/code-of-alabama?section=35-9A-201",
+          "sourceName": "Alabama Legislature, Code of Alabama (Title 35, Chapter 9A, Alabama Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-15",
+          "slug": "alabama-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late fee cap or grace period in the Alabama Uniform Residential Landlord and Tenant Act; late fees are left to the rental agreement",
+          "detail": "None of the sections of the Alabama Uniform Residential Landlord and Tenant Act (Ala. Code 35-9A-101 through 35-9A-603) sets a maximum late fee or a grace period before a late fee may be charged. The Act lets landlords and tenants include terms not prohibited by the chapter or other law (35-9A-161(a)), and its nonpayment provision refers to a notice specifying \"the amount of rent and any late fees owed\" (35-9A-421(b)), which treats late fees as something the agreement may provide for. A court may refuse to enforce, or limit, a rental agreement provision it finds unconscionable (35-9A-143). This summary covers Chapter 35-9A only; other law may apply. Check the current code for later amendments.",
+          "quote": "A landlord and a tenant may include in a rental agreement terms and conditions not prohibited by this chapter or other law, including rent, term of the agreement, and other provisions governing the rights and obligations of the parties.",
+          "citation": "Ala. Code 35-9A-161(a); 35-9A-421(b); 35-9A-143",
+          "sourceUrl": "https://alison.legislature.state.al.us/code-of-alabama?section=35-9A-161",
+          "sourceName": "Alabama Legislature, Code of Alabama (Title 35, Chapter 9A, Alabama Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-15",
+          "slug": "alabama-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least two days' notice before entering to show the premises, at reasonable times, unless notice is impracticable; emergencies and some other entries don't need consent",
+          "detail": "Ala. Code 35-9A-303(a) says a tenant shall not unreasonably withhold consent to entry to inspect, make repairs or improvements, supply services, or exhibit the unit. Under subsection (b), the landlord may enter without consent in an emergency, under a court order, as permitted by 35-9A-422 and 35-9A-423(b), when it reasonably believes the tenant has abandoned or surrendered the premises, and, at reasonable times and with the prior notice in subsection (c), to show the premises to a prospective tenant or purchaser if the tenant signed a separate general notice allowing such access within four months of the end of the agreement. Subsection (c) says that, except as provided in the section or unless impracticable, the landlord may show the premises at any reasonable time by giving at least two days' notice of intent to enter, and may enter only at reasonable times; posting a note on the primary entry door with the intended time and purpose is a permitted method of notice. If the landlord gave a separate general notice or advance schedule of more than two days for repairs, maintenance, pest control or health or safety service, no additional notice is required, and a tenant may consent to access on less than two days' notice (subsection (d)). A tenant's request for repairs or maintenance is deemed consent for that work (subsection (e)). The landlord may not abuse access or use it to harass the tenant. Check the current code for later amendments.",
+          "quote": "Except as provided in this section or unless it is impracticable to do so, the landlord may show the premises at any reasonable time by giving the tenant at least two days’ notice of the landlord’s intent to enter and may enter only at reasonable times.",
+          "citation": "Ala. Code 35-9A-303(a)-(e)",
+          "sourceUrl": "https://alison.legislature.state.al.us/code-of-alabama?section=35-9A-303",
+          "sourceName": "Alabama Legislature, Code of Alabama (Title 35, Chapter 9A, Alabama Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-15",
+          "slug": "alabama-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Written notice at least 30 days before the periodic rental date specified in the notice",
+          "detail": "Under Ala. Code 35-9A-441(b), either the landlord or the tenant may end a month-to-month tenancy by written notice given to the other at least 30 days before the periodic rental date specified in the notice. A week-to-week tenancy needs written notice at least seven days before the termination date in the notice (subsection (a)). Unless the rental agreement fixes a definite term, a tenancy is week-to-week if the tenant pays weekly rent and month-to-month otherwise (35-9A-161(d)). Check the current code for later amendments.",
+          "quote": "The landlord or the tenant may terminate a month-to-month tenancy by a written notice given to the other at least 30 days before the periodic rental date specified in the notice.",
+          "citation": "Ala. Code 35-9A-441(a)-(b)",
+          "sourceUrl": "https://alison.legislature.state.al.us/code-of-alabama?section=35-9A-441",
+          "sourceName": "Alabama Legislature, Code of Alabama (Title 35, Chapter 9A, Alabama Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-15",
+          "slug": "alabama-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "AK",

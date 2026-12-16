@@ -161,6 +161,15 @@
         "/states/iowa",
         "/states/nevada"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "type": "nightly",
+      "title": "Added Alabama landlord rules (5 rules from the official Code of Alabama) and SimplifyEm tool review",
+      "paths": [
+        "/states/alabama",
+        "/tools/simplifyem"
+      ]
     }
   ]
 }

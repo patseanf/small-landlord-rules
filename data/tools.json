@@ -791,6 +791,77 @@
       ],
       "bestFor": "Landlords with a few units who want simple on-device rent and expense records rather than online rent collection",
       "checkedAt": "2026-12-01"
+    },
+    {
+      "slug": "simplifyem",
+      "name": "SimplifyEm",
+      "category": "All-in-one landlord software",
+      "website": "https://www.simplifyem.com/",
+      "pricingUrl": "https://www.simplifyem.com/features-pricing/",
+      "plans": [
+        {
+          "name": "P5",
+          "price": "Starts at $35/month",
+          "note": "Manage up to 5 units"
+        },
+        {
+          "name": "P10",
+          "price": "Starts at $45/month",
+          "note": "Manage up to 10 units"
+        },
+        {
+          "name": "P20",
+          "price": "Starts at $55/month",
+          "note": "Manage up to 20 units"
+        },
+        {
+          "name": "P30",
+          "price": "Starts at $65/month",
+          "note": "Manage up to 30 units"
+        },
+        {
+          "name": "P50",
+          "price": "$90/month",
+          "note": "Manage up to 50 units"
+        },
+        {
+          "name": "P75",
+          "price": "$120/month",
+          "note": "Manage up to 75 units"
+        },
+        {
+          "name": "P100",
+          "price": "$150/month",
+          "note": "Manage up to 100 units"
+        },
+        {
+          "name": "P100+",
+          "price": "+$12.50 per extra 10 units/month",
+          "note": "Add increments of 10 units above 100"
+        },
+        {
+          "name": "P2000",
+          "price": "$2525/month",
+          "note": "Manage up to 2000 units"
+        }
+      ],
+      "screening": "As low as $19.95 per screening",
+      "ach": "Free incoming ACH payments (no merchant account or bank setup fees)",
+      "card": "Check provider (pricing page says the tenant pays the processing fee by default, but does not list a card rate)",
+      "notes": [
+        "Plans are tiered by number of units; the pricing page's plan calculator uses the same monthly prices.",
+        "Features marked for Starter (1-30 units) plans, such as portals, two-way texting and late-fee automation, are available on P10, P20 and P30 for an additional $10/month; Plus covers 1-2000 units.",
+        "Advertise vacancies: $3 for a listing. Online rental applications: $3 per application. Online lease form: $10 per form on Starter, as low as $5 per form on Plus.",
+        "The pricing page also contains older tablet-only tables with lower prices (for example $20/month for up to 10 units); the desktop and mobile table and the plan calculator show the prices listed here."
+      ],
+      "sources": [
+        {
+          "label": "SimplifyEm features and pricing",
+          "url": "https://www.simplifyem.com/features-pricing/"
+        }
+      ],
+      "bestFor": "Landlords who want accounting, tenant tracking and online rent collection priced by number of units",
+      "checkedAt": "2026-12-15"
     }
   ]
 }

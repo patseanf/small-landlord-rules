@@ -862,6 +862,40 @@
       ],
       "bestFor": "Landlords who want accounting, tenant tracking and online rent collection priced by number of units",
       "checkedAt": "2026-12-15"
+    },
+    {
+      "slug": "tellus",
+      "name": "Tellus",
+      "category": "All-in-one landlord software",
+      "website": "https://www.tellusapp.com/",
+      "pricingUrl": "https://www.tellusapp.com/fees/",
+      "plans": [
+        {
+          "name": "Property management tools",
+          "price": "Free",
+          "note": "The fee schedule says the property management tools are free for landlords and tenants"
+        }
+      ],
+      "screening": "$39 for 1 credit bureau; $49 for 2 credit bureaus (renter pays, unless the landlord pays)",
+      "ach": "Free to collect or pay rent by ACH; receiving rent by standard ACH is free for the landlord",
+      "card": "3.40% of the payment, paid by the tenant and added to the payment, for rent paid by credit or debit card",
+      "notes": [
+        "Fee schedule effective December 1, 2026, last modified December 7, 2026.",
+        "Faster payout of rent to the landlord's bank (FedNow, or Same Day ACH if FedNow is not available) costs 1% of the amount, at least $2.00 and at most $25.00, taken from the payout.",
+        "Listing a home on Tellus's free partner sites is free. Paid listing sites or premium placement cost the price the app shows before the landlord chooses it.",
+        "Withdrawing from the Property Payment Account is free by standard ACH only.",
+        "The Assurance Account, a security deposit alternative, is free for the landlord and the tenant.",
+        "Late fees are set by the landlord in the lease. Tellus calculates and collects them and does not set or keep them.",
+        "Screening prices, and who pays, can differ by state where the law requires it."
+      ],
+      "sources": [
+        {
+          "label": "Tellus fee schedule",
+          "url": "https://www.tellusapp.com/fees/"
+        }
+      ],
+      "bestFor": "Landlords who want free property-management tools and free ACH rent collection, with optional paid card payments, faster payouts, and screening",
+      "checkedAt": "2026-12-16"
     }
   ]
 }

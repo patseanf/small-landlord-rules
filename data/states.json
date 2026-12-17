@@ -1384,16 +1384,71 @@
       "code": "OK",
       "name": "Oklahoma",
       "slug": "oklahoma",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-16",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No maximum security deposit amount is stated in Oklahoma Statutes Title 41; a required deposit must be kept in an escrow account in Oklahoma at a federally insured financial institution",
+          "detail": "Oklahoma Statutes Title 41, including the Oklahoma Residential Landlord and Tenant Act, does not state a maximum amount a landlord may require as a damage or security deposit. Section 41-115(A) instead requires that any damage or security deposit required by a landlord be kept in an escrow account for the tenant, maintained in the State of Oklahoma with a federally insured financial institution, and it makes misappropriation of the deposit unlawful. A rental agreement provision that conflicts with the Act is unenforceable (41-103(B)). This summary covers Title 41 only; other law may apply. Check the current statutes for later amendments.",
+          "quote": "Any damage or security deposit required by a landlord of a tenant must be kept in an escrow account for the tenant, which account shall be maintained in the State of Oklahoma with a federally insured financial institution.",
+          "citation": "Okla. Stat. tit. 41, § 115(A)",
+          "sourceUrl": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os41.pdf",
+          "sourceName": "Oklahoma Legislature, Oklahoma Statutes Title 41 (Landlord and Tenant)",
+          "checkedAt": "2026-12-16",
+          "slug": "oklahoma-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 45 days after the tenancy ends, possession is delivered, and the tenant makes a written demand; if the tenant does not demand it in writing within 6 months, the deposit reverts to the landlord",
+          "detail": "Under Okla. Stat. tit. 41, § 115(B), when the tenancy ends the landlord may apply the security deposit to accrued rent and to damages from the tenant's noncompliance with the Act and the rental agreement, itemized in a written statement delivered by mail (return receipt requested, signed for by a person of statutory service age) or in person if the tenant can reasonably be found. If the landlord proposes to keep any portion for rent, damages, or other legally allowable charges, the landlord must return the balance without interest within 45 days after termination of the tenancy, delivery of possession, and written demand by the tenant. If the tenant does not make that written demand within six months after termination, the deposit reverts to the landlord and the tenant's interest in it ends. Unless the rental agreement provides otherwise, the tenant may not apply the deposit to the last month's rent (subsection F). Check the current statutes for later amendments.",
+          "quote": "the landlord shall return the balance of the security deposit without interest to the tenant within forty-five (45) days after the termination of tenancy, delivery of possession and written demand by the tenant.",
+          "citation": "Okla. Stat. tit. 41, § 115(B), (F)",
+          "sourceUrl": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os41.pdf",
+          "sourceName": "Oklahoma Legislature, Oklahoma Statutes Title 41 (Landlord and Tenant)",
+          "checkedAt": "2026-12-16",
+          "slug": "oklahoma-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late fee cap or late-fee grace period is stated in Oklahoma Statutes Title 41; the 5-day period in the delinquent-rent section is the time to pay after the landlord's written demand before the landlord may terminate",
+          "detail": "Oklahoma Statutes Title 41 does not set a maximum late fee or a grace period before a late fee may be charged. Section 41-131(A) lets a landlord sue for unpaid rent or wait until the cure period in subsection B. Subsection B lets the landlord terminate a rental agreement for failure to pay rent when due if the tenant fails to pay within five days after written notice of the landlord's demand for payment. That five-day period is a cure period before termination for nonpayment, not a stated grace period for late fees. Rent is payable at the time and place agreed by the parties (41-109(B)). A rental agreement provision that conflicts with the Oklahoma Residential Landlord and Tenant Act is unenforceable (41-103(B)). This summary covers Title 41 only; other law may apply. Check the current statutes for later amendments.",
+          "quote": "A landlord may terminate a rental agreement for failure to pay rent when due, if the tenant fails to pay the rent within five (5) days after written notice of landlord's demand for payment.",
+          "citation": "Okla. Stat. tit. 41, § 131(A)-(B); § 109(B)",
+          "sourceUrl": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os41.pdf",
+          "sourceName": "Oklahoma Legislature, Oklahoma Statutes Title 41 (Landlord and Tenant)",
+          "checkedAt": "2026-12-16",
+          "slug": "oklahoma-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least one day's notice of intent to enter, and only at reasonable times, except in an emergency or unless notice is impracticable",
+          "detail": "Under Okla. Stat. tit. 41, § 128(A), a tenant shall not unreasonably withhold consent for the landlord, its agents, and employees to enter to inspect, make necessary or agreed repairs, decorations, alterations or improvements, supply necessary or agreed services, or show the dwelling unit to prospective or actual purchasers, mortgagees, tenants, workmen, or contractors. The landlord may enter without consent in an emergency (subsection B). The landlord shall not abuse the right of access or use it to harass the tenant, and except in an emergency or unless it is impracticable, the landlord shall give at least one day's notice of intent to enter and may enter only at reasonable times (subsection C). Unless the tenant has abandoned or surrendered the premises, the landlord has no other right of access during a tenancy except as the Act provides or under a court order (subsection D). If the tenant refuses lawful access, the landlord may seek injunctive relief or terminate the rental agreement (subsection E). Check the current statutes for later amendments.",
+          "quote": "Except in case of emergency or unless it is impracticable to do so, the landlord shall give the tenant at least one (1) day's notice of his intent to enter and may enter only at reasonable times.",
+          "citation": "Okla. Stat. tit. 41, § 128(A)-(E)",
+          "sourceUrl": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os41.pdf",
+          "sourceName": "Oklahoma Legislature, Oklahoma Statutes Title 41 (Landlord and Tenant)",
+          "checkedAt": "2026-12-16",
+          "slug": "oklahoma-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Written notice at least 30 days before the date the termination is to become effective; the 30-day period starts when the notice is served",
+          "detail": "Under Okla. Stat. tit. 41, § 111(A), except as otherwise provided in the Oklahoma Residential Landlord and Tenant Act, when the tenancy is month-to-month or a tenancy at will, the landlord or tenant may terminate it by giving written notice to the other at least 30 days before the date the termination is to become effective. The 30-day period begins when the notice is served as subsection E provides. A tenancy shorter than month-to-month may be ended by written notice at least seven days before the termination date (subsection B). Unless the rental agreement fixes a definite term in writing, the tenancy is week-to-week for a roomer or boarder who pays weekly rent, and month-to-month in all other cases (41-110). Check the current statutes for later amendments.",
+          "quote": "when the tenancy is month-to-month or tenancy at will, the landlord or tenant may terminate the tenancy provided the landlord or tenant gives a written notice to the other at least thirty (30) days before the date upon which the termination is to become effective.",
+          "citation": "Okla. Stat. tit. 41, § 111(A)-(B)",
+          "sourceUrl": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os41.pdf",
+          "sourceName": "Oklahoma Legislature, Oklahoma Statutes Title 41 (Landlord and Tenant)",
+          "checkedAt": "2026-12-16",
+          "slug": "oklahoma-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "OR",

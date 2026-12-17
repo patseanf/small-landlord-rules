@@ -170,6 +170,15 @@
         "/states/alabama",
         "/tools/simplifyem"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "type": "nightly",
+      "title": "Added Oklahoma landlord rules (5 rules from the official Oklahoma Statutes Title 41) and Tellus tool review",
+      "paths": [
+        "/states/oklahoma",
+        "/tools/tellus"
+      ]
     }
   ]
 }

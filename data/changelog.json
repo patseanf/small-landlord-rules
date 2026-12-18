@@ -179,6 +179,15 @@
         "/states/oklahoma",
         "/tools/tellus"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "type": "nightly",
+      "title": "Added Utah landlord rules (5 rules from the official Utah Code) and Azibo tool review",
+      "paths": [
+        "/states/utah",
+        "/tools/azibo"
+      ]
     }
   ]
 }

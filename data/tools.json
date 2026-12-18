@@ -896,6 +896,52 @@
       ],
       "bestFor": "Landlords who want free property-management tools and free ACH rent collection, with optional paid card payments, faster payouts, and screening",
       "checkedAt": "2026-12-16"
+    },
+    {
+      "slug": "azibo",
+      "name": "Azibo",
+      "category": "All-in-one landlord software",
+      "website": "https://www.azibo.com/",
+      "pricingUrl": "https://www.azibo.com/pricing",
+      "plans": [
+        {
+          "name": "Azibo Platform",
+          "price": "No monthly fees",
+          "note": "Unlimited properties, units, portfolios and connected bank accounts; the pricing page describes rent collection with no monthly fees and no ACH transaction fees"
+        }
+      ],
+      "screening": "$39.99 per credit and background check, charged to the applicant by default (free for property owners and managers; they can choose to pay all or part of it); digital renter applications are free",
+      "ach": "Free: no ACH transaction fees for owners or managers, and ACH is free for renters",
+      "card": "2.99% convenience fee for rent paid by credit or debit card",
+      "notes": [
+        "State-specific lease agreements with eSign cost $29.99 per lease. Association digital lease: free to download, $9.99 with eSign.",
+        "Collaborate (adding collaborators) costs $99 per seat per year, charged at the beginning of the subscription.",
+        "Premium onboarding costs $300 for up to 100 units.",
+        "Azibo Credit Boost, which reports on-time rent payments to credit bureaus, costs renters $4.99 per month.",
+        "The pricing page says accelerated payouts are free; its desktop layout says payouts are as fast as 2 business days and its mobile layout says within 3 business days, compared with 5 business days for standard ACH.",
+        "The pricing page's mobile and desktop layouts list different fees for partial rent payments ($1.99 versus $4.99 per payment after the first, for renters), so that fee is not listed here.",
+        "Azibo's pricing page says it makes money from interest on cash balances and commissions on partner products rather than recurring fees."
+      ],
+      "sources": [
+        {
+          "label": "Azibo pricing",
+          "url": "https://www.azibo.com/pricing"
+        },
+        {
+          "label": "Azibo tenant screening",
+          "url": "https://www.azibo.com/tenant-screening"
+        },
+        {
+          "label": "Azibo lease creation",
+          "url": "https://www.azibo.com/lease-creation"
+        },
+        {
+          "label": "Azibo Collaborate",
+          "url": "https://www.azibo.com/collaborate"
+        }
+      ],
+      "bestFor": "Landlords who want free rent collection, accounting and maintenance tools with no monthly fee, with paid leases, screening charged to applicants, and card payments paid by renters",
+      "checkedAt": "2026-12-17"
     }
   ]
 }

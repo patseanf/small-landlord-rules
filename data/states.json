@@ -1718,16 +1718,71 @@
       "code": "UT",
       "name": "Utah",
       "slug": "utah",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-17",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No maximum security deposit amount is stated in Utah Code Title 57, Chapter 17 (Residential Renters' Deposits) or Chapter 22 (Utah Fit Premises Act); a deposit may be made partly non-refundable only if that is stated in writing to the renter when the deposit is taken",
+          "detail": "Utah Code Title 57, Chapter 17 (Residential Renters' Deposits) does not state a maximum amount an owner may require as a deposit, and neither does the Utah Fit Premises Act (Title 57, Chapter 22). Chapter 17 instead sets rules for returning deposits and for non-refundable deposits: under 57-17-2, if there is a written agreement and any part of the deposit is to be made non-refundable, it must be so stated in writing to the renter at the time the deposit is taken by the owner or designated agent. Before accepting an application fee or any other payment from a prospective renter, the owner must disclose in writing a good faith estimate of the rent and of each fixed, non-rent expense in the rental agreement (57-22-4(3)). This summary covers Title 57, Chapters 17 and 22; other law may apply. Check the current code for later amendments.",
+          "quote": "If there is a written agreement and if any part of the deposit is to be made non-refundable, it must be so stated in writing to the renter at the time the deposit is taken by the owner or designated agent.",
+          "citation": "Utah Code 57-17-2; 57-22-4(3)",
+          "sourceUrl": "https://le.utah.gov/xcode/Title57/Chapter17/57-17.html",
+          "sourceName": "Utah Legislature, Utah Code Title 57, Chapter 17 (Residential Renters' Deposits)",
+          "checkedAt": "2026-12-17",
+          "slug": "utah-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "No later than 30 days after the renter vacates and returns possession; if the owner misses that deadline, the renter may serve a notice, and the owner then has five business days to comply",
+          "detail": "Under Utah Code 57-17-3(2), no later than 30 days after the day on which a renter vacates and returns possession of a rental property, the owner or the owner's agent shall mail or deliver to the renter at the renter's last known address, or send electronically by a means the renter provided, the balance of any deposit, the balance of any prepaid rent, and, if deductions were made, a written notice that itemizes and explains the reason for each deduction. The deposit may be applied to rent, damage beyond reasonable wear and tear, other costs and fees provided for in the contract, or cleaning (57-17-3(1)). If the owner fails to comply, the renter may serve a Tenant's Notice to Provide Deposit Disposition (57-17-3(3)-(4)), and the owner must then comply within five business days after service (57-17-3(5)). If the owner still fails to comply, the renter may recover the full deposit and prepaid rent if not timely returned, plus a civil penalty of $100; a renter who did not serve the notice is not entitled to relief under that section (57-17-5). If any part of a deposit is non-refundable, that must have been stated in writing to the renter when the deposit was taken (57-17-2). Check the current code for later amendments.",
+          "quote": "No later than 30 days after the day on which a renter vacates and returns possession of a rental property to the owner or the owner's agent, the owner or the owner's agent shall mail or deliver to the renter at the renter's last known address or electronically to the renter by a means provided to the owner or owner's agent by the renter:",
+          "citation": "Utah Code 57-17-3(1)-(5); 57-17-5",
+          "sourceUrl": "https://le.utah.gov/xcode/Title57/Chapter17/57-17.html",
+          "sourceName": "Utah Legislature, Utah Code Title 57, Chapter 17 (Residential Renters' Deposits)",
+          "checkedAt": "2026-12-17",
+          "slug": "utah-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "A late fee may not exceed the greater of 10% of the rent agreed to in the rental agreement or $75; no late-fee grace period is stated in the Utah Fit Premises Act",
+          "detail": "Utah Code 57-22-4(5)(a) says an owner may not charge a renter a late fee that exceeds the greater of 10% of the rent agreed to in the rental agreement or $75. Under subsection (5)(b), an owner also may not charge a fee, fine, assessment, interest, or other cost in an amount greater than the amount agreed to in the rental agreement, or one that is not included in the rental agreement, unless the rental agreement is month-to-month and the owner gives the renter a 15-day notice of the charge. Subsection (8) says nothing in the section prohibits any fee, fine, assessment, interest, or cost that is allowed by law or stated in the rental agreement. Section 57-22-4 does not state a grace period before a late fee may be charged. The three-business-day period in the unlawful detainer statute (78B-6-802(1)(c)) is the time to pay or surrender after a written pay-or-quit notice, not a stated grace period for late fees. Check the current code for later amendments.",
+          "quote": "An owner may not charge a renter: a late fee that exceeds the greater of: 10% of the rent agreed to in the rental agreement; or $75;",
+          "citation": "Utah Code 57-22-4(5), (8)",
+          "sourceUrl": "https://le.utah.gov/xcode/Title57/Chapter22/57-22-S4.html",
+          "sourceName": "Utah Legislature, Utah Code 57-22-4 (Utah Fit Premises Act, Owner's duties)",
+          "checkedAt": "2026-12-17",
+          "slug": "utah-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 24 hours' prior notice of the owner's entry, unless the rental agreement provides otherwise",
+          "detail": "Utah Code 57-22-4(2) says that, except as otherwise provided in the rental agreement, an owner shall provide the renter at least 24 hours' prior notice of the owner's entry into the renter's residential rental unit. A renter may not unreasonably deny access to, refuse entry to, or withhold consent to enter the unit to the owner, agent, or manager for the purpose of making repairs to the unit (57-22-5(2)(c)). Under 57-22-4(9), a renter may not use an owner's failure to comply with subsection (2) to excuse the renter's compliance with the rental agreement or to bring a cause of action against the owner. Check the current code for later amendments.",
+          "quote": "Except as otherwise provided in the rental agreement, an owner shall provide the renter at least 24 hours prior notice of the owner's entry into the renter's residential rental unit.",
+          "citation": "Utah Code 57-22-4(2); 57-22-5(2)(c)",
+          "sourceUrl": "https://le.utah.gov/xcode/Title57/Chapter22/57-22-S4.html",
+          "sourceName": "Utah Legislature, Utah Code 57-22-4 (Utah Fit Premises Act, Owner's duties)",
+          "checkedAt": "2026-12-17",
+          "slug": "utah-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Notice requiring the tenant to quit at the end of a month or period, served 15 calendar days or more before the end of that month or period",
+          "detail": "Utah Code 78B-6-802(1)(b)(i) treats a tenant who leased real property for an indefinite time with monthly or other periodic rent reserved as guilty of unlawful detainer if the tenant continues in possession after the end of any month or period, in cases where the owner, the owner's designated agent, or any successor in estate of the owner, 15 calendar days or more before the end of that month or period, has served notice requiring the tenant to quit the premises at the expiration of that month or period. For a tenancy at will, the notice is not less than five calendar days (78B-6-802(1)(b)(ii)). A lease for a specified term ends without notice at the expiration of that term (78B-6-802(1)(a)). Check the current code for later amendments.",
+          "quote": "continues in possession of the property in person or by subtenant after the end of any month or period, in cases where the owner, the owner's designated agent, or any successor in estate of the owner, 15 calendar days or more before the end of that month or period, has served notice requiring the tenant to quit the premises at the expiration of that month or period;",
+          "citation": "Utah Code 78B-6-802(1)(b)",
+          "sourceUrl": "https://le.utah.gov/xcode/Title78B/Chapter6/78B-6-S802.html",
+          "sourceName": "Utah Legislature, Utah Code 78B-6-802 (Unlawful detainer)",
+          "checkedAt": "2026-12-17",
+          "slug": "utah-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "VT",

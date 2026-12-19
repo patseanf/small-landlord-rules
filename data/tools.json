@@ -381,65 +381,93 @@
       "name": "Zillow Rental Manager",
       "category": "Listings + applications",
       "website": "https://www.zillow.com/rental-manager/",
-      "pricingUrl": "https://www.zillow.help/article/paying-for-your-zillow-rental-manager-listings-zd30237393777555",
+      "pricingUrl": "https://www.zillow.help/article/Pay-for-a-Zillow-Rental-Manager-premium-listing",
       "plans": [
         {
           "name": "Listing",
           "price": "Free",
-          "note": null
+          "note": "All listings posted directly to Zillow Rental Manager are free to publish"
         },
         {
           "name": "Premium listing",
-          "price": "$39.99 per listing",
-          "note": "up to 90 days; no auto-renew"
+          "price": "One-time flat fee; price varies by market",
+          "note": "Premium benefits for up to 90 days; not a subscription and does not renew automatically; Zillow says to log in to see the rate for your area"
         }
       ],
-      "screening": "Free for landlords; renters pay $40 (reusable for 30 days)",
-      "ach": "Check provider",
-      "card": "Check provider",
+      "screening": "Free for landlords; renters pay a $40 application fee that includes screening reports and lets them apply to an unlimited number of participating rentals for 30 days",
+      "ach": "Free: online rent collection is free for landlords, and tenants pay nothing when they pay by ACH",
+      "card": "Tenants pay a 2.95% fee for credit card payments and a $9.95 fee for debit card rent payments ($4.95 for other rent-related charges)",
       "notes": [
-        "Free and premium listings include online screening and rent payments."
+        "Free and premium listings include online tenant screening and online rent payments.",
+        "Zillow's earlier help article on paying for listings, previously cited here, no longer shows listing prices; the current premium listing help article says premium pricing can vary by market and does not list a fixed price.",
+        "With Fast Payments, rent can reach the landlord's account in as little as 2 business days; some payments may take up to 5 business days."
       ],
       "sources": [
         {
-          "label": "Zillow help: paying for listings",
-          "url": "https://www.zillow.help/article/paying-for-your-zillow-rental-manager-listings-zd30237393777555"
+          "label": "Zillow help: pay for a premium listing",
+          "url": "https://www.zillow.help/article/Pay-for-a-Zillow-Rental-Manager-premium-listing"
         },
         {
           "label": "Zillow Rental Manager tenant screening",
           "url": "https://www.zillow.com/rental-manager/tenant-screening/"
+        },
+        {
+          "label": "Zillow Rental Manager collect rent online",
+          "url": "https://www.zillow.com/rental-manager/collect-rent-online/"
+        },
+        {
+          "label": "Zillow help: payment forms and fees",
+          "url": "https://www.zillow.help/article/what-forms-of-payment-can-i-use-and-are-there-any-fees-zd360000603628"
         }
       ],
       "bestFor": "Landlords who mainly need listing reach plus free applications",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-18"
     },
     {
       "slug": "apartments-com-rental-manager",
       "name": "Apartments.com Rental Manager",
       "category": "Listings + applications",
       "website": "https://www.apartments.com/rental-manager/",
-      "pricingUrl": "https://propertyhelp.apartments.com/article/13-applicant-cost",
+      "pricingUrl": "https://www.apartments.com/rental-manager/list-property-for-rent",
       "plans": [
         {
-          "name": "Applications & screening",
-          "price": "Free for landlords",
-          "note": null
+          "name": "Free listing",
+          "price": "Free",
+          "note": "For properties with 1 to 4 units: 21 days of standard visibility, leads, and listing on 6 websites across the Apartments.com Network"
+        },
+        {
+          "name": "Premium listing",
+          "price": "Varies by property type",
+          "note": "Shown on the Premium upgrade screen; lasts 30 days; properties with 5 or more units are set up by contacting Apartments.com"
         }
       ],
-      "screening": "Applicants pay $32.00 + tax (shareable with up to 10 landlords for 30 days)",
-      "ach": "Check provider",
-      "card": "Check provider",
+      "screening": "Free for landlords; applicants pay $32.00 + tax and can share their application and screening reports for 30 days with up to 10 participating landlords",
+      "ach": "Free: tenants can pay from their checking accounts for free, and rent collection is at no cost to the landlord",
+      "card": "2.75% fee for tenants paying by debit card, credit card, Apple Pay, or Google Pay",
       "notes": [
+        "Apartments.com describes its Rental Manager suite, including rent collection, as free tools; Express Pay offers 2-day payouts for free.",
         "Screening reports are from TransUnion."
       ],
       "sources": [
         {
+          "label": "Apartments.com Rental Manager: list a property",
+          "url": "https://www.apartments.com/rental-manager/list-property-for-rent"
+        },
+        {
           "label": "Apartments.com help: applicant cost",
           "url": "https://propertyhelp.apartments.com/article/13-applicant-cost"
+        },
+        {
+          "label": "Apartments.com Rental Manager: online rent collection",
+          "url": "https://www.apartments.com/rental-manager/online-rent-collection"
+        },
+        {
+          "label": "Apartments.com help: Premium listing",
+          "url": "https://propertyhelp.apartments.com/article/467-how-do-i-get-a-premium-listing-on-apartments-com"
         }
       ],
       "bestFor": "Landlords listing on Apartments.com who want free applications",
-      "checkedAt": "2026-11-26"
+      "checkedAt": "2026-12-18"
     },
     {
       "slug": "rentprep",

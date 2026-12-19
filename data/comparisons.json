@@ -188,6 +188,20 @@
         "Check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-11"
+    },
+    {
+      "slug": "zillow-rental-manager-vs-apartments-com-rental-manager",
+      "a": "zillow-rental-manager",
+      "b": "apartments-com-rental-manager",
+      "title": "Zillow Rental Manager vs Apartments.com Rental Manager: fees compared",
+      "summary": "Both let landlords list rentals for free and charge applicants for screening: renters pay $40 to apply through Zillow, and applicants pay $32.00 plus tax through Apartments.com. Rent collection is free for landlords on both; tenants pay nothing by bank transfer, while card payments cost 2.95% by credit card or $9.95 by debit card on Zillow and 2.75% by card or digital wallet on Apartments.com.",
+      "points": [
+        "Listings: Zillow says all listings posted directly to Zillow Rental Manager are free to publish; an optional premium upgrade is a one-time flat fee for up to 90 days, does not renew automatically, and its price can vary by market. Apartments.com offers a free listing for properties with 1 to 4 units with 21 days of standard visibility; its Premium listing price varies by property type and is shown on the upgrade screen, and lasts 30 days. Properties with 5 or more units are set up by contacting Apartments.com.",
+        "Screening: Zillow applications and screening reports are free for landlords, and renters pay a $40 application fee that lets them apply to an unlimited number of participating rentals for 30 days. Apartments.com applications and screening are free for landlords, and applicants pay $32.00 + tax and can share their application and reports for 30 days with up to 10 participating landlords.",
+        "Rent collection: On both, collecting rent online is free for landlords and tenants pay nothing by bank transfer (ACH or checking account). Zillow tenants pay 2.95% by credit card and $9.95 by debit card for rent; Apartments.com tenants pay 2.75% by debit card, credit card, Apple Pay, or Google Pay.",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-18"
     }
   ]
 }

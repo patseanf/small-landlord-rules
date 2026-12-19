@@ -188,6 +188,15 @@
         "/states/utah",
         "/tools/azibo"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "type": "nightly",
+      "title": "Added Arkansas landlord rules (5 rules from the official Arkansas Code and General Assembly acts) and Zillow Rental Manager vs Apartments.com Rental Manager fee comparison",
+      "paths": [
+        "/states/arkansas",
+        "/compare/zillow-rental-manager-vs-apartments-com-rental-manager"
+      ]
     }
   ]
 }

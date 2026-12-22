@@ -1,16 +1,7 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-21",
   "items": [
-    {
-      "id": "state-rules:mississippi",
-      "type": "state-rules",
-      "title": "Mississippi landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "mississippi",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
     {
       "id": "state-rules:kansas",
       "type": "state-rules",
@@ -287,15 +278,6 @@
       "title": "RentDrop: real fees for small landlords",
       "targetSlug": "rentdrop",
       "sourceHint": "Provider's own pricing/fee pages only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "compare:doorloop-vs-rentec-direct",
-      "type": "compare",
-      "title": "doorloop vs rentec-direct: fees compared",
-      "targetSlug": "doorloop-vs-rentec-direct",
-      "sourceHint": "Both providers' pricing pages, re-checked the same night",
       "priority": 2,
       "status": "queued"
     },

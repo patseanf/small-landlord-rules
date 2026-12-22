@@ -117,15 +117,15 @@
       "a": "doorloop",
       "b": "buildium",
       "title": "DoorLoop vs Buildium: fees compared",
-      "summary": "Both price for growing portfolios. DoorLoop One starts at $2.50/unit/month billed yearly with a $199/month minimum, so a small landlord pays at least $199/month; Buildium Essential starts at $65/month. Buildium charges a $99 bank account setup fee on Essential; DoorLoop's incoming ACH is $1.50 on One and free on Connect and Multiply.",
+      "summary": "Both price for growing portfolios. DoorLoop One is $199/month billed annually for up to 79 units, so a small landlord pays at least $199/month; Buildium Essential starts at $65/month. Buildium charges a $99 bank account setup fee on Essential; DoorLoop's incoming ACH is $1.50 on One and free when Connect is added.",
       "points": [
-        "Landlord cost: DoorLoop One from $2.50/unit/month billed yearly ($3.00 monthly) with a minimum of $199/month yearly ($239 monthly); Connect from $4.00/unit/month billed yearly ($4.80 monthly); Multiply from $5.00/unit/month billed yearly ($6.00 monthly), invite only. Buildium Essential from $65/month, Growth from $202/month, Premium from $420/month.",
-        "Rent payments: DoorLoop incoming ACH $1.50 on One, free on Connect and Multiply; DoorLoop does not publish a card fee on its pricing page. Buildium incoming EFT $2.35 (Essential), $1.35 (Growth), free for 12 months then $0.60 (Premium); cards 2.99%.",
+        "Landlord cost: DoorLoop One is $199/month billed annually for up to 79 units, then $2.50 per unit up to 100 units plus $1.50 per unit above 100; monthly billing costs 20% more than the annual price. Connect (from $100/month) and Multiply (from $200/month, invite only) are optional AI agent add-ons to DoorLoop One. Buildium Essential from $65/month, Growth from $202/month, Premium from $420/month.",
+        "Rent payments: DoorLoop incoming ACH $1.50 per payment on One, free when Connect is added; DoorLoop does not publish a card fee on its pricing page. Buildium incoming EFT $2.35 (Essential), $1.35 (Growth), free for 12 months then $0.60 (Premium); cards 2.99%.",
         "Screening: DoorLoop $35; Buildium $17 per screening landlord-paid or $35 applicant-paid, enhanced screening $20 on Growth and Premium.",
         "Setup: Buildium charges $99 per business bank account on Essential (Growth includes 10 free, Premium 100 free).",
         "Check each provider's current pricing before you choose."
       ],
-      "checkedAt": "2026-12-07"
+      "checkedAt": "2026-12-21"
     },
     {
       "slug": "hemlane-vs-turbotenant",
@@ -202,6 +202,21 @@
         "Check each provider's current pricing before you choose."
       ],
       "checkedAt": "2026-12-18"
+    },
+    {
+      "slug": "doorloop-vs-rentec-direct",
+      "a": "doorloop",
+      "b": "rentec-direct",
+      "title": "DoorLoop vs Rentec Direct: fees compared",
+      "summary": "Rentec Direct costs less for small landlords: Rentec Starter is a flat $25/month for up to 10 properties and Pro and PM start at $50/month, while DoorLoop One is $199/month billed annually for up to 79 units. Screening costs $35.00 per tenant on DoorLoop; Rentec's packages run $14.95 to $29.45 on Starter and $10.00 to $18.00 on Pro and PM. Incoming ACH costs tenants $1.50 per payment on DoorLoop One and $2.00 on Rentec Starter; Rentec Pro and PM include one free incoming ACH per active property per month, then $0.50.",
+      "points": [
+        "Landlord cost: DoorLoop One is $199/month billed annually for portfolios of up to 79 units, then $2.50 per unit up to 100 units plus $1.50 per unit above 100, with custom pricing for 500+ units; monthly billing is available for 20% more than the annual price. Connect (from $100/month) and Multiply (from $200/month, invite only) are optional AI agent add-ons on top of the One price. Rentec Starter is a flat $25/month for 10 or fewer properties, and Rentec Pro and PM start at $50/month and grow with the number of units.",
+        "Rent payments: Tenants pay $1.50 per ACH payment on DoorLoop One, and incoming ACH is free when Connect is added; DoorLoop does not publish a card fee on its pricing page. Rentec Starter charges $2.00 per incoming ACH; Pro and PM include one free incoming ACH per active property per month, then $0.50 each. Rentec card payments cost 3.50% on Starter and 2.95% on Pro and PM (American Express 3.50%), paid by the tenant or manager.",
+        "Screening: DoorLoop charges $35.00 per tenant for a US national criminal background check, eviction history, and credit report, run by TransUnion, and the landlord can pass the cost to the applicant. Rentec screening packages cost $14.95, $20.95, or $29.45 on Starter and $10.00, $13.00, or $18.00 on Pro and PM.",
+        "Setup and terms: Rentec lists free setup and onboarding, a two-week free trial, and no setup fees or term commitments. DoorLoop includes onboarding and data migration and says there are no traditional contracts and you can cancel at any time.",
+        "Check each provider's current pricing before you choose."
+      ],
+      "checkedAt": "2026-12-21"
     }
   ]
 }

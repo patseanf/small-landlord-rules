@@ -254,7 +254,7 @@
         }
       ],
       "bestFor": "Landlords who want published, all-in pricing and US-based support",
-      "checkedAt": "2026-12-06"
+      "checkedAt": "2026-12-21"
     },
     {
       "slug": "doorloop",
@@ -265,35 +265,41 @@
       "plans": [
         {
           "name": "DoorLoop One",
-          "price": "From $2.50/unit/month billed yearly; $3.00/unit/month billed monthly",
-          "note": "minimum $199/month yearly or $239/month monthly; as low as $1.50 (yearly) or $1.80 (monthly) per unit above 100"
+          "price": "$199/month billed annually for up to 79 units",
+          "note": "price = $2.50 per unit for up to 100 units plus $1.50 per unit above 100, with a $199/month minimum; monthly billing is available for 20% more than the annual price; custom pricing for 500+ units"
         },
         {
-          "name": "DoorLoop Connect",
-          "price": "From $4.00/unit/month billed yearly; $4.80/unit/month billed monthly",
-          "note": "minimum shown as $299/month on the yearly view and $259/month on the monthly view"
+          "name": "Connect (add-on)",
+          "price": "From $100/month on top of the DoorLoop One price",
+          "note": "AI agent add-on to DoorLoop One"
         },
         {
-          "name": "DoorLoop Multiply",
-          "price": "From $5.00/unit/month billed yearly; $6.00/unit/month billed monthly",
-          "note": "invite only; minimum $399/month yearly or $479/month monthly"
+          "name": "Multiply (add-on)",
+          "price": "From $200/month on top of the DoorLoop One price",
+          "note": "invite only; AI agent add-on to DoorLoop One"
         }
       ],
-      "screening": "$35",
-      "ach": "Incoming ACH $1.50 (DoorLoop One); free on Connect and Multiply",
+      "screening": "$35.00 per tenant for a US national criminal background check, eviction history, and credit report (run by TransUnion); the landlord can have the applicant pay it or pay it themselves",
+      "ach": "$1.50 per ACH payment on DoorLoop One; incoming ACH is free when you add Connect",
       "card": "Check provider",
       "notes": [
-        "Yearly billing is the default view on the pricing page (\"Save up to 25% on Yearly!\").",
-        "DoorLoop says landlords can pass payment fees to tenants as a convenience fee."
+        "DoorLoop's pricing page now presents DoorLoop One as the single plan (\"The top plan is the only plan\"), with Connect and Multiply as optional AI agent add-ons.",
+        "No traditional contracts; DoorLoop says you can cancel at any time.",
+        "DoorLoop says landlords can pass payment fees to tenants.",
+        "Onboarding and data migration are included."
       ],
       "sources": [
         {
           "label": "DoorLoop pricing",
           "url": "https://www.doorloop.com/pricing"
+        },
+        {
+          "label": "DoorLoop tenant screening",
+          "url": "https://www.doorloop.com/features/tenant-screening"
         }
       ],
       "bestFor": "Growing portfolios that want full accounting and AI tenant messaging",
-      "checkedAt": "2026-12-07"
+      "checkedAt": "2026-12-21"
     },
     {
       "slug": "buildium",

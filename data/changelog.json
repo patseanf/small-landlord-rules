@@ -197,6 +197,17 @@
         "/states/arkansas",
         "/compare/zillow-rental-manager-vs-apartments-com-rental-manager"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "type": "nightly",
+      "title": "Added Mississippi landlord rules (5 rules from the official Mississippi Code and Mississippi Legislature bills) and DoorLoop vs Rentec Direct fee comparison; updated DoorLoop pricing after DoorLoop moved to a single DoorLoop One plan",
+      "paths": [
+        "/states/mississippi",
+        "/compare/doorloop-vs-rentec-direct",
+        "/tools/doorloop",
+        "/compare/doorloop-vs-buildium"
+      ]
     }
   ]
 }

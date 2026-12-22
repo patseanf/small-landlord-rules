@@ -1022,16 +1022,71 @@
       "code": "MS",
       "name": "Mississippi",
       "slug": "mississippi",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-21",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No maximum security deposit amount is stated in the Mississippi Residential Landlord and Tenant Act",
+          "detail": "The Mississippi Residential Landlord and Tenant Act (Miss. Code Title 89, Chapter 8) applies to rental agreements entered into after July 1, 1991 for a dwelling unit in Mississippi, with exclusions such as institutional residences, transient hotel or motel stays, condominium or cooperative owners, and certain agricultural occupancies (89-8-3). Miss. Code 89-8-21, which governs a tenant's security deposit, says a payment or deposit of money whose primary function is to secure performance of a rental agreement shall be held by the landlord for the tenant, but it does not set a maximum amount or require interest on the deposit. The section as printed in the 2021 Supplement carries only its original history (Laws, 1991, ch. 478, section 11), and it is not reprinted in the 2022 Cumulative Supplement, which contains statutes enacted through the 2022 Regular Session. The Mississippi Legislature's code-section records show no enacted amendment to 89-8-21 in the 2022, 2023, 2024, 2025 or 2026 sessions (the bills touching it in those years died in committee). This summary covers Chapter 8 only; other law may apply. Check the current code for later amendments.",
+          "quote": "Any such payment or deposit of money shall be held by the landlord for the tenant who is a party to such agreement.",
+          "citation": "Miss. Code 89-8-21(2); 89-8-3",
+          "sourceUrl": "https://archive.org/details/mscode1972titles00unse_1",
+          "sourceName": "Mississippi Code of 1972 Annotated, Vol. 19B, Title 85-91, 2021 Supplement (published by authority of the Mississippi Legislature, archived), cross-checked against the 2022 Cumulative Supplement and Mississippi Legislature bill records for 2022-2026",
+          "checkedAt": "2026-12-21",
+          "slug": "mississippi-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "No later than 45 days after the termination of the tenancy, the delivery of possession and demand by the tenant; the landlord must give written, itemized notice of any amounts claimed",
+          "detail": "Under Miss. Code 89-8-21(3), the landlord, by written notice delivered to the tenant, may claim of the deposit only amounts reasonably necessary to remedy the tenant's defaults in the payment of rent, to repair damages caused by the tenant exclusive of ordinary wear and tear, to clean the premises on termination, or for other reasonable and necessary expenses incurred as the result of the tenant's default, and the written notice must itemize the amounts claimed. Any remaining portion shall be returned to the tenant no later than forty-five (45) days after the termination of his tenancy, the delivery of possession and demand by the tenant. If the rental agreement is terminated for breach, the landlord shall return all prepaid and unearned rent and security recoverable by the tenant under 89-8-21 (89-8-13(4), as amended by Laws 2022, ch. 501). Retention in violation of 89-8-21 and with absence of good faith may subject the landlord or transferee to damages not to exceed Two Hundred Dollars ($200.00) in addition to any actual damages (89-8-21(4)). The Mississippi Legislature's code-section records show no enacted amendment to 89-8-21 in the 2022, 2023, 2024, 2025 or 2026 sessions (the bills touching it in those years died in committee). Check the current code for later amendments.",
+          "quote": "Any remaining portion of such payment or deposit shall be returned to the tenant no later than forty-five (45) days after the termination of his tenancy, the delivery of possession and demand by the tenant.",
+          "citation": "Miss. Code 89-8-21(3)-(4); 89-8-13(4)",
+          "sourceUrl": "https://archive.org/details/mscode1972titles00unse_1",
+          "sourceName": "Mississippi Code of 1972 Annotated, Vol. 19B, Title 85-91, 2021 Supplement (published by authority of the Mississippi Legislature, archived), cross-checked against the 2022 Cumulative Supplement and Mississippi Legislature bill records for 2022-2026",
+          "checkedAt": "2026-12-21",
+          "slug": "mississippi-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late fee cap or late-fee grace period is stated in the Mississippi Residential Landlord and Tenant Act; the Act treats late fees as amounts the rental agreement may require a defaulting tenant to pay",
+          "detail": "Miss. Code 89-8-7, as amended by Laws 2025 (HB 1200, the Real Property Owners Protection Act), defines \"rent\" as all payments to be made to the landlord under the rental agreement, including any late fees that are required to be paid under the rental agreement by a defaulting tenant. None of the sections of Chapter 8 (89-8-1 through 89-8-45) sets a maximum late fee or a grace period before a late fee may be charged. For nonpayment of rent, 89-8-13(5)(a), as amended by Laws 2022, ch. 501, says the landlord may deliver a notice in writing (or by email or text message if the tenant agreed in writing to that) specifying the rental agreement will terminate if payment of such rent is not made within three (3) days; that is a termination notice period, not a stated late-fee grace period. The older landlord and tenant chapter, Chapter 7, also refers to late fees \"as provided in the rental agreement\" in its eviction provisions. This summary covers these provisions only; other law may apply. Check the current code for later amendments.",
+          "quote": "\"Rent\" means all payments to be made to the landlord under the rental agreement, including any late fees that are required to be paid under the rental agreement by a defaulting tenant.",
+          "citation": "Miss. Code 89-8-7(1)(k), as amended by HB 1200 (2025); 89-8-13(5)(a)",
+          "sourceUrl": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1200SG.pdf",
+          "sourceName": "Mississippi Legislature, House Bill 1200 (2025 Regular Session, as sent to Governor; approved April 10, 2025), amending Miss. Code 89-8-7",
+          "checkedAt": "2026-12-21",
+          "slug": "mississippi-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "No advance notice period for landlord entry is stated in the Mississippi Residential Landlord and Tenant Act",
+          "detail": "None of the sections of the Mississippi Residential Landlord and Tenant Act (Miss. Code 89-8-1 through 89-8-45) addresses when a landlord may enter the dwelling unit or how much notice the landlord must give before entering. The Act's list of provisions a rental agreement may not contain (89-8-5) covers only confession of judgment and exculpation of the landlord's liability for willful misconduct. A tenant is defined as a person entitled under a rental agreement to occupy a dwelling unit to the exclusion of others (89-8-7(1)(m), as amended by HB 1200 in 2025). Entry terms are therefore generally left to the rental agreement. The Mississippi Legislature's code-section records for 2022 through 2026 show no enacted chapter 8 amendment adding an entry-notice rule. This summary covers Chapter 8 only; other law may apply. Check the current code for later amendments.",
+          "quote": "\"Tenant\" means a person entitled under a rental agreement to occupy a dwelling unit to the exclusion of others, and shall not include any person who trespasses or otherwise enters and/or remains on the property of another for any length of time without the landlord's knowledge or permission.",
+          "citation": "Miss. Code 89-8-7(1)(m), as amended by HB 1200 (2025); 89-8-5",
+          "sourceUrl": "https://billstatus.ls.state.ms.us/documents/2025/pdf/HB/1200-1299/HB1200SG.pdf",
+          "sourceName": "Mississippi Legislature, House Bill 1200 (2025 Regular Session, as sent to Governor; approved April 10, 2025), amending Miss. Code 89-8-7; Chapter 8 text from the official Mississippi Code (2020 bulk release and 2022 Cumulative Supplement)",
+          "checkedAt": "2026-12-21",
+          "slug": "mississippi-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Written notice given at least 30 days before the termination date (at least 7 days for a week-to-week tenancy)",
+          "detail": "Under Miss. Code 89-8-19, as amended by Laws 2022, ch. 501 (SB 2461), unless the rental agreement fixes a definite term a tenancy shall be week to week in case of a tenant who pays weekly rent, and in all other cases month to month (89-8-19(1)). The landlord or the tenant may terminate a week-to-week tenancy by written notice given to the other at least seven (7) days prior to the termination date (89-8-19(2)), and may terminate a month-to-month tenancy by a written notice given to the other at least thirty (30) days prior to the termination date (89-8-19(3)). Notice to terminate a tenancy is not required when the landlord or tenant has committed a substantial violation of the rental agreement or this chapter that materially affects health or safety (89-8-19(4)). Separately, for nonpayment of rent the landlord may deliver a notice specifying the rental agreement will terminate if payment is not made within three (3) days (89-8-13(5)(a)). The Mississippi Legislature's code-section records show no enacted amendment to 89-8-19 in 2023, 2024, 2025 or 2026. Check the current code for later amendments.",
+          "quote": "The landlord or the tenant may terminate a month-to-month tenancy by a written notice given to the other at least thirty (30) days prior to the termination date.",
+          "citation": "Miss. Code 89-8-19(1)-(4); 89-8-13(5)(a)",
+          "sourceUrl": "https://billstatus.ls.state.ms.us/documents/2022/pdf/SB/2400-2499/SB2461SG.pdf",
+          "sourceName": "Mississippi Legislature, Senate Bill 2461 (2022 Regular Session, as sent to Governor; approved April 21, 2022; Laws 2022, ch. 501), section 11 amending Miss. Code 89-8-19",
+          "checkedAt": "2026-12-21",
+          "slug": "mississippi-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "MO",

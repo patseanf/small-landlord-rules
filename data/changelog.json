@@ -208,6 +208,15 @@
         "/tools/doorloop",
         "/compare/doorloop-vs-buildium"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "type": "nightly",
+      "title": "Added Kansas landlord rules (5 rules from the official Kansas Statutes, Office of the Revisor of Statutes) and Nebraska landlord rules (5 rules from the official Nebraska Revised Statutes, Nebraska Legislature); New Mexico skipped because the official NMOneSource statutes site blocked automated access",
+      "paths": [
+        "/states/kansas",
+        "/states/nebraska"
+      ]
     }
   ]
 }

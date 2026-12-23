@@ -687,16 +687,71 @@
       "code": "KS",
       "name": "Kansas",
       "slug": "kansas",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-22",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No more than one month's periodic rent for an unfurnished unit, or 1 1/2 months' rent if the landlord furnishes furniture; plus a pet deposit of up to 1/2 of one month's rent if pets are allowed",
+          "detail": "The Kansas Residential Landlord and Tenant Act (K.S.A. 58-2540 through 58-2573) governs residential rentals, with exclusions in 58-2541 such as institutional residences, transient hotel or motel stays, and premises used primarily for agriculture. Under 58-2550(a), a landlord may not demand or receive a security deposit for an unfurnished dwelling unit in an amount or value in excess of one month's periodic rent. If the rental agreement lets the tenant use furniture owned by the landlord, the deposit may be up to 1 1/2 months' rent, and if the agreement permits pets, the landlord may collect an additional pet deposit of up to 1/2 of one month's rent. A municipal housing authority that is wholly or partially federally subsidized, under an agreement where rent depends solely on the tenant's income, may use a schedule based on bedroom size and must offer a deferred payment plan. The Revisor of Statutes' composite lists of new, amended and repealed statutes for 2023, 2024, 2025 and 2026 show no change to K.S.A. 58-2540 through 58-2573. Check the current code for later amendments.",
+          "quote": "A landlord may not demand or receive a security deposit for an unfurnished dwelling unit in an amount or value in excess of one month's periodic rent.",
+          "citation": "K.S.A. 58-2550(a); 58-2541",
+          "sourceUrl": "https://www.ksrevisor.gov/statutes/chapters/ch58/058_025_0050.html",
+          "sourceName": "Kansas Office of the Revisor of Statutes, Kansas Statutes Annotated chapter 58, article 25 (Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "kansas-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 14 days after the landlord determines the expenses, damages or other charges, and in no event more than 30 days after termination of the tenancy, delivery of possession and demand by the tenant; amounts withheld must be itemized in a written notice",
+          "detail": "Under 58-2550(b), on termination the landlord may apply the security deposit to accrued rent and to damages from the tenant's noncompliance with 58-2555 or the rental agreement, all as itemized in a written notice delivered to the tenant. If the landlord keeps any part for expenses, damages or other legally allowable charges other than rent, the balance must be returned within 14 days after the amount is determined, but in no event more than 30 days after termination of the tenancy, delivery of possession and demand by the tenant. If the tenant does not make that demand within 30 days after termination, the landlord must mail the portion due to the tenant's last known address. Under 58-2550(c), if the landlord fails to comply with subsection (b), the tenant may recover the portion due plus damages equal to 1 1/2 times the amount wrongfully withheld. Under 58-2550(d), unless the rental agreement says otherwise, a tenant may not apply the deposit to the last month's rent. The Revisor of Statutes' composite lists of new, amended and repealed statutes for 2023, 2024, 2025 and 2026 show no change to K.S.A. 58-2540 through 58-2573. Check the current code for later amendments.",
+          "quote": "the landlord shall return the balance of the security deposit to the tenant within 14 days after the determination of the amount of such expenses, damages or other charges, but in no event to exceed 30 days after termination of the tenancy, delivery of possession and demand by the tenant.",
+          "citation": "K.S.A. 58-2550(b)-(d)",
+          "sourceUrl": "https://www.ksrevisor.gov/statutes/chapters/ch58/058_025_0050.html",
+          "sourceName": "Kansas Office of the Revisor of Statutes, Kansas Statutes Annotated chapter 58, article 25 (Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "kansas-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late fee cap or late-fee grace period is stated in the Kansas Residential Landlord and Tenant Act; the parties may include terms not prohibited by the Act in the rental agreement",
+          "detail": "None of the sections of the Kansas Residential Landlord and Tenant Act (K.S.A. 58-2540 through 58-2573) sets a maximum late fee or a grace period before a late fee may be charged. K.S.A. 58-2545(a) says the landlord and tenant may include in a rental agreement terms and conditions not prohibited by the Act or other rule of law. A court may refuse to enforce a rental agreement provision it finds was unconscionable when made (58-2544(a)). For nonpayment of rent, 58-2564(b) lets the landlord terminate the rental agreement if rent is unpaid when due and the tenant fails to pay within three days after the landlord's written notice of nonpayment and intent to terminate; that is a termination notice period, not a stated late-fee grace period. The late fee limits in K.S.A. 58-816a are part of the self-service storage act (58-813 to 58-818) and apply to storage operators, not residential tenancies. The Revisor of Statutes' composite lists of new, amended and repealed statutes for 2023, 2024, 2025 and 2026 show no change to K.S.A. 58-2540 through 58-2573. This summary covers these provisions only; other law may apply. Check the current code for later amendments.",
+          "quote": "The landlord and tenant may include in a rental agreement, terms and conditions not prohibited by this act or other rule of law, including rent, term of the agreement and other provisions governing the rights and obligations of the parties.",
+          "citation": "K.S.A. 58-2545(a); 58-2544(a); 58-2564(b); 58-816a",
+          "sourceUrl": "https://www.ksrevisor.gov/statutes/chapters/ch58/058_025_0045.html",
+          "sourceName": "Kansas Office of the Revisor of Statutes, Kansas Statutes Annotated chapter 58, article 25 (Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "kansas-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "Reasonable notice, at reasonable hours; no specific number of hours is stated. Entry without consent is allowed in an extreme hazard involving potential loss of life or severe property damage",
+          "detail": "Under K.S.A. 58-2557(a), the landlord has the right to enter the dwelling unit at reasonable hours, after reasonable notice to the tenant, to inspect the premises, make necessary or agreed repairs, decorations, alterations or improvements, supply necessary or agreed services, or show the unit to prospective or actual purchasers, mortgagees, tenants, workmen or contractors. The statute does not define \"reasonable notice\" as a set number of hours. Under 58-2557(b), the landlord may enter without the tenant's consent in case of an extreme hazard involving the potential loss of life or severe property damage, and under 58-2557(c) the landlord shall not abuse the right of access or use it to harass the tenant. Remedies for unlawful or unreasonable entry are in 58-2571. The Revisor of Statutes' composite lists of new, amended and repealed statutes for 2023, 2024, 2025 and 2026 show no change to K.S.A. 58-2540 through 58-2573. Check the current code for later amendments.",
+          "quote": "The landlord shall have the right to enter the dwelling unit at reasonable hours, after reasonable notice to the tenant, in order to inspect the premises, make necessary or agreed repairs, decorations, alterations or improvements, supply necessary or agreed services, or exhibit the dwelling unit to prospective or actual purchasers, mortgagees, tenants, workmen or contractors.",
+          "citation": "K.S.A. 58-2557(a)-(c); 58-2571",
+          "sourceUrl": "https://www.ksrevisor.gov/statutes/chapters/ch58/058_025_0057.html",
+          "sourceName": "Kansas Office of the Revisor of Statutes, Kansas Statutes Annotated chapter 58, article 25 (Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "kansas-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Written notice stating the tenancy ends on a periodic rent-paying date not less than 30 days after the other party receives the notice (at least 7 days for week-to-week)",
+          "detail": "Under K.S.A. 58-2570(b), the landlord or the tenant may terminate a month-to-month tenancy by a written notice given to the other party stating that the tenancy shall terminate upon a periodic rent-paying date not less than 30 days after the receipt of the notice. A tenant in U.S. military service whose termination is necessitated by military orders needs to give no more than 15 days' written notice. Under 58-2570(a), a week-to-week tenancy may be ended by written notice at least seven days before the termination date in the notice. Unless the rental agreement fixes a definite term, the tenancy is week-to-week for a roomer who pays weekly rent and month-to-month in all other cases (58-2545(d)). The Revisor of Statutes' composite lists of new, amended and repealed statutes for 2023, 2024, 2025 and 2026 show no change to K.S.A. 58-2540 through 58-2573. Check the lease and the current statute for later amendments and any local rules.",
+          "quote": "The landlord or the tenant may terminate a month-to-month tenancy by a written notice given to the other party stating that the tenancy shall terminate upon a periodic rent-paying date not less than 30 days after the receipt of the notice",
+          "citation": "K.S.A. 58-2570(a)-(b); 58-2545(d)",
+          "sourceUrl": "https://www.ksrevisor.gov/statutes/chapters/ch58/058_025_0070.html",
+          "sourceName": "Kansas Office of the Revisor of Statutes, Kansas Statutes Annotated chapter 58, article 25 (Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "kansas-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "KY",
@@ -1156,16 +1211,71 @@
       "code": "NE",
       "name": "Nebraska",
       "slug": "nebraska",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-22",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No more than one month's periodic rent, plus a pet deposit of up to one-fourth of one month's periodic rent when appropriate",
+          "detail": "The Nebraska Uniform Residential Landlord and Tenant Act (Neb. Rev. Stat. 76-1401 through 76-1449) governs residential rentals, with exclusions in 76-1408 such as institutional residences, transient hotel or motel stays, and premises used primarily for agriculture. Under 76-1416(1), a landlord may not demand or receive security, however denominated, in an amount or value in excess of one month's periodic rent, except that a pet deposit not in excess of one-fourth of one month's periodic rent may be demanded or received when appropriate. This subsection does not apply to housing agencies organized or existing under the Nebraska Housing Agency Act. The section's source history runs through Laws 2021, LB532. Check the current code for later amendments.",
+          "quote": "A landlord may not demand or receive security, however denominated, in an amount or value in excess of one month's periodic rent, except that a pet deposit not in excess of one-fourth of one month's periodic rent may be demanded or received when appropriate, but this subsection shall not be applicable to housing agencies organized or existing under the Nebraska Housing Agency Act.",
+          "citation": "Neb. Rev. Stat. 76-1416(1); 76-1408",
+          "sourceUrl": "https://nebraskalegislature.gov/laws/statutes.php?statute=76-1416",
+          "sourceName": "Nebraska Legislature, Nebraska Revised Statutes chapter 76 (Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "nebraska-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 14 days after the date of termination of the tenancy, with a written itemization of any amount not returned",
+          "detail": "Under 76-1416(2), on termination of the tenancy the landlord may apply prepaid rent and security to unpaid rent and to damages from the tenant's noncompliance with the rental agreement or 76-1421. The balance, if any, and a written itemization must be delivered or mailed to the tenant within fourteen days after the date of termination of the tenancy. If the tenant gives no mailing address or instructions, the landlord mails the balance and itemization by first-class mail to the tenant's last-known mailing address; if it comes back undeliverable or remains outstanding for one year, it is treated as abandoned property reported to the State Treasurer. Under 76-1416(3), if the landlord fails to comply, the tenant may recover the property and money due, court costs and reasonable attorney's fees, and if the failure is willful and not in good faith, liquidated damages equal to one month's periodic rent or two times the security deposit, whichever is less. Check the current code for later amendments.",
+          "quote": "The balance, if any, and a written itemization shall be delivered or mailed to the tenant within fourteen days after the date of termination of the tenancy.",
+          "citation": "Neb. Rev. Stat. 76-1416(2)-(3)",
+          "sourceUrl": "https://nebraskalegislature.gov/laws/statutes.php?statute=76-1416",
+          "sourceName": "Nebraska Legislature, Nebraska Revised Statutes chapter 76 (Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "nebraska-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late fee cap or late-fee grace period is stated in the Nebraska Uniform Residential Landlord and Tenant Act; the parties may include terms not prohibited by the Act in the rental agreement",
+          "detail": "None of the sections of the Nebraska Uniform Residential Landlord and Tenant Act (Neb. Rev. Stat. 76-1401 through 76-1449) sets a maximum late fee or a grace period before a late fee may be charged. Under 76-1414(1), the landlord and tenant may include in a rental agreement terms and conditions not prohibited by the Act or other rule of law. A court may refuse to enforce a rental agreement provision it finds was unconscionable when made (76-1412(1)). For nonpayment of rent, 76-1431(2) lets the landlord terminate the rental agreement if rent is unpaid when due and the tenant fails to pay within seven calendar days after the landlord's written notice of nonpayment and intent to terminate; that is a termination notice period, not a stated late-fee grace period. This summary covers these provisions only; other law may apply. Check the current code for later amendments.",
+          "quote": "The landlord and tenant may include in a rental agreement terms and conditions not prohibited by the Uniform Residential Landlord and Tenant Act or other rule of law including rent, term of the agreement, and other provisions governing the rights and obligations of the parties.",
+          "citation": "Neb. Rev. Stat. 76-1414(1); 76-1412(1); 76-1431(2)",
+          "sourceUrl": "https://nebraskalegislature.gov/laws/statutes.php?statute=76-1414",
+          "sourceName": "Nebraska Legislature, Nebraska Revised Statutes chapter 76 (Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "nebraska-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 24 hours' written notice, stating the intended purpose and a reasonable period for entry, and entry only at reasonable times; no consent needed in an emergency",
+          "detail": "Under 76-1423(3), except in an emergency or if it is impracticable, the landlord shall give the tenant at least twenty-four hours' written notice of intent to enter, provided to each individual unit and including the intended purpose and a reasonable period during which the landlord anticipates making entry, and shall enter only at reasonable times. The tenant shall not unreasonably withhold consent to entry to inspect, make necessary or agreed repairs, decorations, alterations or improvements, supply services, or show the unit to prospective or actual purchasers, mortgagees, tenants, workmen or contractors (76-1423(1)). The landlord may enter without consent in an emergency (76-1423(2)) and shall not abuse the right of access or use it to harass the tenant (76-1423(3)). Remedies for abuse of access are in 76-1438. The section's source history includes Laws 2021, LB320. Check the current code for later amendments.",
+          "quote": "Give the tenant at least twenty-four hours' written notice of the landlord's intent to enter. Such notice shall be provided to each individual unit and include the intended purpose for entry and a reasonable period during which the landlord anticipates making entry",
+          "citation": "Neb. Rev. Stat. 76-1423(1)-(4)",
+          "sourceUrl": "https://nebraskalegislature.gov/laws/statutes.php?statute=76-1423",
+          "sourceName": "Nebraska Legislature, Nebraska Revised Statutes chapter 76 (Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "nebraska-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Written notice given at least 30 days before the periodic rental date specified in the notice (at least 7 days for a week-to-week tenancy)",
+          "detail": "Under 76-1437(2), the landlord or the tenant may terminate a month-to-month tenancy by a written notice given to the other at least thirty days prior to the periodic rental date specified in the notice. Under 76-1437(1), a week-to-week tenancy may be ended by written notice at least seven days before the termination date specified in the notice. Unless the rental agreement fixes a definite term, the tenancy is week to week for a roomer who pays weekly rent and month to month in all other cases (76-1414(4)). If a tenant holds over willfully and not in good faith, the landlord may recover up to three months' periodic rent or threefold actual damages, whichever is greater, plus reasonable attorney's fees (76-1437(3)). Check the lease and the current statute for later amendments and any local rules.",
+          "quote": "The landlord or the tenant may terminate a month-to-month tenancy by a written notice given to the other at least thirty days prior to the periodic rental date specified in the notice.",
+          "citation": "Neb. Rev. Stat. 76-1437(1)-(3); 76-1414(4)",
+          "sourceUrl": "https://nebraskalegislature.gov/laws/statutes.php?statute=76-1437",
+          "sourceName": "Nebraska Legislature, Nebraska Revised Statutes chapter 76 (Uniform Residential Landlord and Tenant Act)",
+          "checkedAt": "2026-12-22",
+          "slug": "nebraska-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "NV",

@@ -217,6 +217,15 @@
         "/states/kansas",
         "/states/nebraska"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "type": "nightly",
+      "title": "Added Idaho landlord rules (5 rules from the official Idaho Statutes, Idaho Legislature, and the Idaho Attorney General Landlord and Tenant Manual) and West Virginia landlord rules (5 rules from the official West Virginia Code, West Virginia Legislature); New Mexico skipped because the official NMOneSource statutes site blocked automated access",
+      "paths": [
+        "/states/idaho",
+        "/states/west-virginia"
+      ]
     }
   ]
 }

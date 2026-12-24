@@ -1,30 +1,12 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-23",
   "items": [
     {
       "id": "state-rules:new-mexico",
       "type": "state-rules",
       "title": "New Mexico landlord rules: deposit limit, return deadline, late fees, entry and notice",
       "targetSlug": "new-mexico",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "state-rules:idaho",
-      "type": "state-rules",
-      "title": "Idaho landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "idaho",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "state-rules:west-virginia",
-      "type": "state-rules",
-      "title": "West Virginia landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "west-virginia",
       "sourceHint": "Official state legislature code site or state AG/housing agency only",
       "priority": 2,
       "status": "queued"

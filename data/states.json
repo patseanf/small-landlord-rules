@@ -515,16 +515,71 @@
       "code": "ID",
       "name": "Idaho",
       "slug": "idaho",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-23",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No statutory maximum; the Idaho Attorney General states that Idaho does not restrict the amount of deposits landlords can charge",
+          "detail": "Idaho Code 6-321 governs security deposits but sets no maximum amount. The Idaho Attorney General's Landlord and Tenant Manual (July 2026) states that Idaho does not restrict the amount of rent or deposits that landlords can charge. Idaho Code 55-306 bars local governments from regulating rent, fees, or deposits charged for leasing private residential property. Amounts deposited by a tenant for any purpose other than the payment of rent are deemed security deposits (6-321(1)). The Idaho Code is current through the 2026 legislative session. Check the current code for later amendments.",
+          "quote": "Idaho does not restrict the amount of rent or deposits that landlords can charge.",
+          "citation": "Idaho Code 6-321; 55-306; Idaho Attorney General, Landlord and Tenant Manual (July 2026)",
+          "sourceUrl": "https://www.ag.idaho.gov/content/uploads/2026/07/LandlordTenant.pdf",
+          "sourceName": "Idaho Office of the Attorney General, Landlord and Tenant Manual (July 2026)",
+          "checkedAt": "2026-12-23",
+          "slug": "idaho-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 21 days if no time is fixed by agreement, and in any event within 30 days after the tenant surrenders the premises; a refund smaller than the full deposit must come with a signed, itemized statement",
+          "detail": "Under Idaho Code 6-321(2), refunds shall be made within twenty-one (21) days if no time is fixed by agreement and, in any event, within thirty (30) days after surrender of the premises by the tenant. Any refund smaller than the full amount deposited must be accompanied by a signed statement itemizing the amounts lawfully retained, the purpose for the amounts retained, and a detailed list of expenditures made from the deposit. Under 6-321(1), the deposit must be refunded except amounts necessary to cover the contingencies specified in the deposit arrangement, and the landlord may not keep any part to cover normal wear and tear. If the property changes ownership during a tenancy, the new owner is liable for refund of the deposits (6-321(3)). A tenant may sue for failure to return a security deposit as and when required by law after giving the landlord three days' written notice (6-320(a)(4), (d)). The Idaho Code is current through the 2026 legislative session. Check the current code for later amendments.",
+          "quote": "Refunds shall be made within twenty-one (21) days if no time is fixed by agreement and, in any event, within thirty (30) days after surrender of the premises by the tenant.",
+          "citation": "Idaho Code 6-321(1)-(3); 6-320(a)(4)",
+          "sourceUrl": "https://legislature.idaho.gov/statutesrules/idstat/Title6/T6CH3/SECT6-321/",
+          "sourceName": "Idaho State Legislature, Idaho Statutes, Title 6, chapter 3",
+          "checkedAt": "2026-12-23",
+          "slug": "idaho-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No dollar or percentage cap; late fees charged to a residential tenant must be reasonable and may not be more than the amount agreed in the rental agreement (for agreements entered into or renewed on or after July 1, 2023)",
+          "detail": "Under Idaho Code 55-305(1), any fees imposed on a residential tenant, including fees for the late payment of rent, shall be reasonable. Under 55-305(2), an owner may not charge a fee, fine, assessment, interest, or other cost in an amount greater than that agreed upon in the rental agreement, or one not included in the rental agreement, unless the agreement is oral, or it is written and the owner gives the tenant written thirty (30) day notice of the change. These provisions apply to rental agreements entered into or renewed on or after July 1, 2023 (55-305(3)). The statute does not set a specific dollar or percentage maximum and does not state a grace period before a late fee may be charged. Separately, nonpayment of rent can lead to a three (3) days' written notice requiring payment or possession (6-303(2)); that is an eviction notice period, not a late-fee grace period. The Idaho Code is current through the 2026 legislative session. Check the current code for later amendments.",
+          "quote": "Any fees imposed on a residential tenant, including fees for the late payment of rent, shall be reasonable.",
+          "citation": "Idaho Code 55-305(1)-(3); 6-303(2)",
+          "sourceUrl": "https://legislature.idaho.gov/statutesrules/idstat/Title55/T55CH3/SECT55-305/",
+          "sourceName": "Idaho State Legislature, Idaho Statutes, Title 55, chapter 3",
+          "checkedAt": "2026-12-23",
+          "slug": "idaho-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "No Idaho statute sets a landlord entry-notice period; the Attorney General says the lease should specify when and how the landlord may enter, and if it does not, the landlord first should notify the tenant why entry is necessary",
+          "detail": "None of the Idaho Code sections that the Idaho Attorney General's Landlord and Tenant Manual (July 2026) lists as related to landlord-tenant law sets a required notice period before a landlord enters a tenant's home. The manual says tenants have a right to privacy in their rentals and that the lease should specify the landlord's right to enter, for example to inspect for damage and make necessary repairs, respond to an emergency involving life or property, and show the property to prospective purchasers or tenants at convenient times. If the lease does not include these provisions and the landlord needs to enter, the manual says the landlord first should notify the tenant why the entry is necessary, and the landlord and tenant then can agree on a reasonable manner and time of entry. The 2026 legislative session's landlords-and-tenants bills did not add an entry-notice rule. Check the lease and the current code.",
+          "quote": "If the lease doesn't include these provisions and the landlord needs to enter the property, the landlord first should notify the tenant why the entry is necessary.",
+          "citation": "Idaho Attorney General, Landlord and Tenant Manual (July 2026), The Tenant's Right to Privacy; Appendix A (Idaho Code sections)",
+          "sourceUrl": "https://www.ag.idaho.gov/content/uploads/2026/07/LandlordTenant.pdf",
+          "sourceName": "Idaho Office of the Attorney General, Landlord and Tenant Manual (July 2026)",
+          "checkedAt": "2026-12-23",
+          "slug": "idaho-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Written notice of not less than one month: the landlord's notice must tell the tenant to remove within a period of not less than one month, and the tenant's notice must specify a vacate date not less than one month from the date of notice",
+          "detail": "Under Idaho Code 55-208, a tenancy or other estate at will, however created, may be terminated by the landlord's giving notice in writing to the tenant to remove from the premises within a period of not less than one (1) month, to be specified in the notice, or by the tenant giving notice in writing to the landlord that the tenant will be vacating on a specified date not less than one (1) month from the date of notice. After the notice period expires, the landlord may reenter or proceed to recover possession (55-209). Idaho Code 6-303(1) likewise says a tenancy at will must first be terminated by notice as prescribed in the civil code. For nonpayment of rent, a separate three (3) days' written notice applies (6-303(2)). The Idaho Attorney General's manual describes a month-to-month tenancy as one either party may end with at least a month's advance written notice. The Idaho Code is current through the 2026 legislative session. Check the lease and the current code for later amendments.",
+          "quote": "By the landlord's giving notice in writing to the tenant, in the manner prescribed by the code of civil procedure, to remove from the premises within a period of not less than one (1) month, to be specified in the notice",
+          "citation": "Idaho Code 55-208; 55-209; 6-303(1)-(2)",
+          "sourceUrl": "https://legislature.idaho.gov/statutesrules/idstat/Title55/T55CH2/SECT55-208/",
+          "sourceName": "Idaho State Legislature, Idaho Statutes, Title 55, chapter 2",
+          "checkedAt": "2026-12-23",
+          "slug": "idaho-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "IL",
@@ -2153,16 +2208,71 @@
       "code": "WV",
       "name": "West Virginia",
       "slug": "west-virginia",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-23",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No maximum security deposit is stated in the West Virginia Residential Rental Security Deposits Act (W. Va. Code 37-6A-1 through 37-6A-6)",
+          "detail": "Article 6A of chapter 37, the Residential Rental Security Deposits article, defines a security deposit, sets the deadline and permitted deductions for returning it, and provides remedies, but none of its sections (37-6A-1 through 37-6A-6) sets a maximum deposit amount. A pet fee or application fee is not a security deposit if the parties expressly agree in writing that it is nonrefundable (37-6A-1(14)). A landlord may hold a security deposit from only one party where there is an assignee or sublessee (37-6A-2(f)). The official code PDF for article 6A is dated December 24, 2026. Check the current code for later amendments.",
+          "quote": "The provisions of this article shall apply to all residential rental premises or units used for dwelling purposes.",
+          "citation": "W. Va. Code 37-6A-1 through 37-6A-6",
+          "sourceUrl": "https://code.wvlegislature.gov/37-6A-6/",
+          "sourceName": "West Virginia Legislature, West Virginia Code, chapter 37, article 6A (Residential Rental Security Deposits)",
+          "checkedAt": "2026-12-23",
+          "slug": "west-virginia-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 60 days after the tenancy ends, or within 45 days after a new tenant occupies the premises, whichever is shorter, together with a written itemization of any deductions",
+          "detail": "Under W. Va. Code 37-6A-2(a), upon termination of the tenancy and within the applicable notice period, any security deposit held by the landlord, minus deductions for damages or other charges, shall be delivered to the tenant, together with a written itemization. The notice period is within 60 days of the termination of the tenancy or within 45 days of the occupation of the premise by a subsequent tenant, whichever is shorter (37-6A-1(7)). The deposit may be applied only to rent due, including reasonable charges for late payment of rent specified in the rental agreement; damages from the tenant's noncompliance, less reasonable wear and tear; unpaid utilities owed by the tenant; reasonable costs of removing and storing the tenant's personal property; and other damages or charges provided in the rental agreement (37-6A-2(b)). If damages exceed the deposit and require a third party contractor, the landlord must give written notice within the notice period and then has an additional fifteen days to itemize the damages and cost of repair (37-6A-2(c)). A landlord whose noncompliance is willful or not in good faith may owe the unreturned deposit plus damages of one and a half times the amount wrongfully withheld (37-6A-5(a)). The official code is dated December 24, 2026. Check the current code for later amendments.",
+          "quote": "Upon termination of the tenancy and within the applicable notice period, any security deposit held by the landlord, minus any deductions for damages or other charges, shall be delivered to the tenant, together with a written itemization of any such damages or other charges as provided in subsection (c).",
+          "citation": "W. Va. Code 37-6A-2(a)-(c); 37-6A-1(7); 37-6A-5(a)",
+          "sourceUrl": "https://code.wvlegislature.gov/37-6A-2/",
+          "sourceName": "West Virginia Legislature, West Virginia Code, chapter 37, article 6A (Residential Rental Security Deposits)",
+          "checkedAt": "2026-12-23",
+          "slug": "west-virginia-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late fee cap or late-fee grace period is stated in W. Va. Code chapter 37, articles 6 and 6A; the security deposit law refers to reasonable charges for late payment of rent specified in the rental agreement",
+          "detail": "W. Va. Code 37-6A-2(b)(1) lets a landlord apply the security deposit to the payment of rent due, including the reasonable charges for late payment of rent specified in the rental agreement. Neither article 6A (Residential Rental Security Deposits) nor article 6 of chapter 37 sets a maximum late fee or a grace period before a late fee may be charged. A rental agreement may not contain a provision waiving the tenant's rights under article 6A (37-6A-4). The official code is dated December 24, 2026. This summary covers these provisions only; other law may apply. Check the lease and the current code.",
+          "quote": "The payment of rent due, including the reasonable charges for late payment of rent specified in the rental agreement;",
+          "citation": "W. Va. Code 37-6A-2(b)(1); 37-6A-4",
+          "sourceUrl": "https://code.wvlegislature.gov/37-6A-2/",
+          "sourceName": "West Virginia Legislature, West Virginia Code, chapter 37, article 6A (Residential Rental Security Deposits)",
+          "checkedAt": "2026-12-23",
+          "slug": "west-virginia-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "No landlord entry-notice period is stated in W. Va. Code chapter 37, articles 6 and 6A; section 37-6-6 addresses entry only after a tenant in arrears abandons the property",
+          "detail": "Neither article 6 nor article 6A of chapter 37 of the West Virginia Code states how much notice a landlord must give before entering an occupied dwelling, or sets permitted reasons or hours for entry. Section 37-6-6, titled in part \"entry,\" deals with a tenant whose rent is in arrears and who abandons the leased property: the landlord posts a written notice requiring the rent to be paid within one month, and if it is not paid, the landlord is entitled to possession and may enter. That is an abandonment procedure, not a routine entry-notice rule. Check the lease, local rules, and the current code.",
+          "quote": "If the rent is not paid within that time, the landlord shall be entitled to possession of the property, and may enter thereon, and the right of the tenant to the leased property shall end.",
+          "citation": "W. Va. Code 37-6-6(a); chapter 37, articles 6 and 6A",
+          "sourceUrl": "https://code.wvlegislature.gov/37-6-6/",
+          "sourceName": "West Virginia Legislature, West Virginia Code, chapter 37, article 6",
+          "checkedAt": "2026-12-23",
+          "slug": "west-virginia-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "For a periodic tenancy shorter than one year, written notice, either a like notice or notice for one full period before the end of any period, unless the agreement fixes another notice period or says no notice is required",
+          "detail": "Under W. Va. Code 37-6-5, a tenancy from year to year may be terminated by either party giving notice in writing to the other at least three months prior to the end of any year. A periodic tenancy in which the period is less than one year may be terminated by like notice, or by notice for one full period before the end of any period. The section does not apply where a special agreement fixes some other period of notice or says no notice is to be given, and notice is not necessary from or to a tenant whose term is to end at a certain time. A notice to the tenant may be served on the tenant or on anyone holding under the tenant. 2026 House Bill 4570, which listed 37-6-5 as amended code and concerned service of a summons by posting, stopped in the Senate Judiciary Committee (last action February 9, 2026) and did not become law. Check the lease and the current code.",
+          "quote": "A periodic tenancy, in which the period is less than one year, may be terminated by like notice, or by notice for one full period before the end of any period.",
+          "citation": "W. Va. Code 37-6-5",
+          "sourceUrl": "https://code.wvlegislature.gov/37-6-5/",
+          "sourceName": "West Virginia Legislature, West Virginia Code, chapter 37, article 6",
+          "checkedAt": "2026-12-23",
+          "slug": "west-virginia-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "WI",

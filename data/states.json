@@ -500,16 +500,71 @@
       "code": "HI",
       "name": "Hawaii",
       "slug": "hawaii",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-24",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "Not more than one month's rent, plus an agreed pet-damage deposit that itself may not exceed one month's rent; no extra pet deposit for an assistance animal that is a reasonable accommodation",
+          "detail": "Under HRS 521-44(b), the landlord may require a security deposit for the purposes listed in subsection (a), and no others, in an amount not in excess of a sum equal to one month's rent, plus an amount agreed upon by the landlord and tenant to compensate the landlord for any damages caused by any pet animal allowed to reside in the premises pursuant to the rental agreement. The additional pet deposit shall not be required from a tenant who does not have a pet animal that resides in the premises, or for an assistance animal that is a reasonable accommodation for a tenant with a disability pursuant to section 515-3, and shall be in an amount not in excess of a sum equal to one month's rent. The landlord may not require or receive from or on behalf of a tenant at the beginning of a rental agreement any money other than the money for the first month's rent and a security deposit as provided in this section. No part of the security deposit shall be construed as payment of the last month's rent unless mutually agreed upon in writing and the tenant gives forty-five days' notice of vacating. Check the current code for later amendments.",
+          "quote": "The landlord may require, as a condition of a rental agreement, a security deposit to be paid by or for the tenant for the items in subsection (a) and no others in an amount not in excess of a sum equal to one month's rent, plus an amount agreed upon by the landlord and tenant to compensate the landlord for any damages caused by any pet animal allowed to reside in the premises pursuant to the rental agreement",
+          "citation": "HRS 521-44(b)",
+          "sourceUrl": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/HRS_0521-0044.htm",
+          "sourceName": "Hawaii State Legislature, Hawaii Revised Statutes, chapter 521",
+          "checkedAt": "2026-12-24",
+          "slug": "hawaii-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Not later than 14 days after termination of the rental agreement; if the landlord does not give the required written notice and cost evidence within 14 days, the landlord must return the entire deposit",
+          "detail": "Under HRS 521-44(c), if the landlord proposes to retain any amount of the security deposit, the landlord shall notify the tenant in writing, unless the tenant had wrongfully quit, together with the particulars of and grounds for the retention, including written evidence of the costs. The security deposit, or the portion remaining after authorized retentions, shall be returned to the tenant not later than fourteen days after the termination of the rental agreement. If the landlord does not furnish the written notice and other required information within fourteen days, the landlord shall not be entitled to retain the security deposit or any part of it and shall return the entire amount. A return or notice is presumptively proven if mailed with acceptable proof of mailing and postmarked before midnight of the fourteenth day, or if the tenant acknowledges receipt within the fourteen-day limit. Actions to recover a retained deposit must be instituted not later than one year after termination. If a tenant is absent for a continuous period of twenty days or more without written notice, the tenant shall be deemed to have wrongfully quit, except during a period for which the landlord has received rent (521-44(d)). Check the current code for later amendments.",
+          "quote": "The security deposit, or the portion of the security deposit remaining after the landlord has claimed and retained amounts authorized under this section, if any, shall be returned to the tenant not later than fourteen days after the termination of the rental agreement.",
+          "citation": "HRS 521-44(c)-(d)",
+          "sourceUrl": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/HRS_0521-0044.htm",
+          "sourceName": "Hawaii State Legislature, Hawaii Revised Statutes, chapter 521",
+          "checkedAt": "2026-12-24",
+          "slug": "hawaii-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "If the rental agreement provides for a late charge, the late charge shall not exceed 8 percent of the amount of rent due",
+          "detail": "Under HRS 521-21(f), where the rental agreement provides for a late charge payable to the landlord for rent not paid when due, the late charge shall not exceed eight per cent of the amount of rent due. The section history records an amendment by L 2017, c 179. The statute does not state a separate grace period before a late charge may be assessed. Check the current code for later amendments.",
+          "quote": "Where the rental agreement provides for a late charge payable to the landlord for rent not paid when due, the late charge shall not exceed eight per cent of the amount of rent due.",
+          "citation": "HRS 521-21(f)",
+          "sourceUrl": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/HRS_0521-0021.htm",
+          "sourceName": "Hawaii State Legislature, Hawaii Revised Statutes, chapter 521",
+          "checkedAt": "2026-12-24",
+          "slug": "hawaii-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least two days' notice, and entry only during reasonable hours, except in an emergency or where giving notice is impracticable",
+          "detail": "Under HRS 521-53(a), the tenant shall not unreasonably withhold consent to the landlord entering to inspect; make necessary or agreed repairs, decorations, alterations, or improvements; supply agreed services; or exhibit the dwelling unit to prospective purchasers, mortgagees, or tenants. Under 521-53(b), the landlord shall not abuse this right of access nor use it to harass the tenant. Except in case of emergency or where impracticable to do so, the landlord shall give the tenant at least two days notice of the landlord's intent to enter and shall enter only during reasonable hours. Under 521-53(c), the landlord shall have no other right of entry, except by court order, unless the tenant appears to have abandoned the premises, or as permitted by section 521-70(b). Check the current code for later amendments.",
+          "quote": "Except in case of emergency or where impracticable to do so, the landlord shall give the tenant at least two days notice of the landlord's intent to enter and shall enter only during reasonable hours.",
+          "citation": "HRS 521-53(a)-(c)",
+          "sourceUrl": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/HRS_0521-0053.htm",
+          "sourceName": "Hawaii State Legislature, Hawaii Revised Statutes, chapter 521",
+          "checkedAt": "2026-12-24",
+          "slug": "hawaii-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Landlord: written notice at least 45 days before the anticipated termination. Tenant: written notice at least 28 days before the anticipated termination. A 120-day written notice applies when the landlord contemplates voluntary demolition, condominium conversion, or conversion to transient vacation rentals",
+          "detail": "Under HRS 521-71(a), when the tenancy is month-to-month, the landlord may terminate the rental agreement by notifying the tenant, in writing, at least forty-five days in advance of the anticipated termination. The tenant may vacate at any time within the last forty-five days, shall notify the landlord of the vacate date, and shall pay prorated rent for the period of occupation. Under 521-71(b), when the tenancy is month-to-month the tenant may terminate by notifying the landlord, in writing, at least twenty-eight days in advance of the anticipated termination, and is responsible for rent through the twenty-eighth day. Under 521-71(c), before a landlord terminates a month-to-month tenancy where the landlord contemplates voluntary demolition, conversion to a condominium property regime under chapter 514B, or changing the use to transient vacation rentals, the landlord shall provide notice at least one hundred twenty days in advance. Under 521-71(d), when the tenancy is less than month-to-month, either party may terminate by notifying the other at least ten days before the anticipated termination. A notice of termination initiated to evade the rent-increase notice obligations in 521-21(d) or (e) is void (521-71(f)). Check the current code for later amendments.",
+          "quote": "When the tenancy is month-to-month, the landlord may terminate the rental agreement by notifying the tenant, in writing, at least forty-five days in advance of the anticipated termination.",
+          "citation": "HRS 521-71(a)-(d), (f)",
+          "sourceUrl": "https://data.capitol.hawaii.gov/hrscurrent/Vol12_Ch0501-0588/HRS0521/HRS_0521-0071.htm",
+          "sourceName": "Hawaii State Legislature, Hawaii Revised Statutes, chapter 521",
+          "checkedAt": "2026-12-24",
+          "slug": "hawaii-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "ID",
@@ -1396,16 +1451,71 @@
       "code": "NH",
       "name": "New Hampshire",
       "slug": "new-hampshire",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-24",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No more than one month's rent or $100, whichever is greater, for landlords covered by the security-deposit subdivision; certain small landlords are excluded from that definition except for a unit occupied by a person 60 or older",
+          "detail": "Under RSA 540-A:6, I(a), a landlord shall not demand or receive any security deposit in an amount or value in excess of one month's rent or $100, whichever is greater. A written lease may require quarterly or less frequent rent payment, but the security deposit received in addition to the initial rent payment may not exceed the equivalent of one month's rent. RSA 540-A:5, II defines a security deposit as all funds in excess of the monthly rent transferred from the tenant to the landlord for any purpose. Under RSA 540-A:5, I, a person who rents or leases a single-family residence and owns no other rental property, or who rents or leases rental units in an owner-occupied building of 5 units or less, is not considered a landlord for purposes of the security-deposit subdivision, except for any individual unit in such building occupied by a person or persons 60 years of age or older. RSA 540-B:10 separately allows the owner of a shared facility to require a security deposit in an amount determined by the owner. Check the current statutes for later amendments.",
+          "quote": "A landlord shall not demand or receive any security deposit in an amount or value in excess of one month's rent or $100, whichever is greater.",
+          "citation": "RSA 540-A:6, I(a); 540-A:5, I-II; 540-B:10",
+          "sourceUrl": "https://gc.nh.gov/rsa/html/LV/540-A/540-A-mrg.htm",
+          "sourceName": "New Hampshire General Court, Revised Statutes Annotated, chapter 540-A",
+          "checkedAt": "2026-12-24",
+          "slug": "new-hampshire-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 30 days from termination of the tenancy, including interest due if any, with a written itemized list of claimed damages, unpaid rent, or other lawful charges",
+          "detail": "Under RSA 540-A:7, I, except as provided in RSA 540-A:6, IV(c), a landlord shall return a security deposit to a tenant and pay the interest due, if any, within 30 days from the termination of the tenancy. The landlord may deduct the costs of repair for damages excluding reasonable wear and tear, and shall provide a written, itemized list of damages claimed. Under 540-A:7, II, the landlord may also deduct unpaid rent, a tenant's share of real estate tax increases if the lease requires it, or other unpaid lawful charges due under the lease, and shall provide a written itemized list. A landlord who holds a security deposit for one year or longer shall pay interest as provided in 540-A:6, IV. A landlord is not liable for failure to comply if the failure is due to the tenant not notifying the landlord of a new address; deposits plus interest unclaimed after 6 months from termination become the landlord's, absent fraud (540-A:8, II). For a shared facility under RSA 540-B:10, if there is no written agreement, the deposit shall be returned within 20 days after the occupant has vacated. Check the current statutes for later amendments.",
+          "quote": "Except as provided in RSA 540-A:6, IV(c), a landlord shall return a security deposit to a tenant and pay the interest due, if any, within 30 days from the termination of the tenancy.",
+          "citation": "RSA 540-A:7, I-II; 540-A:6, IV; 540-A:8, II; 540-B:10",
+          "sourceUrl": "https://gc.nh.gov/rsa/html/LV/540-A/540-A-mrg.htm",
+          "sourceName": "New Hampshire General Court, Revised Statutes Annotated, chapter 540-A",
+          "checkedAt": "2026-12-24",
+          "slug": "new-hampshire-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late-fee cap or late-fee grace period is stated in RSA chapters 540 or 540-A; RSA 540:9 refers to other lawful charges contained in the lease, and separately to $15 liquidated damages when a tenant cures a nonpayment eviction before the hearing",
+          "detail": "RSA chapters 540 and 540-A do not set a maximum residential late fee or a grace period before a late fee may be charged. RSA 540-A:7, II allows a landlord to deduct unpaid rent or other lawful charges due under the lease from the security deposit. RSA 540:9, I(a) lets a tenant defeat a possessory action based solely on nonpayment of rent, before the hearing on the merits and subject to the limit in paragraph II, by paying all rent due plus other lawful charges contained in the lease, $15 liquidated damages, and any filing fee and service charges incurred by the landlord. That $15 amount is a liquidated-damages payment tied to dismissing a nonpayment possessory action, not a stated cap on a contractual late fee. This summary covers these chapters only; other law may apply. Check the current statutes for later amendments.",
+          "quote": "The tenant, at any time prior to the hearing on the merits, pays to the landlord, in cash, certified check, prepaid money order, electronic transfer, or other guaranteed or immediately drawable funds, including any form of payment specified in 540:9-a, I, all rent due and owing through the time of such payment plus other lawful charges contained in the lease, $15 liquidated damages, and any filing fee and service charges incurred by the landlord in connection with the possessory action",
+          "citation": "RSA 540:9, I(a); 540-A:7, II",
+          "sourceUrl": "https://gc.nh.gov/rsa/html/LV/540/540-mrg.htm",
+          "sourceName": "New Hampshire General Court, Revised Statutes Annotated, chapter 540",
+          "checkedAt": "2026-12-24",
+          "slug": "new-hampshire-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "No willful entry without the tenant's prior consent, other than to make emergency repairs, unless a court order authorizes entry; no general numeric advance-notice period is stated. A tenant may not willfully refuse access for other reasonable and lawful ownership functions at a reasonable time after notice adequate under the circumstances",
+          "detail": "Under RSA 540-A:3, IV, no landlord shall willfully enter into the premises of the tenant without prior consent, other than to make emergency repairs. Paragraph IV-a includes certain infestation-related emergency entry within 72 hours of notice of the infestation. Under RSA 540-A:3, V, as effective October 8, 2026, no tenant shall willfully prevent completion of necessary repairs, or refuse the landlord access to perform other reasonable and lawful functions commonly associated with the ownership of rental property, at a reasonable time after notice which is adequate under the circumstances. The statute does not define that notice as a set number of hours for ordinary entry. Under RSA 540-A:3, V-b(b), a tenant shall not willfully refuse access to evaluate whether bed bugs are present after notice that bed bugs are present in an adjacent unit or a unit directly above or below, provided the landlord gives the tenant 48 hours written notice. Under RSA 540-A:3, V-d, a landlord may only enter without the tenant's consent to make emergency repairs pursuant to paragraphs IV and IV-a, or if the landlord has obtained a court order authorizing the entry pursuant to RSA 540-A:4. Check the current statutes for later amendments.",
+          "quote": "No landlord shall willfully enter into the premises of the tenant without prior consent, other than to make emergency repairs.",
+          "citation": "RSA 540-A:3, IV, IV-a, V, V-b, V-d",
+          "sourceUrl": "https://gc.nh.gov/rsa/html/LV/540-A/540-A-mrg.htm",
+          "sourceName": "New Hampshire General Court, Revised Statutes Annotated, chapter 540-A",
+          "checkedAt": "2026-12-24",
+          "slug": "new-hampshire-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "For residential tenancies, 30 days' notice is sufficient in all cases, except that 7 days' notice is sufficient for specified grounds including nonpayment, substantial damage, and certain health or safety behavior; a lessee may terminate a month-to-month tenancy at will on 30 days' notice",
+          "detail": "Under RSA 540:2, I, the lessor or owner of nonrestricted property may terminate any tenancy by giving written notice to quit in accordance with RSA 540:3 and 540:5. Under RSA 540:2, II, the lessor or owner of restricted property may terminate only for a listed reason. RSA 540:1-a defines nonrestricted residential property to include single-family houses if the owner does not own more than 3 single-family houses at any one time, and rental units in an owner-occupied building of 4 dwelling units or fewer, among other categories; restricted property is other residential rental property. Under RSA 540:3, II, for all residential tenancies, 30 days' notice shall be sufficient in all cases; provided, however, that 7 days' notice shall be sufficient if the reason for the termination is as set forth in RSA 540:2, II(a), (b), (d), or (h). The eviction notice shall state with specificity the reason for the eviction (540:3, III). Under RSA 540:11, II, a tenancy at will, from month to month, may be terminated by the lessee upon 30 days notice, with a rent-due-date rule if the termination date does not coincide with the rent due date, unless the lease provides otherwise. Shared facilities under RSA 540-B have separate notice periods, including a written 30-day notice to terminate without stating a reason (540-B:3, I). Check the current statutes for later amendments.",
+          "quote": "For all residential tenancies, 30 days' notice shall be sufficient in all cases; provided, however, that 7 days' notice shall be sufficient if the reason for the termination is as set forth in RSA 540:2, II(a), (b), (d), or (h).",
+          "citation": "RSA 540:3, II-III; 540:2, I-II; 540:1-a; 540:11, II",
+          "sourceUrl": "https://gc.nh.gov/rsa/html/LV/540/540-mrg.htm",
+          "sourceName": "New Hampshire General Court, Revised Statutes Annotated, chapter 540",
+          "checkedAt": "2026-12-24",
+          "slug": "new-hampshire-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "NJ",

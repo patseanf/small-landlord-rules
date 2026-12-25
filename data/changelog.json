@@ -226,6 +226,15 @@
         "/states/idaho",
         "/states/west-virginia"
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "type": "nightly",
+      "title": "Added Hawaii landlord rules (5 rules from the official Hawaii Revised Statutes, chapter 521, published by the Hawaii State Legislature) and New Hampshire landlord rules (5 rules from the official New Hampshire Revised Statutes Annotated, chapters 540 and 540-A, New Hampshire General Court); New Mexico skipped because the official NMOneSource statutes site blocked automated access; RentDrop skipped because rentdrop.io presented a certificate that does not match the hostname",
+      "paths": [
+        "/states/hawaii",
+        "/states/new-hampshire"
+      ]
     }
   ]
 }

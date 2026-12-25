@@ -1,30 +1,12 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "items": [
     {
       "id": "state-rules:new-mexico",
       "type": "state-rules",
       "title": "New Mexico landlord rules: deposit limit, return deadline, late fees, entry and notice",
       "targetSlug": "new-mexico",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "state-rules:hawaii",
-      "type": "state-rules",
-      "title": "Hawaii landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "hawaii",
-      "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "state-rules:new-hampshire",
-      "type": "state-rules",
-      "title": "New Hampshire landlord rules: deposit limit, return deadline, late fees, entry and notice",
-      "targetSlug": "new-hampshire",
       "sourceHint": "Official state legislature code site or state AG/housing agency only",
       "priority": 2,
       "status": "queued"

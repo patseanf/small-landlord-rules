@@ -235,6 +235,15 @@
         "/states/hawaii",
         "/states/new-hampshire"
       ]
+    },
+    {
+      "date": "2026-12-25",
+      "type": "nightly",
+      "title": "Added Maine landlord rules (5 rules from the official Maine Revised Statutes, Title 14, chapters 709, 710, and 710-A, Maine Legislature) and Montana landlord rules (5 rules from the official Montana Code Annotated 2025, Title 70, chapters 24 and 25, Montana Legislature); New Mexico skipped because the official NMOneSource statutes site blocked automated access; RentDrop skipped because rentdrop.io presented a certificate that does not match the hostname",
+      "paths": [
+        "/states/maine",
+        "/states/montana"
+      ]
     }
   ]
 }

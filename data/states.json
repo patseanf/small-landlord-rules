@@ -954,16 +954,71 @@
       "code": "ME",
       "name": "Maine",
       "slug": "maine",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-25",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No more than 2 months' rent; chapter 710-A does not apply to a tenancy in an owner-occupied building of 5 or fewer units",
+          "detail": "Under 14 M.R.S. § 6032, a lease or tenancy at will agreement for a dwelling intended for human habitation may not require a security deposit equivalent to more than the rent for 2 months. Chapter 710-A does not apply to any tenancy for a dwelling unit that is part of a structure containing no more than 5 dwelling units, one of which is occupied by the landlord (§ 6037(2)). Provisions of the chapter relative to security deposits that conflict with the terms of a mortgage guaranteed by the United States or an authority created under federal law do not apply to security deposits held by a lessor who appears as the mortgagor in that mortgage (§ 6037(1)). A waiver of a chapter provision for the benefit of a tenant is against public policy and void (§ 6036). The official pages were extracted on October 5, 2026. Check the current code for later amendments.",
+          "quote": "A lease or tenancy at will agreement for a dwelling intended for human habitation may not require a security deposit equivalent to more than the rent for 2 months.",
+          "citation": "14 M.R.S. § 6032; § 6037",
+          "sourceUrl": "https://legislature.maine.gov/statutes/14/title14sec6032.html",
+          "sourceName": "Maine Legislature, Maine Revised Statutes, Title 14, chapter 710-A",
+          "checkedAt": "2026-12-25",
+          "slug": "maine-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "For a written rental agreement, within the time stated in the agreement, not to exceed 30 days; for a tenancy at will, within 21 days after termination of the tenancy or surrender and acceptance of the premises, whichever occurs later",
+          "detail": "Under 14 M.R.S. § 6033(2), a landlord shall return the full security deposit or, if there is actual cause for retaining it or any portion of it, provide the tenant with a written statement itemizing the reasons for the retention. For a written rental agreement, that must happen within the time, not to exceed 30 days, stated in the agreement. For a tenancy at will, it must happen within 21 days after the termination of the tenancy or the surrender and acceptance of the premises, whichever occurs later. The written statement must be accompanied by a full payment of the difference between the security deposit and the amount retained. A security deposit may not be retained to pay for normal wear and tear (§ 6033(1)). If a landlord fails to provide a written statement or to return the security deposit within the time specified in subsection 2, the landlord forfeits the right to withhold any portion of the security deposit (§ 6033(3)). The landlord is deemed to have complied by mailing the statement and any payment required to the last known address of the tenant. Check the current code for later amendments.",
+          "quote": "In the case of a tenancy at will, within 21 days after the termination of the tenancy or the surrender and acceptance of the premises, whichever occurs later.",
+          "citation": "14 M.R.S. § 6033(1)-(3)",
+          "sourceUrl": "https://legislature.maine.gov/statutes/14/title14sec6033.html",
+          "sourceName": "Maine Legislature, Maine Revised Statutes, Title 14, chapter 710-A",
+          "checkedAt": "2026-12-25",
+          "slug": "maine-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "A late-payment penalty may not exceed 4% of the amount due for one month, may be charged only if rent is not paid within 15 days after it is due, and only if the landlord gave written notice of the penalty when the rental agreement was entered",
+          "detail": "Under 14 M.R.S. § 6028, a landlord may assess a penalty against a residential tenant for late payment of rent for a residential dwelling unit according to that section. A payment of rent is late if it is not made within 15 days from the time the payment is due (§ 6028(1)). A landlord may not assess a penalty for the late payment of rent which exceeds 4% of the amount due for one month (§ 6028(2)). A landlord may not assess a penalty for the late payment of rent unless the landlord gave the tenant written notice at the time they entered into the rental agreement that a penalty, up to 4% of one month's rent, may be charged for the late payment of rent (§ 6028(3)). Check the current code for later amendments.",
+          "quote": "A landlord may not assess a penalty for the late payment of rent which exceeds 4% of the amount due for one month.",
+          "citation": "14 M.R.S. § 6028(1)-(3)",
+          "sourceUrl": "https://legislature.maine.gov/statutes/14/title14sec6028.html",
+          "sourceName": "Maine Legislature, Maine Revised Statutes, Title 14, chapter 710",
+          "checkedAt": "2026-12-25",
+          "slug": "maine-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "Reasonable notice of intent to enter, and entry only at reasonable times, except in an emergency or if giving notice is impracticable; 24 hours is presumed to be reasonable notice unless there is evidence to the contrary",
+          "detail": "Under 14 M.R.S. § 6025(2), except in the case of emergency or if it is impracticable to do so, the landlord shall give the tenant reasonable notice of the landlord's intent to enter and shall enter only at reasonable times. Twenty-four hours is presumed to be a reasonable notice in the absence of evidence to the contrary. An emergency when the welfare of an animal is at risk as described in section 6025-A is grounds for permitting entry without 24 hours' notice. A tenant may not unreasonably withhold consent to entry to inspect, make necessary or agreed repairs, decorations, alterations or improvements, supply necessary or agreed services, or exhibit the dwelling unit to prospective or actual purchasers, mortgagees, tenants, workers or contractors (§ 6025(1)). Any agreement by a tenant to waive rights under this section is against public policy and void (§ 6025(4)). Check the current code for later amendments.",
+          "quote": "Except in the case of emergency or if it is impracticable to do so, the landlord shall give the tenant reasonable notice of the landlord's intent to enter and shall enter only at reasonable times. Twenty-four hours is presumed to be a reasonable notice in the absence of evidence to the contrary.",
+          "citation": "14 M.R.S. § 6025(2)",
+          "sourceUrl": "https://legislature.maine.gov/statutes/14/title14sec6025.html",
+          "sourceName": "Maine Legislature, Maine Revised Statutes, Title 14, chapter 710",
+          "checkedAt": "2026-12-25",
+          "slug": "maine-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Tenancies at will must be terminated by either party by a minimum of 30 days' written notice, except that 7 days' written notice may be used for specified causes such as rent 7 days or more in arrears",
+          "detail": "Under 14 M.R.S. § 6002, tenancies at will must be terminated by either party by a minimum of 30 days' notice, except as provided in subsections 2 and 4, in writing for that purpose given to the other party. A notice to terminate under this section must include language advising the tenant that the tenant has the right to contest the termination in court. Notwithstanding other provisions of the chapter, the tenancy may be terminated upon 7 days' written notice if the landlord can show, by affirmative proof, specified causes, including that the tenant is 7 days or more in arrears in the payment of rent (§ 6002(1)). If a tenant who is 7 days or more in arrears pays the full amount of rent due before the expiration of the 7-day notice in writing, that notice is void. Either party may waive in writing the 30 days' notice at the time the notice is given, and at no other time prior to the giving of the notice. Check the current code for later amendments.",
+          "quote": "Tenancies at will must be terminated by either party by a minimum of 30 days' notice, except as provided in subsections 2 and 4 , in writing for that purpose given to the other party",
+          "citation": "14 M.R.S. § 6002",
+          "sourceUrl": "https://legislature.maine.gov/statutes/14/title14sec6002.html",
+          "sourceName": "Maine Legislature, Maine Revised Statutes, Title 14, chapter 709",
+          "checkedAt": "2026-12-25",
+          "slug": "maine-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "MD",
@@ -1306,16 +1361,71 @@
       "code": "MT",
       "name": "Montana",
       "slug": "montana",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-25",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No maximum security deposit amount is stated in Montana Code Annotated Title 70, chapter 25 (Residential Tenants' Security Deposits)",
+          "detail": "Montana Code Annotated Title 70, chapter 25 governs residential tenants' security deposits and applies to all rentals of dwellings subject to Title 70, chapter 24, or Title 70, chapter 33 (70-25-102). The chapter defines a security deposit, authorizes deductions, and sets return deadlines, but none of its sections states a maximum deposit amount. Section 70-25-201(1) lists amounts a landlord may deduct from the security deposit, including damage caused by the tenant, unpaid rent, late charges, utilities, and penalties due under lease provisions. Section 70-24-112 says chapter 24 and chapter 25 must be read in conjunction. The Montana Code Annotated internet version is labeled 2025. Check the current code for later amendments.",
+          "quote": "A landlord renting property covered by this chapter may deduct from the security deposit a sum equal to the damage alleged to have been caused by the tenant, together with a sum equal to the unpaid rent, late charges, utilities, penalties due under lease provisions, and other money owing to the landlord at the time of deduction, including rent owed under 70-24-441 (3), and a sum for actual cleaning expenses, including a reasonable charge for the landlord's labor.",
+          "citation": "MCA 70-25-201(1); 70-25-102",
+          "sourceUrl": "https://mca.legmt.gov/bills/mca/title_0700/chapter_0250/part_0020/section_0010/0700-0250-0020-0010.html",
+          "sourceName": "Montana Legislature, Montana Code Annotated 2025, Title 70, chapter 25",
+          "checkedAt": "2026-12-25",
+          "slug": "montana-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 30 days after termination of the tenancy or surrender and acceptance of the premises, whichever occurs first, with a written list of charges; within 10 days if there are no damages, no cleaning required, no unpaid rent, and the tenant can show no unpaid utilities",
+          "detail": "Under MCA 70-25-202(1)(a)(i), except as provided in subsection (2), each landlord, within 30 days subsequent to the termination of a tenancy or within 30 days subsequent to a surrender and acceptance of the leasehold premises, whichever occurs first, shall provide the departing tenant with a written list of any rent due and any damage and cleaning charges, with payment of the difference between the security deposit and the permitted charges. If after inspection there are no damages to the premises, no cleaning required, and no rent unpaid and if the tenant can demonstrate that no utilities are unpaid by the tenant, the landlord shall return the security deposit within 10 days (70-25-202(1)(b)(i)). Subsection (2) says the section does not apply if a rental agreement is terminated pursuant to 70-24-427 or 70-33-427 and the landlord has a pending claim filed in court. A landlord who fails to provide the written list of damage and cleaning charges required by 70-25-202 forfeits all rights to withhold any portion of the security deposit for the damages or cleaning charges (70-25-203). Check the current code for later amendments.",
+          "quote": "If after inspection there are no damages to the premises, no cleaning required, and no rent unpaid and if the tenant can demonstrate that no utilities are unpaid by the tenant, the landlord shall return the security deposit within 10 days.",
+          "citation": "MCA 70-25-202(1); 70-25-203",
+          "sourceUrl": "https://mca.legmt.gov/bills/mca/title_0700/chapter_0250/part_0020/section_0020/0700-0250-0020-0020.html",
+          "sourceName": "Montana Legislature, Montana Code Annotated 2025, Title 70, chapter 25",
+          "checkedAt": "2026-12-25",
+          "slug": "montana-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No dollar or percentage late-fee cap is stated in MCA Title 70, chapters 24 or 25; rent is defined to include late fees or other charges as agreed on in the rental agreement",
+          "detail": "MCA 70-24-103(14) defines rent as all payments to be made to the landlord, including rent, late fees, or other charges as agreed on in the rental agreement, except money paid as a security deposit. MCA 70-25-201(1) allows a landlord to deduct late charges from the security deposit. A review of the official section text of Title 70, chapters 24, 25, and 26, found no stated maximum dollar amount or percentage for a residential late fee and no stated grace period before a late fee may be charged. Parties may include terms not prohibited by chapter 24 or other rule or law, including rent (70-24-201(1)). Check the current code for later amendments.",
+          "quote": "\"Rent\" means all payments to be made to the landlord, including rent, late fees, or other charges as agreed on in the rental agreement, except money paid as a security deposit.",
+          "citation": "MCA 70-24-103(14); 70-25-201(1)",
+          "sourceUrl": "https://mca.legmt.gov/bills/mca/title_0700/chapter_0240/part_0010/section_0030/0700-0240-0010-0030.html",
+          "sourceName": "Montana Legislature, Montana Code Annotated 2025, Title 70, chapter 24",
+          "checkedAt": "2026-12-25",
+          "slug": "montana-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 24 hours' notice of intent to enter, and entry only at reasonable times, except in an emergency or unless it is impracticable to do so",
+          "detail": "Under MCA 70-24-312(3)(a), a landlord may not abuse the right of access or use it to harass the tenant. Except in the case of an emergency or unless it is impracticable to do so, the landlord shall give the tenant at least 24 hours' notice of the intent to enter and may enter only at reasonable times. A landlord may enter without consent of the tenant in the case of an emergency (70-24-312(2)). A tenant has notice of the intent to enter if the landlord conspicuously posts the intent to enter on the main entry door of the dwelling unit (70-24-312(3)(b)). A tenant may not unreasonably withhold consent to entry to inspect, make necessary or agreed repairs, decorations, alterations, or improvements, supply necessary or agreed services, or exhibit the dwelling unit to prospective or actual purchasers, mortgagees, tenants, workers, or contractors (70-24-312(1)). Check the current code for later amendments.",
+          "quote": "Except in the case of an emergency or unless it is impracticable to do so, the landlord shall give the tenant at least 24 hours' notice of the intent to enter and may enter only at reasonable times.",
+          "citation": "MCA 70-24-312(2)-(3)",
+          "sourceUrl": "https://mca.legmt.gov/bills/mca/title_0700/chapter_0240/part_0030/section_0120/0700-0240-0030-0120.html",
+          "sourceName": "Montana Legislature, Montana Code Annotated 2025, Title 70, chapter 24",
+          "checkedAt": "2026-12-25",
+          "slug": "montana-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "At least 30 days' written notice by the landlord or the tenant to end a month-to-month tenancy; at least 7 days' written notice to end a week-to-week tenancy",
+          "detail": "Under MCA 70-24-441(2), the landlord or the tenant may terminate a month-to-month tenancy by giving to the other at any time during the tenancy at least 30 days' notice in writing prior to the date designated in the notice for the termination of the tenancy. The landlord or the tenant may terminate a week-to-week tenancy by a written notice given to the other at least 7 days before the termination date specified in the notice (70-24-441(1)). The tenancy terminates on the date designated and without regard to the expiration of the period for which, by the terms of the tenancy, rents are to be paid (70-24-441(3)). Check the current code for later amendments.",
+          "quote": "The landlord or the tenant may terminate a month-to-month tenancy by giving to the other at any time during the tenancy at least 30 days' notice in writing prior to the date designated in the notice for the termination of the tenancy.",
+          "citation": "MCA 70-24-441(1)-(3)",
+          "sourceUrl": "https://mca.legmt.gov/bills/mca/title_0700/chapter_0240/part_0040/section_0410/0700-0240-0040-0410.html",
+          "sourceName": "Montana Legislature, Montana Code Annotated 2025, Title 70, chapter 24",
+          "checkedAt": "2026-12-25",
+          "slug": "montana-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "NE",

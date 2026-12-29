@@ -244,6 +244,15 @@
         "/states/maine",
         "/states/montana"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "type": "nightly",
+      "title": "Added Rhode Island landlord rules (5 rules from the official Rhode Island General Laws, Title 34, Chapter 18, Rhode Island Legislature) and Delaware landlord rules (5 rules from the official Delaware Code Online, Title 25, Chapters 51 and 55, Delaware General Assembly); New Mexico skipped because the official NMOneSource statutes site blocked automated access; RentDrop skipped because rentdrop.io presented a certificate that does not match the hostname",
+      "paths": [
+        "/states/rhode-island",
+        "/states/delaware"
+      ]
     }
   ]
 }

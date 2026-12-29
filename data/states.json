@@ -383,16 +383,71 @@
       "code": "DE",
       "name": "Delaware",
       "slug": "delaware",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-28",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No more than 1 month's rent where the rental agreement is for 1 year or more, and for month-to-month or undefined-term primary residential tenancies that have lasted 1 year or more; these limits do not apply to furnished rental units",
+          "detail": "Under 25 Del. C. § 5514(a)(2), no landlord may require a security deposit in excess of 1 month's rent where the rental agreement is for 1 year or more. Under § 5514(a)(3), no landlord may require a security deposit in excess of 1 month's rent (with the exception of federally-assisted housing regulations) for primary residential tenancies of undefined terms or month to month where the tenancy has lasted 1 year or more. After the expiration of 1 year, the landlord shall immediately return, as a credit to the tenant, any security deposit amount in excess of 1 month's rent, including such amount which when combined with the amount of any surety bond is in excess of 1 month's rent. The security deposit limits set forth above shall not apply to furnished rental units (§ 5514(a)(4)). A pet deposit may not exceed 1 month's rent, regardless of the duration of the rental agreement (§ 5514(i)(2)). Check the current code for later amendments.",
+          "quote": "No landlord may require a security deposit in excess of 1 month’s rent where the rental agreement is for 1 year or more.",
+          "citation": "25 Del. C. § 5514(a)",
+          "sourceUrl": "https://delcode.delaware.gov/title25/c055/index.html#5514",
+          "sourceName": "Delaware General Assembly, Delaware Code Online, Title 25, Chapter 55, Tenant Obligations and Landlord Remedies",
+          "checkedAt": "2026-12-28",
+          "slug": "delaware-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 20 days of the expiration or termination of the rental agreement, with an itemized list of damages and estimated repair costs if any amount is withheld",
+          "detail": "Under 25 Del. C. § 5514(e), if the landlord is not entitled to all or any portion of the security deposit, the landlord shall remit the security deposit within 20 days of the expiration or termination of the rental agreement. Within 20 days after the termination or expiration of any rental agreement, the landlord shall provide the tenant with an itemized list of damages to the premises and the estimated costs of repair for each and shall tender payment for the difference between the security deposit and such costs of repair (§ 5514(f)). Failure to remit the security deposit or the difference within 20 days entitles the tenant to double the amount wrongfully withheld (§ 5514(g)(1)). Failure by the tenant to provide an address specified in the rental agreement or a forwarding address in writing relieves the landlord of the notice responsibility and of liability for double the amount, but the landlord remains liable for any unused portion if the tenant makes a written claim within 1 year from termination or expiration (§ 5514(h)). Check the current code for later amendments.",
+          "quote": "If the landlord is not entitled to all or any portion of the security deposit, the landlord shall remit the security deposit within 20 days of the expiration or termination of the rental agreement.",
+          "citation": "25 Del. C. § 5514(e), (f)",
+          "sourceUrl": "https://delcode.delaware.gov/title25/c055/index.html#5514",
+          "sourceName": "Delaware General Assembly, Delaware Code Online, Title 25, Chapter 55, Tenant Obligations and Landlord Remedies",
+          "checkedAt": "2026-12-28",
+          "slug": "delaware-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "If the rental agreement provides for a late charge, it may not exceed 5 percent of the monthly rent and may not be imposed within 5 days of the agreed time for payment",
+          "detail": "Under 25 Del. C. § 5501(d), where the rental agreement provides for a late charge payable to the landlord for rent not paid at the agreed time, such late charge shall not exceed 5 percent of the monthly rent. A late charge is considered as additional rent for the purposes of this Code. The late charge shall not be imposed within 5 days of the agreed time for payment of rent. The landlord shall, in the county in which the rental unit is located, maintain an office or other permanent place for receipt of payments, where rent may be timely paid. Failure to maintain such an office, or other permanent place of payment where rent may be timely paid, shall extend the agreed on time for payment of rent by 3 days beyond the due date. Check the current code for later amendments.",
+          "quote": "Where the rental agreement provides for a late charge payable to the landlord for rent not paid at the agreed time, such late charge shall not exceed 5 percent of the monthly rent.",
+          "citation": "25 Del. C. § 5501(d)",
+          "sourceUrl": "https://delcode.delaware.gov/title25/c055/index.html#5501",
+          "sourceName": "Delaware General Assembly, Delaware Code Online, Title 25, Chapter 55, Tenant Obligations and Landlord Remedies",
+          "checkedAt": "2026-12-28",
+          "slug": "delaware-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 48 hours' notice, and entry only between 8:00 a.m. and 9:00 p.m., except for repairs requested by the tenant; in an emergency the landlord may enter at any time",
+          "detail": "Under 25 Del. C. § 5509(b), the landlord shall not abuse the right of access nor use it to harass a tenant. The landlord shall give the tenant at least 48 hours' notice of landlord's intent to enter, except for repairs requested by the tenant, and shall enter only between 8:00 a.m. and 9:00 p.m. As to prospective tenants or purchasers only, the tenant may expressly waive in a signed addendum to the rental agreement or other separate signed document the requirement that the landlord provide 48 hours' notice prior to the entry into the premises. In the case of an emergency the landlord may enter at any time. The tenant shall not unreasonably withhold consent for the landlord to enter to inspect, make necessary repairs, decorations, alterations or improvements, supply agreed services, or exhibit the rental unit to prospective purchasers, mortgagees or tenants (§ 5509(a)). Check the current code for later amendments.",
+          "quote": "The landlord shall give the tenant at least 48 hours’ notice of landlord’s intent to enter, except for repairs requested by the tenant, and shall enter only between 8:00 a.m. and 9:00 p.m.",
+          "citation": "25 Del. C. § 5509(b)",
+          "sourceUrl": "https://delcode.delaware.gov/title25/c055/index.html#5509",
+          "sourceName": "Delaware General Assembly, Delaware Code Online, Title 25, Chapter 55, Tenant Obligations and Landlord Remedies",
+          "checkedAt": "2026-12-28",
+          "slug": "delaware-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "At least 60 days' written notice by either the landlord or the tenant; the 60-day period begins on the first day of the month following the day of actual notice",
+          "detail": "Under 25 Del. C. § 5106(d), where the term of the rental agreement is month-to-month, the landlord or tenant may terminate the rental agreement by giving the other party a minimum of 60 days' written notice, which 60-day period shall begin on the first day of the month following the day of actual notice. Where no term is expressly provided, a rental agreement for premises shall be deemed and construed to be for a month-to-month term (§ 5106(b)). Subject to § 5512, the landlord may terminate any rental agreement other than month-to-month agreements by giving a minimum of 60 days' written notice prior to the expiration of the term, and a tenant may likewise terminate by giving a minimum of 60 days' written notice prior to expiration (§ 5106(c)). For a tenant occupying a federally-subsidized housing unit, federal law, regulations, or guidelines control if they conflict with this Code (§ 5106(e)). Check the current code for later amendments.",
+          "quote": "Where the term of the rental agreement is month-to-month, the landlord or tenant may terminate the rental agreement by giving the other party a minimum of 60 days’ written notice, which 60-day period shall begin on the first day of the month following the day of actual notice.",
+          "citation": "25 Del. C. § 5106(d)",
+          "sourceUrl": "https://delcode.delaware.gov/title25/c051/sc01/index.html#5106",
+          "sourceName": "Delaware General Assembly, Delaware Code Online, Title 25, Chapter 51, General Provisions",
+          "checkedAt": "2026-12-28",
+          "slug": "delaware-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "DC",
@@ -2047,16 +2102,71 @@
       "code": "RI",
       "name": "Rhode Island",
       "slug": "rhode-island",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-28",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No more than one month's periodic rent; a separate furniture deposit of up to one month's periodic rent is allowed only for a furnished apartment whose furniture replacement value is $5,000 or greater",
+          "detail": "Under R.I. Gen. Laws § 34-18-19(a), a landlord may not demand or receive a security deposit, however denominated, in an amount or value in excess of one month's periodic rent. Section 34-18-19(e) does not preclude a landlord who rents a furnished apartment from demanding or receiving a furniture security deposit if the replacement value of the furniture being furnished by the landlord, valued at the time the lease is executed, is five thousand dollars ($5,000) or greater, in which instance the landlord may charge a separate furniture security deposit of up to one month's periodic rent. No rental agreement shall contain any waiver of the provisions of this section (§ 34-18-19(h)). Check the current code for later amendments.",
+          "quote": "A landlord may not demand or receive a security deposit, however denominated, in an amount or value in excess of one month’s periodic rent.",
+          "citation": "R.I. Gen. Laws § 34-18-19(a), (e)",
+          "sourceUrl": "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/34-18-19.htm",
+          "sourceName": "Rhode Island Legislature, Rhode Island General Laws, Title 34, Chapter 18, Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-28",
+          "slug": "rhode-island-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 20 days after the later of termination of the tenancy, delivery of possession, or the tenant providing a forwarding address",
+          "detail": "Under R.I. Gen. Laws § 34-18-19(b), upon termination of the tenancy, the amount of security deposit due to the tenant is the entire amount given as a security deposit, minus unpaid accrued rent, reasonable cleaning expenses if any, reasonable trash disposal expenses if any, and physical damages to the premises other than ordinary wear and tear, all as itemized by the landlord in a written notice delivered to the tenant. The landlord shall deliver the notice, together with the amount of the security deposit due to the tenant, within twenty (20) days after the later of either termination of the tenancy, delivery of possession, or the tenant's providing the landlord with a forwarding address for the purpose of receiving the security deposit. If the landlord fails to comply with subsection (b), the tenant may recover the amount due, together with damages equal to twice the amount wrongfully withheld, and reasonable attorney fees (§ 34-18-19(c)). Check the current code for later amendments.",
+          "quote": "The landlord shall deliver the notice, together with the amount of the security deposit due to the tenant, within twenty (20) days after the later of either termination of the tenancy, delivery of possession, or the tenant’s providing the landlord with a forwarding address for the purpose of receiving the security deposit.",
+          "citation": "R.I. Gen. Laws § 34-18-19(b)",
+          "sourceUrl": "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/34-18-19.htm",
+          "sourceName": "Rhode Island Legislature, Rhode Island General Laws, Title 34, Chapter 18, Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-28",
+          "slug": "rhode-island-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late-fee cap or grace period is stated in the Rhode Island Residential Landlord and Tenant Act; fees beyond the rent must be disclosed in the lease, or in writing if there is no written lease",
+          "detail": "None of the sections of the Rhode Island Residential Landlord and Tenant Act (R.I. Gen. Laws chapter 34-18) states a maximum late fee or a grace period before a late fee may be charged. Section 34-18-15(a) lets a landlord and tenant include in a rental agreement terms and conditions not prohibited by the chapter or other rule of law. If there are fees beyond the rent that apply to the rental of a unit, the lease shall disclose those fees in the same section as the rent disclosure and shall indicate that additional fees may apply (§ 34-18-15(a)(1)). If there is no written lease, the landlord shall provide the tenant, in writing, a list of all fees beyond the rent that apply to the rental of the unit, and any change in required fees must be disclosed in writing at least thirty (30) days before the change becomes effective (§ 34-18-15(a)(2)). Separately, a landlord shall not charge a convenience fee to a tenant's rental payment (§ 34-18-61(a)). Check the current code for later amendments.",
+          "quote": "If there are fees beyond the rent that apply to the rental of a unit, the lease shall disclose those fees in the same section as the rent disclosure and shall indicate that additional fees may apply.",
+          "citation": "R.I. Gen. Laws § 34-18-15(a), (a)(1)",
+          "sourceUrl": "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/34-18-15.htm",
+          "sourceName": "Rhode Island Legislature, Rhode Island General Laws, Title 34, Chapter 18, Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-28",
+          "slug": "rhode-island-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "At least 2 days' notice of intent to enter, and only at reasonable times, except in an emergency or unless it is impracticable to do so",
+          "detail": "Under R.I. Gen. Laws § 34-18-26(c), a landlord shall not abuse the right of access or use it to harass the tenant. Except in case of emergency or unless it is impracticable to do so, the landlord shall give the tenant at least two (2) days' notice of his or her intent to enter and may enter only at reasonable times. A landlord may enter without consent in case of emergency, or, during any absence of the tenant in excess of seven (7) days, if reasonably necessary for the protection of the property (§ 34-18-26(b)). A tenant shall not unreasonably withhold consent to entry to inspect, make necessary or agreed repairs, decorations, alterations, or improvements, supply necessary or agreed services, or exhibit the dwelling unit to prospective or actual purchasers, mortgagees, tenants, workers, or contractors (§ 34-18-26(a)). Check the current code for later amendments.",
+          "quote": "Except in case of emergency or unless it is impracticable to do so, the landlord shall give the tenant at least two (2) days’ notice of his or her intent to enter and may enter only at reasonable times.",
+          "citation": "R.I. Gen. Laws § 34-18-26(c)",
+          "sourceUrl": "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/34-18-26.htm",
+          "sourceName": "Rhode Island Legislature, Rhode Island General Laws, Title 34, Chapter 18, Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-28",
+          "slug": "rhode-island-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "At least 30 days' written notice before the date specified in the notice, by either the landlord or the tenant; a week-to-week tenancy requires at least 10 days' written notice",
+          "detail": "Under R.I. Gen. Laws § 34-18-37(b), the landlord or the tenant may terminate a month-to-month tenancy or any periodic tenancy for more than a month or less than a year by a written notice, in a form substantially similar to that provided in § 34-18-56(c), delivered to the other at least thirty (30) days before the date specified in the notice. A week-to-week tenancy may be terminated by written notice delivered at least ten (10) days before the termination date specified in the notice (§ 34-18-37(a)). A year-to-year tenancy may be terminated by written notice delivered at least three (3) months prior to the expiration of the occupation year (§ 34-18-37(c)). Check the current code for later amendments.",
+          "quote": "The landlord or the tenant may terminate a month-to-month tenancy or any periodic tenancy for more than a month or less than a year by a written notice, in a form substantially similar to that provided in § 34-18-56(c), delivered to the other at least thirty (30) days before the date specified in the notice.",
+          "citation": "R.I. Gen. Laws § 34-18-37(b)",
+          "sourceUrl": "https://webserver.rilegislature.gov/Statutes/TITLE34/34-18/34-18-37.htm",
+          "sourceName": "Rhode Island Legislature, Rhode Island General Laws, Title 34, Chapter 18, Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-28",
+          "slug": "rhode-island-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "SC",

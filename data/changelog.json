@@ -253,6 +253,15 @@
         "/states/rhode-island",
         "/states/delaware"
       ]
+    },
+    {
+      "date": "2026-12-29",
+      "type": "nightly",
+      "title": "Added South Dakota landlord rules (5 rules from the official South Dakota Codified Laws, Title 43, Chapter 32, South Dakota Legislature) and North Dakota landlord rules (5 rules from the official North Dakota Century Code, Title 47, Chapter 47-16, North Dakota Legislative Branch); New Mexico skipped because the official NMOneSource statutes site blocked automated access; RentDrop skipped because rentdrop.io presented a certificate that does not match the hostname",
+      "paths": [
+        "/states/south-dakota",
+        "/states/north-dakota"
+      ]
     }
   ]
 }

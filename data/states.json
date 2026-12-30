@@ -1870,16 +1870,71 @@
       "code": "ND",
       "name": "North Dakota",
       "slug": "north-dakota",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-29",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No more than one month's rent, except up to two months' rent from a person convicted of a felony or from a person who has had a judgment entered against them for violating a previous rental agreement; a pet security deposit may not exceed the greater of $2,500 or two months' rent",
+          "detail": "Under N.D.C.C. 47-16-07.1(1), a lessor may not demand or receive security, however denominated, in an amount or value in excess of one month's rent, except that a lessor may accept up to two months' rent as security from an individual convicted of a felony offense as an incentive to rent the property to the individual, and may demand up to two months' rent as security from an individual who has had a judgment entered against that individual for violating the terms of a previous rental agreement. Under subsection 2, a lessor may charge a pet security deposit for keeping an animal that is not a service animal or companion animal required by a tenant with a disability as a reasonable accommodation, and a pet security deposit may not exceed the greater of two thousand five hundred dollars or an amount equivalent to two months' rent. The lessor who requires money as a security deposit shall deposit it in a federally insured interest-bearing savings or checking account for the benefit of the tenant. Check the current code for later amendments.",
+          "quote": "A lessor may not demand or receive security, however denominated, in an amount or value in excess of one month's rent",
+          "citation": "N.D.C.C. § 47-16-07.1(1), (2)",
+          "sourceUrl": "https://ndlegis.gov/cencode/t47c16.pdf",
+          "sourceName": "North Dakota Legislative Branch, North Dakota Century Code, Title 47, Chapter 47-16, Leasing of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "north-dakota-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 30 days after termination of the lease and delivery of possession, with an itemization of any portion not paid to the tenant and a written notice of any amount still due or the refund due",
+          "detail": "Under N.D.C.C. 47-16-07.1(3), a lessor may apply security deposit money and accrued interest upon termination toward damages from deteriorations or injuries by the lessee's pet or through the negligence of the lessee or the lessee's guest, unpaid rent, and the costs of cleaning or other repairs which were the responsibility of the lessee and which are necessary to return the dwelling unit to its original state when the lessee took possession, reasonable wear and tear excepted. Application of any portion of a security deposit not paid to the lessee upon termination of the lease must be itemized by the lessor. Such itemization together with the amount due must be delivered or mailed to the lessee at the last address furnished lessor, along with a written notice within thirty days after termination of the lease and delivery of possession by the lessee. The notice must contain a statement of any amount still due the lessor or the refund due the lessee. A lessor is not required to pay interest on security deposits if the period of occupancy was less than nine months. A lessor is liable for treble damages for any security deposit money withheld without reasonable justification (subsection 4). Check the current code for later amendments.",
+          "quote": "Such itemization together with the amount due must be delivered or mailed to the lessee at the last address furnished lessor, along with a written notice within thirty days after termination of the lease and delivery of possession by the lessee.",
+          "citation": "N.D.C.C. § 47-16-07.1(3)",
+          "sourceUrl": "https://ndlegis.gov/cencode/t47c16.pdf",
+          "sourceName": "North Dakota Legislative Branch, North Dakota Century Code, Title 47, Chapter 47-16, Leasing of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "north-dakota-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late-fee cap or grace period is stated in N.D.C.C. chapter 47-16; separately, a landlord may not charge a tenant a fee to accept cash, a check, or a money order for rent or any other payment required under the lease",
+          "detail": "None of the sections of N.D.C.C. chapter 47-16, Leasing of Real Property, states a maximum late fee or a grace period before a late fee may be charged. Section 47-16-13.3 allows a court that finds a residential rental agreement or a provision of it unconscionable to refuse to enforce it, enforce the remainder, or limit the provision. Section 47-16-20.1 provides that a landlord may not charge a tenant a fee to accept cash, a check, or a money order for the payment of rent or any other payment required by the landlord under a lease for real property; that prohibition is about the form of payment, not a late-fee cap. This summary covers chapter 47-16 only; other law may apply. Check the current code for later amendments.",
+          "quote": "A landlord may not charge a tenant a fee to accept cash, a check, or a money order for the payment of rent or any other payment required by the landlord under a lease for real property.",
+          "citation": "N.D.C.C. ch. 47-16; § 47-16-20.1",
+          "sourceUrl": "https://ndlegis.gov/cencode/t47c16.pdf",
+          "sourceName": "North Dakota Legislative Branch, North Dakota Century Code, Title 47, Chapter 47-16, Leasing of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "north-dakota-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "Only during reasonable hours and in a reasonable manner for listed purposes; unless it is impractical, the landlord shall first notify the tenant and receive consent that is not unreasonably withheld and that identifies a time certain. No fixed number of hours is stated. Entry is allowed at any time in an emergency, or if the landlord reasonably believes the tenant has abandoned the premises or is in substantial violation of the lease",
+          "detail": "Under N.D.C.C. 47-16-07.3, a landlord may enter the dwelling unit at any time in case of emergency or if the landlord reasonably believes the tenant has abandoned the premises, or the landlord reasonably believes the tenant is in substantial violation of the provisions of the lease or rental agreement. Otherwise the landlord may enter only during reasonable hours, and in a reasonable manner, to inspect, make necessary or agreed repairs, decorations, alterations, or improvements, supply necessary or agreed services, or exhibit the dwelling to actual or potential purchasers, insurers, mortgagees, real estate agents, tenants, workmen, or contractors. Unless it is impractical to do so the landlord shall first notify and receive the consent of the tenant which shall not be unreasonably withheld, which consent shall identify a time certain. A landlord shall not abuse the right of access or use it to harass or intimidate the tenant. Consent is presumed from failure to object to access after notice of intent to enter at a time certain has been given. Notice may be given by personal service, by posting in a conspicuous place in or about the dwelling unit for a reasonable period of time, or by any other method which results in actual notice to the tenant. The section does not state a fixed number of hours of advance notice. Check the current code for later amendments.",
+          "quote": "Unless it is impractical to do so the landlord shall first notify and receive the consent of the tenant which shall not be unreasonably withheld, which consent shall identify a time certain.",
+          "citation": "N.D.C.C. § 47-16-07.3",
+          "sourceUrl": "https://ndlegis.gov/cencode/t47c16.pdf",
+          "sourceName": "North Dakota Legislative Branch, North Dakota Century Code, Title 47, Chapter 47-16, Leasing of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "north-dakota-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "In tenancies from month to month, either party may terminate by giving at least one calendar month's written notice at any time, unless the parties have otherwise agreed in writing to a longer notice period or a different notice time",
+          "detail": "Under N.D.C.C. 47-16-15(2), in tenancies from month to month, and unless the parties have otherwise agreed in writing to a longer notice period or a different notice time, either party may terminate the tenancy by giving at least one calendar month's written notice at any time. The rent is due and payable to and including the date of termination. If a landlord changes the terms of the lease pursuant to section 47-16-07, the tenant may terminate the lease at the end of the month by giving at least twenty-five days' notice (47-16-15(3)). If a lease converts to a month-to-month tenancy under section 47-16-06 or 47-16-06.1, either party may terminate the lease on the last day of a month with at least one calendar month's notice (47-16-15(5)). Check the current code for later amendments.",
+          "quote": "the tenancy by giving at least one calendar month's written notice at any time. The rent is due and payable to and including the date of termination.",
+          "citation": "N.D.C.C. § 47-16-15(2)",
+          "sourceUrl": "https://ndlegis.gov/cencode/t47c16.pdf#nameddest=47-16-15",
+          "sourceName": "North Dakota Legislative Branch, North Dakota Century Code, Title 47, Chapter 47-16, Leasing of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "north-dakota-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "OH",
@@ -2221,16 +2276,71 @@
       "code": "SD",
       "name": "South Dakota",
       "slug": "south-dakota",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-29",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No more than one month's rent, except a larger deposit may be agreed upon where special conditions pose a danger to maintenance of the premises",
+          "detail": "Under SDCL 43-32-6.1, any deposit of money, the function of which is to secure the performance of a residential rental agreement or any part of such an agreement, shall be deemed to be a security deposit. A lessor of residential premises may not demand or receive a security deposit, however denominated, in an amount or value in excess of one month's rent except that a larger deposit may be agreed upon between the lessor and the lessee where special conditions pose a danger to maintenance of the premises. Check the current code for later amendments.",
+          "quote": "A lessor of residential premises may not demand or receive a security deposit, however denominated, in an amount or value in excess of one month's rent except that a larger deposit may be agreed upon between the lessor and the lessee where special conditions pose a danger to maintenance of the premises.",
+          "citation": "SDCL 43-32-6.1",
+          "sourceUrl": "https://sdlegislature.gov/Statutes/43-32-6.1",
+          "sourceName": "South Dakota Legislature, Codified Laws, Title 43, Chapter 32, Lease of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "south-dakota-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 21 days after termination of the tenancy and receipt of the tenant's mailing address or delivery instructions, by returning the deposit or furnishing a written statement of the specific reason for withholding it; an itemized accounting of any deposit withheld is due within 45 days after termination if the tenant requests it",
+          "detail": "Under SDCL 43-32-24, every lessor of residential premises shall, within twenty-one days after the termination of the tenancy and receipt of the tenant's mailing address or delivery instructions, return the security deposit described in section 43-32-6.1 to the tenant or furnish to the tenant a written statement showing the specific reason for withholding the deposit, or any portion of the deposit. The lessor may withhold only amounts reasonably necessary to remedy tenant defaults in the payment of rent and other funds due to the landlord pursuant to an agreement, and to restore the premises to their condition at the commencement of the tenancy, ordinary wear and tear excepted. Within forty-five days after termination of the tenancy, upon request of the lessee, the lessor must provide the lessee with an itemized accounting of any deposit withheld. A lessor who fails to comply forfeits all rights to withhold any portion of the deposit. Bad faith retention, or bad faith failure to provide the written statement or itemized accounting, subjects the lessor to punitive damages not to exceed two hundred dollars. The official section text lists SL 2026, ch 179, section 1 among its source notes. Check the current code for later amendments.",
+          "quote": "Every lessor of residential premises shall, within twenty-one days after the termination of the tenancy and receipt of the tenant's mailing address or delivery instructions, return the security deposit described in § 43-32-6.1 to the tenant or furnish to the tenant a written statement showing the specific reason for withholding the deposit, or any portion of the deposit.",
+          "citation": "SDCL 43-32-24",
+          "sourceUrl": "https://sdlegislature.gov/Statutes/43-32-24",
+          "sourceName": "South Dakota Legislature, Codified Laws, Title 43, Chapter 32, Lease of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "south-dakota-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late-fee cap or grace period is stated in SDCL chapter 43-32",
+          "detail": "None of the sections of SDCL chapter 43-32, Lease of Real Property, states a maximum late fee or a grace period before a late fee may be charged. Section 43-32-24 allows a lessor to withhold from the security deposit amounts reasonably necessary to remedy tenant defaults in the payment of rent and other funds due to the landlord pursuant to an agreement, but it does not set a late-fee amount or grace period. This summary covers chapter 43-32 only; other law may apply. Check the current code for later amendments.",
+          "quote": "The lessor may withhold from the deposit only the amounts reasonably necessary to: (1) Remedy tenant defaults in the payment of: (a) Rent; and (b) Other funds due to the landlord pursuant to an agreement;",
+          "citation": "SDCL ch. 43-32; 43-32-24",
+          "sourceUrl": "https://sdlegislature.gov/Statutes/43-32",
+          "sourceName": "South Dakota Legislature, Codified Laws, Title 43, Chapter 32, Lease of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "south-dakota-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "Reasonable notice of intent to enter, and entry only at reasonable times, except in an emergency or if it is impracticable to do so; 24 hours' written notice is presumed reasonable unless the lease agrees on alternate methods or times",
+          "detail": "Under SDCL 43-32-32, except in case of an emergency or if it is impracticable to do so, a landlord or landlord's agent shall give the tenant reasonable notice of the landlord's intent to enter and enter only at reasonable times. Twenty-four hours written notice is presumed to be a reasonable notice unless alternate methods of notification or times for entry are mutually agreed upon between the landlord and tenant in the lease. The notice shall specify date or dates of entry, a period of time during normal business hours for entry, and the purpose of intended entry. The notice shall also specify a means for which the tenant may request to reschedule the entry. Check the current code for later amendments.",
+          "quote": "Except in case of an emergency or if it is impracticable to do so, a landlord or landlord's agent shall give the tenant reasonable notice of the landlord's intent to enter and enter only at reasonable times.",
+          "citation": "SDCL 43-32-32",
+          "sourceUrl": "https://sdlegislature.gov/Statutes/43-32-32",
+          "sourceName": "South Dakota Legislature, Codified Laws, Title 43, Chapter 32, Lease of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "south-dakota-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "For a hiring of real property for a term not specified by the parties, either party must give notice of an intention to terminate at least as long before expiration as the term of the hiring itself, not exceeding one month",
+          "detail": "Under SDCL 43-32-15, a hiring of real property for a term not specified by the parties is deemed to be renewed as stated in section 43-32-14 at the end of the term implied by law unless one of the parties gives notice to the other of his intention to terminate the same at least as long before the expiration thereof as the term of the hiring itself, not exceeding one month. Section 43-32-4 provides that a hiring of lodgings for an unspecified term is presumed to have been made for such length of time as the parties adopt for the estimation of the rent, and that in the absence of any agreement respecting the length of time of the rent, the hiring is presumed to be monthly. Separately, section 43-32-13 addresses month-to-month leases when the landlord gives written notice modifying the terms: the tenant may terminate effective the first day of the next month by providing notice of termination within fifteen days of receipt of the notice of modification. Check the current code for later amendments.",
+          "quote": "A hiring of real property for a term not specified by the parties is deemed to be renewed as stated in § 43-32-14 at the end of the term implied by law unless one of the parties gives notice to the other of his intention to terminate the same at least as long before the expiration thereof as the term of the hiring itself, not exceeding one month.",
+          "citation": "SDCL 43-32-15; 43-32-4",
+          "sourceUrl": "https://sdlegislature.gov/Statutes/43-32-15",
+          "sourceName": "South Dakota Legislature, Codified Laws, Title 43, Chapter 32, Lease of Real Property",
+          "checkedAt": "2026-12-29",
+          "slug": "south-dakota-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "TN",

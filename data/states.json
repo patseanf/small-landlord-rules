@@ -81,16 +81,71 @@
       "code": "AK",
       "name": "Alaska",
       "slug": "alaska",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "Prepaid rent plus a security deposit may not exceed two months' periodic rent, except this limit does not apply where the rent exceeds $2,000 a month; a landlord may also demand an additional pet security deposit, from a tenant who has a pet that is not a service animal, of no more than one month's periodic rent",
+          "detail": "Under AS 34.03.070(a), except as provided in subsection (h), a landlord may not demand or receive prepaid rent or a security deposit, however denominated, in an amount or value in excess of two months' periodic rent. This section does not apply to rental units where the rent exceeds $2,000 a month. Under subsection (h), notwithstanding that limitation, a landlord may demand or receive an additional security deposit from a tenant who has a pet on the premises that is not a service animal. The additional pet security deposit may not exceed the periodic rent for one month, must be accounted for separately, and may be applied only to damages directly related to the pet. Check the current code for later amendments.",
+          "quote": "a landlord may not demand or receive prepaid rent or a security deposit, however denominated, in an amount or value in excess of two months' periodic rent.",
+          "citation": "AS 34.03.070(a), (h)",
+          "sourceUrl": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=34.03.010&secEnd=34.03.380",
+          "sourceName": "Alaska State Legislature, Alaska Statutes 2025, Title 34, Chapter 03, Uniform Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-30",
+          "slug": "alaska-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "If the landlord or tenant gave notice complying with AS 34.03.290, the written itemization and refund are due within 14 days after the tenancy is terminated and possession is delivered, or within 30 days if costs are deducted for damages; if the tenant did not give that notice, the deadline is 30 days after the tenancy is terminated, possession is delivered, or the landlord becomes aware the dwelling is abandoned",
+          "detail": "Under AS 34.03.070(b), upon termination of the tenancy, property or money held as prepaid rent or as a security deposit may be applied to accrued rent and damages from the tenant's noncompliance with AS 34.03.120. The accrued rent and damages must be itemized in a written notice mailed to the tenant's last known address within the time limit in subsection (g), together with the amount due the tenant. Under subsection (g), if the landlord or tenant gives notice that complies with AS 34.03.290, the landlord shall mail the written notice and refund within 14 days after the tenancy is terminated and possession is delivered by the tenant, except the landlord shall have 30 days after the tenancy is terminated to mail the refund if costs are deducted for damages because of the tenant's noncompliance with AS 34.03.120. If the tenant does not give notice that complies with AS 34.03.290, the landlord shall mail the written notice and refund within 30 days after the tenancy is terminated, possession is delivered by the tenant, or the landlord becomes aware that the dwelling unit is abandoned. If the landlord wilfully fails to comply with subsection (b), the tenant may recover an amount not to exceed twice the actual amount withheld (subsection (d)). Check the current code for later amendments.",
+          "quote": "the landlord shall mail the written notice and refund required by (b) of this section within 14 days after the tenancy is terminated and possession is delivered by the tenant",
+          "citation": "AS 34.03.070(b), (g)",
+          "sourceUrl": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=34.03.010&secEnd=34.03.380",
+          "sourceName": "Alaska State Legislature, Alaska Statutes 2025, Title 34, Chapter 03, Uniform Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-30",
+          "slug": "alaska-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late-fee cap or grace period is stated in AS chapter 34.03. If rent is unpaid when due and the tenant fails to pay in full within seven days after written notice of nonpayment and of the intention to terminate, the tenancy terminates unless the landlord agrees to let the tenant remain",
+          "detail": "None of the sections of AS chapter 34.03, the Uniform Residential Landlord and Tenant Act, states a maximum late fee or a grace period before a late fee may be charged. Separately, AS 34.03.220(b) provides that if rent is unpaid when due and the tenant fails to pay rent in full within seven days after written notice by the landlord of nonpayment and the intention to terminate the rental agreement if the rent is not paid within that period of time, the tenancy terminates unless the landlord agrees to allow the tenant to remain in occupancy That seven-day period is a notice period before termination for nonpayment, not a stated late-fee grace period. This summary covers chapter 34.03 only; other law may apply. Check the current code for later amendments.",
+          "quote": "If rent is unpaid when due and the tenant fails to pay rent in full within seven days after written notice by the landlord of nonpayment and the intention to terminate the rental agreement if the rent is not paid within that period of time, the tenancy terminates unless the landlord agrees to allow the tenant to remain in occupancy",
+          "citation": "AS ch. 34.03; AS 34.03.220(b)",
+          "sourceUrl": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=34.03.010&secEnd=34.03.380",
+          "sourceName": "Alaska State Legislature, Alaska Statutes 2025, Title 34, Chapter 03, Uniform Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-30",
+          "slug": "alaska-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "Except in an emergency or if it is impracticable, the landlord shall give the tenant at least 24 hours' notice of intention to enter and may enter only at reasonable times and with the tenant's consent; the landlord may enter without consent in an emergency",
+          "detail": "Under AS 34.03.140(a), the tenant may not unreasonably withhold consent to the landlord to enter the dwelling unit to inspect the premises, make necessary or agreed repairs, decorations, alterations, or improvements, supply necessary or agreed services, remove personal property belonging to the landlord that is not covered by a written rental agreement, or exhibit the dwelling unit to prospective or actual purchasers, mortgagees, tenants, workers, or contractors. Under subsection (b), the landlord may enter without the consent of the tenant in the case of emergency. Under subsection (c), a landlord may not abuse the right of access or use it to harass the tenant. Except in case of emergency or if it is impracticable to do so, the landlord shall give the tenant at least 24 hours notice of intention to enter and may enter only at reasonable times and with the tenant's consent. Check the current code for later amendments.",
+          "quote": "Except in case of emergency or if it is impracticable to do so, the landlord shall give the tenant at least 24 hours notice of intention to enter and may enter only at reasonable times and with the tenant's consent.",
+          "citation": "AS 34.03.140",
+          "sourceUrl": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=34.03.010&secEnd=34.03.380",
+          "sourceName": "Alaska State Legislature, Alaska Statutes 2025, Title 34, Chapter 03, Uniform Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-30",
+          "slug": "alaska-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "Either the landlord or the tenant may terminate a month-to-month tenancy by written notice given to the other at least 30 days before the rental due date specified in the notice; a week-to-week tenancy may be terminated by written notice at least 14 days before the termination date, while rent is current",
+          "detail": "Under AS 34.03.290(b), the landlord or the tenant may terminate a month to month tenancy by a written notice given to the other at least 30 days before the rental due date specified in the notice. Under subsection (a), while rent is current, the landlord or the tenant may terminate a week to week tenancy by a written notice given to the other at least 14 days before the termination date specified in the notice. Check the current code for later amendments.",
+          "quote": "The landlord or the tenant may terminate a month to month tenancy by a written notice given to the other at least 30 days before the rental due date specified in the notice.",
+          "citation": "AS 34.03.290(a), (b)",
+          "sourceUrl": "https://www.akleg.gov/basis/statutes.asp?media=print&secStart=34.03.010&secEnd=34.03.380",
+          "sourceName": "Alaska State Legislature, Alaska Statutes 2025, Title 34, Chapter 03, Uniform Residential Landlord and Tenant Act",
+          "checkedAt": "2026-12-30",
+          "slug": "alaska-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "AZ",
@@ -453,16 +508,71 @@
       "code": "DC",
       "name": "District of Columbia",
       "slug": "district-of-columbia",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-30",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "A security deposit or other payment required as security for the tenant's obligations may not exceed the first full month's rent charged that tenant, and may be charged only once; this limit does not apply to Federal or District agency dwelling units or to units whose rents are federally subsidized",
+          "detail": "Under 14 DCMR 308.2, on or after February 20, 1976, any security deposit or other payment required by an owner as security for performance of the tenant's obligations in a lease or rental of a dwelling unit shall not exceed an amount equivalent to the first full month's rent charged that tenant for the dwelling unit, and shall be charged only once by the owner to the tenant. Under 308.3, those monies shall be deposited in an interest bearing escrow account held in trust in a financial institution in the District of Columbia. Under 308.8, the section does not apply to Federal or District of Columbia agencies' dwelling units leased in the District or to units for which rents are Federally subsidized. Check the current regulations for later amendments.",
+          "quote": "any security deposit or other payment required by an owner as security for performance of the tenant’s obligations in a lease or rental of a dwelling unit shall not exceed an amount equivalent to the first full month’s rent charged that tenant for the dwelling unit, and shall be charged only once by the owner to the tenant.",
+          "citation": "14 DCMR § 308.2, § 308.8",
+          "sourceUrl": "https://dcregs.dc.gov/Common/DCMR/RuleList.aspx?ChapterNum=14-3",
+          "sourceName": "Office of Documents and Administrative Issuances, District of Columbia Municipal Regulations, Title 14, Chapter 3, Landlord and Tenant",
+          "checkedAt": "2026-12-30",
+          "slug": "district-of-columbia-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 45 days after termination of the tenancy, the owner must either tender the security deposit and any interest due, or notify the tenant in writing of an intention to withhold it; if the owner gives that withholding notice, the owner must within 30 days after the notification refund the balance, including unused interest, and give an itemized statement",
+          "detail": "Under 14 DCMR 309.1, within forty-five (45) days after the termination of the tenancy, the owner shall either tender payment to the tenant, without demand, of any security deposit and any similar payment paid as a condition of tenancy, plus any interest due, or notify the tenant in writing, delivered personally or by certified mail at the tenant's last known address, of the owner's intention to withhold and apply the monies toward expenses properly incurred under the security deposit agreement. Under 309.2, the owner, within 30 days after that notification, shall tender a refund of the balance of the deposit or payment, including interest not used to defray such expenses, and at the same time give the tenant an itemized statement of the repairs and other uses to which the monies were applied and the cost of each repair or other use. Under 14 DCMR 310.4, if the owner inspects the dwelling to determine the amount to be returned, notice of the inspection must be delivered to the tenant, or at the dwelling unit, at least ten (10) days before the inspection. Check the current regulations for later amendments.",
+          "quote": "Within forty-five (45) days after the termination of the tenancy, the owner shall do one of the following:",
+          "citation": "14 DCMR § 309.1, § 309.2",
+          "sourceUrl": "https://dcregs.dc.gov/Common/DCMR/RuleList.aspx?ChapterNum=14-3",
+          "sourceName": "Office of Documents and Administrative Issuances, District of Columbia Municipal Regulations, Title 14, Chapter 3, Landlord and Tenant",
+          "checkedAt": "2026-12-30",
+          "slug": "district-of-columbia-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "A late fee may be no more than 5% of the full amount of rent due, and only if the written lease states the maximum late fee and the tenant has not paid the full rent within 5 days after the due date, or any longer grace period in the lease",
+          "detail": "Under D.C. Official Code § 42-3505.31(a), pursuant to subsection (b), a housing provider may charge a late fee of no more than 5% of the full amount of rent due by a tenant. Under subsection (b), a housing provider may only charge a late fee if the written lease informs the tenant of the maximum amount of the late fee that may be charged, and if the tenant has not paid the full amount of rent within 5 days, or any longer grace period that may be provided in the lease, after the day the rent payment is due. Under subsection (c), a housing provider shall not charge interest on a late fee, deduct a late fee from a subsequent rent payment, impose a late fee more than one time on each late payment, evict a tenant on the basis of nonpayment of a late fee, or impose a late fee on the portion of rent a rent subsidy provider is responsible for paying. Check the current code for later amendments.",
+          "quote": "a housing provider may charge a late fee of no more than 5% of the full amount of rent due by a tenant.",
+          "citation": "D.C. Official Code § 42-3505.31",
+          "sourceUrl": "https://code.dccouncil.gov/us/dc/council/code/sections/42-3505.31",
+          "sourceName": "Council of the District of Columbia, Code of the District of Columbia, Title 42, Chapter 35, Rental Housing Generally",
+          "checkedAt": "2026-12-30",
+          "slug": "district-of-columbia-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "Except in an emergency, a housing provider may enter during a tenancy only for a reasonable purpose, at a reasonable time, and after reasonable notice: written notice at least 48 hours before entry, or a shorter period agreed to by the tenant in writing. A reasonable time is between 9 a.m. and 5 p.m., and not on a Sunday or federal holiday, unless the tenant agrees to another time",
+          "detail": "Under D.C. Official Code § 42-3505.51(a), reasonable notice means written notice provided to the tenant at least 48 hours before the time the housing provider wishes to enter the unit or a shorter period of time as agreed to by the tenant in writing. Written notice may include electronic communication, including email and mobile text messaging, but if the tenant fails to furnish a written acknowledgement, the housing provider will provide a paper notice. Reasonable time means a time between the hours of 9 a.m. and 5 p.m., and not on a Sunday or federal holiday, or at another time agreed upon by the tenant. Under subsection (b), except in the event of an emergency for the protection or preservation of the premises, or for the protection and safety of the tenants or other persons, a housing provider may enter a rental unit during a tenancy only for a reasonable purpose, at a reasonable time, and after having provided the tenant with reasonable notice. Check the current code for later amendments.",
+          "quote": "a housing provider may enter a rental unit during a tenancy only for a reasonable purpose, at a reasonable time, and after having provided the tenant with reasonable notice.",
+          "citation": "D.C. Official Code § 42-3505.51",
+          "sourceUrl": "https://code.dccouncil.gov/us/dc/council/code/sections/42-3505.51",
+          "sourceName": "Council of the District of Columbia, Code of the District of Columbia, Title 42, Chapter 35, Rental Housing Generally",
+          "checkedAt": "2026-12-30",
+          "slug": "district-of-columbia-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "A month-to-month residential tenancy may be terminated by a 30-day written notice only from the tenant to the housing provider; the notice expires on the first day of the first month at least 30 days after the notice. A housing provider generally may not evict a tenant who continues to pay the rent to which the housing provider is entitled, even after the lease expires, and nonpayment of a late fee is not a basis for eviction",
+          "detail": "Under D.C. Official Code § 42-3505.54(a), a residential tenancy from month-to-month may be terminated by a 30-day notice in writing only from the tenant to the housing provider of the tenant's intention to quit. The notice shall expire on the first day of the first month at least 30 days after the date of the notice. Under § 42-3505.01(a)(1), except as provided in that section, no tenant shall be evicted from a rental unit, notwithstanding the expiration of the tenant's lease or rental agreement, so long as the tenant continues to pay the rent to which the housing provider is entitled for the rental unit; provided, that the nonpayment of a late fee shall not be the basis for an eviction. No tenant shall be evicted for any reason unless the tenant has been served with a written notice which meets the requirements of that section. This is not a general landlord right to end a month-to-month tenancy on 30 days' notice. Check the current code for later amendments.",
+          "quote": "A residential tenancy from month-to-month may be terminated by a 30-day notice in writing only from the tenant to the housing provider of the tenant's intention to quit.",
+          "citation": "D.C. Official Code § 42-3505.54(a); § 42-3505.01(a)(1)",
+          "sourceUrl": "https://code.dccouncil.gov/us/dc/council/code/sections/42-3505.54",
+          "sourceName": "Council of the District of Columbia, Code of the District of Columbia, Title 42, Chapter 35, Rental Housing Generally",
+          "checkedAt": "2026-12-30",
+          "slug": "district-of-columbia-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "FL",

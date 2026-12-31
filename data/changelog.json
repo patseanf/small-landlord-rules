@@ -262,6 +262,15 @@
         "/states/south-dakota",
         "/states/north-dakota"
       ]
+    },
+    {
+      "date": "2026-12-30",
+      "type": "nightly",
+      "title": "Added Alaska landlord rules (5 rules from the official Alaska Statutes 2025, Title 34, Chapter 03, Alaska State Legislature) and District of Columbia landlord rules (5 rules from the official District of Columbia Municipal Regulations, Title 14, Chapter 3, and the Code of the District of Columbia, Title 42, Chapter 35); New Mexico skipped because the official NMOneSource statutes site blocked automated access; RentDrop skipped because rentdrop.io presented a certificate that does not match the hostname",
+      "paths": [
+        "/states/alaska",
+        "/states/district-of-columbia"
+      ]
     }
   ]
 }

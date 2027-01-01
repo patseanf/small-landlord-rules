@@ -2613,16 +2613,71 @@
       "code": "VT",
       "name": "Vermont",
       "slug": "vermont",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-31",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No maximum security deposit amount is stated in 9 V.S.A. chapter 137; a security deposit is any advance, deposit, or prepaid rent, however named, that is refundable to the tenant at the termination or expiration of the tenancy",
+          "detail": "Section 4461 defines a security deposit and lists what a landlord may retain from it, but it does not set a maximum amount. A town or municipality may adopt an ordinance governing security deposits that is supplemental to and not inconsistent with the minimum protections of section 4461, and that ordinance may authorize payment of interest. Check the current statutes and any local ordinance for later changes.",
+          "quote": "A security deposit is any advance, deposit, or prepaid rent, however named, which is refundable to the tenant at the termination or expiration of the tenancy.",
+          "citation": "9 V.S.A. § 4461(a), (g)",
+          "sourceUrl": "https://legislature.vermont.gov/statutes/section/09/137/04461",
+          "sourceName": "Vermont General Assembly, Vermont Statutes Online, Title 9, Chapter 137, Residential Rental Agreements, § 4461",
+          "checkedAt": "2026-12-31",
+          "slug": "vermont-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "Within 14 days from the date the landlord discovers that the tenant vacated or abandoned the dwelling unit, or from the date the tenant vacated if the landlord received notice from the tenant of that date; within 60 days for seasonal occupancy of a dwelling unit not intended as a primary residence",
+          "detail": "Under 9 V.S.A. § 4461(c), a landlord shall return the security deposit along with a written statement itemizing any deductions within 14 days from the date on which the landlord discovers that the tenant vacated or abandoned the dwelling unit or the date the tenant vacated the dwelling unit, provided the landlord received notice from the tenant of that date. In the case of the seasonal occupancy and rental of a dwelling unit not intended as a primary residence, the security deposit and written statement shall be returned within 60 days. The landlord complies by hand-delivering or mailing the statement and any payment to the last known address of the tenant. If a landlord fails to return the security deposit with a statement within 14 days, the landlord forfeits the right to withhold any portion of the security deposit; if the failure is willful, the landlord shall be liable for double the amount wrongfully withheld, plus reasonable attorney’s fees and costs. Check the current code for later amendments.",
+          "quote": "A landlord shall return the security deposit along with a written statement itemizing any deductions to a tenant within 14 days from the date on which the landlord discovers that the tenant vacated or abandoned the dwelling unit or the date the tenant vacated the dwelling unit, provided the landlord received notice from the tenant of that date.",
+          "citation": "9 V.S.A. § 4461(c)-(e)",
+          "sourceUrl": "https://legislature.vermont.gov/statutes/section/09/137/04461",
+          "sourceName": "Vermont General Assembly, Vermont Statutes Online, Title 9, Chapter 137, Residential Rental Agreements, § 4461",
+          "checkedAt": "2026-12-31",
+          "slug": "vermont-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late-fee cap or late-fee grace period is stated in 9 V.S.A. chapter 137",
+          "detail": "The sections of 9 V.S.A. chapter 137, Residential Rental Agreements, do not state a maximum late fee or a grace period before a late fee may be charged. Section 4455 says rent is payable without demand or notice at the time and place agreed upon by the parties. Separately, a landlord may terminate a tenancy for nonpayment of rent by providing actual notice of the termination date, which shall be at least 14 days after the date of the actual notice, and the rental agreement shall not terminate if the tenant pays or tenders rent due through the end of the rental period in which payment is made or tendered (9 V.S.A. § 4467(a)). That 14-day period is a termination-notice period, not a stated late-fee grace period. Check the current code for later amendments.",
+          "quote": "Rent is payable without demand or notice at the time and place agreed upon by the parties.",
+          "citation": "9 V.S.A. ch. 137; § 4455(a); § 4467(a)",
+          "sourceUrl": "https://legislature.vermont.gov/statutes/section/09/137/04455",
+          "sourceName": "Vermont General Assembly, Vermont Statutes Online, Title 9, Chapter 137, Residential Rental Agreements, § 4455",
+          "checkedAt": "2026-12-31",
+          "slug": "vermont-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "The landlord may enter with the tenant’s consent, which shall not be unreasonably withheld; otherwise, for listed purposes, between 9:00 A.M. and 9:00 P.M. on no less than 48 hours’ notice, and without consent or notice only when the landlord reasonably believes there is imminent danger to any person or to property",
+          "detail": "Under 9 V.S.A. § 4460(a), a landlord may enter the dwelling unit with the tenant’s consent, which shall not be unreasonably withheld. Under subsection (b), a landlord may also enter for listed purposes between the hours of 9:00 A.M. and 9:00 P.M. on no less than 48 hours’ notice: when necessary to inspect the premises; to make necessary or agreed repairs, alterations, or improvements; to supply agreed services; or to exhibit the dwelling unit to prospective or actual purchasers, mortgagees, tenants, workers, or contractors. Under subsection (c), a landlord may only enter without consent or notice when the landlord has a reasonable belief that there is imminent danger to any person or to property. Check the current code for later amendments.",
+          "quote": "A landlord may also enter the dwelling unit for the following purposes between the hours of 9:00 A.M. and 9:00 P.M. on no less than 48 hours’ notice:",
+          "citation": "9 V.S.A. § 4460(a)-(c)",
+          "sourceUrl": "https://legislature.vermont.gov/statutes/section/09/137/04460",
+          "sourceName": "Vermont General Assembly, Vermont Statutes Online, Title 9, Chapter 137, Residential Rental Agreements, § 4460",
+          "checkedAt": "2026-12-31",
+          "slug": "vermont-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "If there is no written rental agreement and rent is payable monthly, the landlord may terminate for no cause by actual notice at least 60 days after the notice if the tenant has resided there continuously for two years or less, or at least 90 days if more than two years; if there is a written rental agreement, the landlord’s no-cause notice is at least 30 days before the end or expiration of the stated term if the tenancy has continued for two years or less, or at least 60 days if more than two years. Unless inconsistent with a written rental agreement or otherwise provided by law, a tenant may terminate by actual notice at least one rental payment period before the termination date",
+          "detail": "Under 9 V.S.A. § 4467(c), in the absence of a written rental agreement, the landlord may terminate a tenancy for no cause, if rent is payable on a monthly basis, by actual notice of the termination date that is at least 60 days after the actual notice for tenants who have resided continuously in the same premises for two years or less, and at least 90 days after the actual notice for tenants who have resided continuously for more than two years. If rent is payable weekly, that notice shall be at least 21 days after the actual notice. Under subsection (e), if there is a written rental agreement, the notice to terminate for no cause shall be at least 30 days before the end or expiration of the stated term if the tenancy has continued for two years or less, and at least 60 days before the end or expiration if the tenancy has continued for more than two years; a written week-to-week agreement requires at least seven days. In all cases the termination date shall be specifically stated in the notice. Under 9 V.S.A. § 4456(d), unless inconsistent with a written rental agreement or otherwise provided by law, a tenant may terminate a tenancy by actual notice given to the landlord at least one rental payment period prior to the termination date specified in the notice. “Actual notice” means receipt of written notice hand-delivered or mailed to the last known address (9 V.S.A. § 4451(1)). Check the current code for later amendments.",
+          "quote": "In the absence of a written rental agreement, the landlord may terminate a tenancy for no cause as follows:",
+          "citation": "9 V.S.A. § 4467(c), (e), (f); § 4456(d); § 4451(1)",
+          "sourceUrl": "https://legislature.vermont.gov/statutes/section/09/137/04467",
+          "sourceName": "Vermont General Assembly, Vermont Statutes Online, Title 9, Chapter 137, Residential Rental Agreements, § 4467",
+          "checkedAt": "2026-12-31",
+          "slug": "vermont-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     },
     {
       "code": "VA",
@@ -2888,16 +2943,71 @@
       "code": "WY",
       "name": "Wyoming",
       "slug": "wyoming",
-      "status": "queued",
-      "checkedAt": null,
-      "rules": [],
-      "pendingTopics": [
-        "deposit-cap",
-        "deposit-return",
-        "late-fee",
-        "entry-notice",
-        "termination-notice"
-      ]
+      "status": "verified",
+      "checkedAt": "2026-12-31",
+      "rules": [
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No maximum security deposit amount is stated in W.S. 1-21-1201 through 1-21-1211; any rental agreement shall state whether any portion of a deposit is nonrefundable, and written notice of that fact shall also be given when the deposit is taken",
+          "detail": "W.S. 1-21-1207 and 1-21-1208 address deposits but do not set a maximum amount. Under 1-21-1207, any rental agreement shall state whether any portion of a deposit is nonrefundable and written notice of this fact shall also be provided to the renter at the time the deposit is taken by the owner or his designated agent. A search of the official Wyoming Statutes title PDFs published by the Wyoming Legislature did not find a residential security-deposit cap. Check the current statutes for later amendments.",
+          "quote": "Any rental agreement shall state whether any portion of a deposit is nonrefundable and written notice of this fact shall also be provided to the renter at the time the deposit is taken by the owner or his designated agent.",
+          "citation": "W.S. 1-21-1207",
+          "sourceUrl": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "sourceName": "Wyoming Legislature, Wyoming Statutes, Title 1, Code of Civil Procedure, Chapter 21, Article 12, Residential Rental Property",
+          "checkedAt": "2026-12-31",
+          "slug": "wyoming-deposit-cap"
+        },
+        {
+          "topic": "deposit-return",
+          "title": "Security deposit return deadline",
+          "answer": "The balance and a written itemization are due within 30 days after termination of the rental agreement or within 15 days after receipt of the renter’s new mailing address, whichever is later; if there is damage to the unit, that period is extended by 30 days",
+          "detail": "Under W.S. 1-21-1208(a), upon termination of the rental agreement, property or money held as a deposit may be applied to accrued rent, damages beyond reasonable wear and tear, the cost to clean the unit to the condition at the beginning of the rental agreement, and other costs provided by any contract. The balance of any deposit and prepaid rent and a written itemization of any deductions, together with reasons, shall be delivered or mailed without interest to the renter within thirty (30) days after termination of the rental agreement or within fifteen (15) days after receipt of the renter’s new mailing address, whichever is later. If there is damage to the residential rental unit, this period shall be extended by thirty (30) days. The renter shall within thirty (30) days of termination notify the owner or designated agent of the location where payment and notice may be made or mailed. A separately identified utilities deposit has its own refund timing in subsection (b). If the owner unreasonably fails to comply, the renter may recover the full deposit and court costs. Check the current code for later amendments.",
+          "quote": "The balance of any deposit and prepaid rent and a written itemization of any deductions from the deposit together with reasons therefor, shall be delivered or mailed without interest to the renter within thirty (30) days after termination of the rental agreement or within fifteen (15) days after receipt of the renter's new mailing address, whichever is later.",
+          "citation": "W.S. 1-21-1208(a)",
+          "sourceUrl": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "sourceName": "Wyoming Legislature, Wyoming Statutes, Title 1, Code of Civil Procedure, Chapter 21, Article 12, Residential Rental Property",
+          "checkedAt": "2026-12-31",
+          "slug": "wyoming-deposit-return"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No late-fee cap or late-fee grace period for residential rent is stated in W.S. 1-21-1201 through 1-21-1211; separately, forcible entry and detainer proceedings may be had against tenants after a failure to pay rent for three days after it is due",
+          "detail": "Article 12 of Title 1, Chapter 21, Residential Rental Property, does not state a maximum late fee or a grace period before a late fee may be charged. A search of the official Wyoming Statutes title PDFs did not find a residential late-fee cap. Separately, W.S. 1-21-1002(a)(i) allows forcible entry and detainer proceedings against tenants holding over their terms or after a failure to pay rent for three (3) days after it is due. That three-day period is about when an eviction proceeding may be brought, not a stated late-fee grace period. Check the current code for later amendments.",
+          "quote": "Against tenants holding over their terms or after a failure to pay rent for three (3) days after it is due;",
+          "citation": "W.S. 1-21-1201 through 1-21-1211; 1-21-1002(a)(i)",
+          "sourceUrl": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "sourceName": "Wyoming Legislature, Wyoming Statutes, Title 1, Code of Civil Procedure, Chapter 21",
+          "checkedAt": "2026-12-31",
+          "slug": "wyoming-late-fee"
+        },
+        {
+          "topic": "entry-notice",
+          "title": "Landlord entry notice",
+          "answer": "No advance notice period for owner entry is stated in W.S. 1-21-1201 through 1-21-1211; a renter shall not unreasonably deny access to, refuse entry to, or withhold consent to enter for repairs, inspection, or showing the unit for rent or sale",
+          "detail": "Under W.S. 1-21-1205(a)(iii), no renter shall unreasonably deny access to, refuse entry to or withhold consent to enter the residential rental unit to the owner, agent or manager for the purpose of making repairs to or inspecting the unit, and showing the unit for rent or sale. The article does not state a number of hours or days of advance notice before entry. Check the current code for later amendments.",
+          "quote": "Unreasonably deny access to, refuse entry to or withhold consent to enter the residential rental unit to the owner, agent or manager for the purpose of making repairs to or inspecting the unit, and showing the unit for rent or sale.",
+          "citation": "W.S. 1-21-1205(a)(iii)",
+          "sourceUrl": "https://wyoleg.gov/statutes/compress/title01.pdf",
+          "sourceName": "Wyoming Legislature, Wyoming Statutes, Title 1, Code of Civil Procedure, Chapter 21, Article 12, Residential Rental Property",
+          "checkedAt": "2026-12-31",
+          "slug": "wyoming-entry-notice"
+        },
+        {
+          "topic": "termination-notice",
+          "title": "Ending a month-to-month tenancy",
+          "answer": "No notice period for ending a month-to-month residential tenancy is stated in W.S. 1-21-1201 through 1-21-1211; Wyoming does not imply a landlord-tenant relationship after a lease expires except a tenancy by sufferance, and a written notice to leave must be served at least three days before a forcible entry or detainer action is commenced",
+          "detail": "Article 12 of Title 1, Chapter 21 does not state how many days of notice either party must give to end a month-to-month tenancy. Under W.S. 34-2-128, there shall not exist the relations of landlord and tenant, by implication or operation of law, except a tenancy by sufferance. Upon the expiration of a term created by lease, either verbal or written, there shall be no implied renewal for any period, either by the tenant holding over or by the landlord accepting rent during the holding over; that holding over and acceptance of rent constitute only a tenancy by sufferance. Separately, W.S. 1-21-1003 provides that the party desiring to commence an action for forcible entry or detainer must notify the adverse party to leave the premises, and the notice shall be served at least three (3) days before commencing the action. That three-day notice is a precondition to the court action, not a stated month-to-month termination period. Check the current code for later amendments.",
+          "quote": "In this state there shall not exist the relations of landlord and tenant, by implication or operation of law, except a tenancy by sufferance.",
+          "citation": "W.S. 34-2-128; 1-21-1003; 1-21-1201 through 1-21-1211",
+          "sourceUrl": "https://wyoleg.gov/statutes/compress/title34.pdf",
+          "sourceName": "Wyoming Legislature, Wyoming Statutes, Title 34, Property, Conveyances and Security Transactions",
+          "checkedAt": "2026-12-31",
+          "slug": "wyoming-termination-notice"
+        }
+      ],
+      "pendingTopics": []
     }
   ]
 }

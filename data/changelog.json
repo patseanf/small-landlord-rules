@@ -280,6 +280,17 @@
         "/states/vermont",
         "/states/wyoming"
       ]
+    },
+    {
+      "date": "2027-01-01",
+      "type": "nightly",
+      "title": "Added California late fee rules (from official California Civil Code sections 1671, 1951.5, and 1942.9, California Legislative Information) and Florida security deposit limit (from the official 2026 Florida Statutes, sections 83.49, 83.43, and 83.425, and chapter 83, part II, Florida Legislature); New Mexico skipped because the official NMOneSource statutes site blocked automated access; RentDrop skipped because rentdrop.io presented a certificate that does not match the hostname",
+      "paths": [
+        "/rules/california-late-fee",
+        "/rules/florida-deposit-cap",
+        "/states/california",
+        "/states/florida"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "rules": "Publish at most 2 items per night. Re-fetch the official source the same night; if a number can't be verified from an official source, skip the item and log it. Never guess.",
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "items": [
     {
       "id": "state-rules:new-mexico",
@@ -8,24 +8,6 @@
       "title": "New Mexico landlord rules: deposit limit, return deadline, late fees, entry and notice",
       "targetSlug": "new-mexico",
       "sourceHint": "Official state legislature code site or state AG/housing agency only",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "rule:california-late-fee",
-      "type": "rule",
-      "title": "California: Late fee rules",
-      "targetSlug": "california-late-fee",
-      "sourceHint": "Official statute text; if the statute is silent, cite an official source that says so",
-      "priority": 2,
-      "status": "queued"
-    },
-    {
-      "id": "rule:florida-deposit-cap",
-      "type": "rule",
-      "title": "Florida: Security deposit limit",
-      "targetSlug": "florida-deposit-cap",
-      "sourceHint": "Official statute text; if the statute is silent, cite an official source that says so",
       "priority": 2,
       "status": "queued"
     },

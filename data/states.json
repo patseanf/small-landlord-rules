@@ -341,11 +341,21 @@
           "sourceName": "California Legislative Information",
           "checkedAt": "2026-11-26",
           "slug": "california-termination-notice"
+        },
+        {
+          "topic": "late-fee",
+          "title": "Late fee rules",
+          "answer": "No statewide dollar or percentage cap, and no grace period, is stated for ordinary residential rent late fees in Civil Code sections 1940 through 1954.071; a late-fee clause in a dwelling lease is governed by the liquidated-damages rules in Civil Code sections 1951.5 and 1671",
+          "detail": "Civil Code section 1951.5 says section 1671, relating to liquidated damages, applies to a lease of real property. Under section 1671(c)(2) and (d), a provision liquidating damages in a lease of real property for use as a dwelling is void, except that the parties may agree on an amount that shall be presumed to be the amount of damage sustained by a breach when, from the nature of the case, it would be impracticable or extremely difficult to fix the actual damage. Those sections do not state a maximum late fee or a grace period before a late fee may be charged. Separately, Civil Code section 1942.9 prohibits a landlord from charging or collecting fees assessed for the late payment of COVID-19 rental debt where the tenant has COVID-19 rental debt and has submitted a declaration of COVID-19-related financial distress. That COVID-19 rule is not a general late-fee cap. Check the current code and any local ordinance for later changes.",
+          "quote": "In the cases described in subdivision (c), a provision in a contract liquidating damages for the breach of the contract is void except that the parties to such a contract may agree therein upon an amount which shall be presumed to be the amount of damage sustained by a breach thereof, when, from the nature of the case, it would be impracticable or extremely difficult to fix the actual damage.",
+          "citation": "Cal. Civ. Code § 1671(c)(2), (d); § 1951.5; § 1942.9(a)(1)",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&sectionNum=1671.",
+          "sourceName": "California Legislative Information, Civil Code section 1671",
+          "checkedAt": "2027-01-01",
+          "slug": "california-late-fee"
         }
       ],
-      "pendingTopics": [
-        "late-fee"
-      ]
+      "pendingTopics": []
     },
     {
       "code": "CO",
@@ -616,10 +626,21 @@
           "sourceName": "The Florida Senate / Online Sunshine",
           "checkedAt": "2026-11-26",
           "slug": "florida-termination-notice"
+        },
+        {
+          "topic": "deposit-cap",
+          "title": "Security deposit limit",
+          "answer": "No maximum security deposit amount is stated in Florida Statutes chapter 83, part II; section 83.49 regulates how deposit money and advance rent must be held, not how much may be collected",
+          "detail": "Section 83.49, Florida Statutes, addresses deposit money and advance rent, including how the landlord must hold that money, notice to the tenant, and return of the deposit. It does not set a maximum security deposit. Section 83.43(4) defines deposit money as any money held by the landlord on behalf of the tenant, including damage deposits, security deposits, advance rent, pet deposits, or any contractual deposit agreed to between landlord and tenant. A review of the official 2026 Florida Statutes, chapter 83, part II, Residential Tenancies, published by the Florida Legislature, did not find a residential security-deposit cap. Section 83.425 preempts local regulation of matters covered under part II, including security deposits. Check the current statutes for later amendments.",
+          "quote": "Whenever money is deposited or advanced by a tenant on a rental agreement as security for performance of the rental agreement or as advance rent for other than the next immediate rental period, the landlord or the landlord’s agent shall either:",
+          "citation": "Fla. Stat. § 83.49(1); § 83.43(4); § 83.425",
+          "sourceUrl": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0000-0099/0083/Sections/0083.49.html",
+          "sourceName": "The Florida Senate / Online Sunshine, 2026 Florida Statutes, section 83.49",
+          "checkedAt": "2027-01-01",
+          "slug": "florida-deposit-cap"
         }
       ],
       "pendingTopics": [
-        "deposit-cap",
         "late-fee"
       ]
     },
